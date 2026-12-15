@@ -1,0 +1,719 @@
+{"lemma":"physician","kind":"collocation","body":"primary care physician — 初级保健医生；家庭医生"}
+{"lemma":"physician","kind":"collocation","body":"attending physician — 主治医师"}
+{"lemma":"physician","kind":"collocation","body":"consult a physician — 咨询医生；看医生"}
+{"lemma":"physician","kind":"collocation","body":"a licensed physician — 执业医师"}
+{"lemma":"physician","kind":"collocation","body":"family physician — 家庭医生"}
+{"lemma":"physician","kind":"confusable","body":"physician vs physicist：physician 指内科医生、执业医师；physicist 指物理学家，切忌把 -cian 和 -cist 混用。"}
+{"lemma":"physician","kind":"confusable","body":"physician vs surgeon：physician 通常指以药物诊疗为主的内科医生；surgeon 指动手术的外科医生。"}
+{"lemma":"physician","kind":"learner_note","body":"中国学生常把 physician 误认成“物理学家”。记住物理学家是 physicist，而 physician 是医生（尤指美式英语中的内科医生或执业医师）：She registered with a campus physician after arriving in Boston。","sense_id":"medical-doctor"}
+{"lemma":"exception","kind":"collocation","body":"make an exception — 破例；网开一面"}
+{"lemma":"exception","kind":"collocation","body":"without exception — 无一例外"}
+{"lemma":"exception","kind":"collocation","body":"with the exception of something — 除……之外"}
+{"lemma":"exception","kind":"collocation","body":"a rare exception — 罕见的例外"}
+{"lemma":"exception","kind":"collocation","body":"take exception to something — 对……提出异议；反感"}
+{"lemma":"exception","kind":"confusable","body":"exception vs except：exception 是名词，常用于 with the exception of；except 多作介词，直接接名词或从句，如 everyone except Tom。"}
+{"lemma":"exception","kind":"learner_note","body":"表达“破例”时，英语习惯用 make an exception，不用 do an exception；“对某人破例”常搭配 for：The professor made an exception for me because my flight was delayed。","sense_id":"case-outside-the-rule"}
+{"lemma":"accommodation","kind":"collocation","body":"student accommodation — 学生宿舍；学生住宿"}
+{"lemma":"accommodation","kind":"collocation","body":"book accommodation — 预订住宿"}
+{"lemma":"accommodation","kind":"collocation","body":"find affordable accommodation — 找负担得起的住处"}
+{"lemma":"accommodation","kind":"collocation","body":"temporary accommodation — 临时住处"}
+{"lemma":"accommodation","kind":"collocation","body":"university accommodation — 校内住宿"}
+{"lemma":"accommodation","kind":"confusable","body":"accommodation vs lodging：accommodation 泛指各类住处与宿舍，英式尤常见；lodging 多指短期租住的房间或旅馆，常以复数 lodgings 出现。"}
+{"lemma":"accommodation","kind":"learner_note","body":"在英式英语中 accommodation 通常不可数，不说 an accommodation 或 many accommodations，可用 a place of accommodation 或 student accommodation；美式英语里则常用复数 accommodations。同时注意拼写为双 c 双 m。","sense_id":"place-to-stay"}
+{"lemma":"addition","kind":"collocation","body":"in addition to something — 除……之外（还）"}
+{"lemma":"addition","kind":"collocation","body":"a welcome addition to something — 受欢迎的新增成员或设施"}
+{"lemma":"addition","kind":"collocation","body":"a recent addition — 新添的成员或物品"}
+{"lemma":"addition","kind":"collocation","body":"basic addition and subtraction — 基础加减法"}
+{"lemma":"addition","kind":"collocation","body":"in addition — 此外；另外"}
+{"lemma":"addition","kind":"confusable","body":"addition vs edition：addition 指添加物或加法（源自 add）；edition 指书报杂志的版本或期号（源自 edit），两者发音相近但拼写和词义不同。"}
+{"lemma":"addition","kind":"learner_note","body":"注意区分 in addition 和 in addition to：in addition 作副词短语单独放句首并加逗号；后面接名词或动名词时必须带 to：In addition to rent, we split the heating bill every winter。","sense_id":"added-item"}
+{"lemma":"boundary","kind":"collocation","body":"set clear boundaries — 划清界限；设定明确底线"}
+{"lemma":"boundary","kind":"collocation","body":"cross a boundary — 越界；打破界限"}
+{"lemma":"boundary","kind":"collocation","body":"respect someone's boundaries — 尊重某人的底线"}
+{"lemma":"boundary","kind":"collocation","body":"push the boundaries of something — 突破……的极限"}
+{"lemma":"boundary","kind":"collocation","body":"national boundary — 国界"}
+{"lemma":"boundary","kind":"confusable","body":"boundary vs border：border 多指国家、州省之间的政治边界或物体边缘；boundary 既指地区分界线，也常用于抽象的界限、范围和心理底线。"}
+{"lemma":"boundary","kind":"learner_note","body":"谈到人际交往或工作与生活的“界限/底线”时，英语常用复数 boundaries，并搭配 set、keep、respect 等动词：Setting healthy boundaries with roommates prevents small chores from turning into arguments。","sense_id":"personal-limit"}
+{"lemma":"creative","kind":"collocation","body":"creative thinking — 创造性思维"}
+{"lemma":"creative","kind":"collocation","body":"creative writing — 创意写作"}
+{"lemma":"creative","kind":"collocation","body":"a creative solution — 有创意的解决方案"}
+{"lemma":"creative","kind":"collocation","body":"creative freedom — 创作自由"}
+{"lemma":"creative","kind":"collocation","body":"creative approach — 创新方法"}
+{"lemma":"creative","kind":"confusable","body":"creative vs imaginative：creative 强调能实际产出新点子、新作品或新解法；imaginative 侧重头脑中的想象力丰富，未必落到具体创作上。"}
+{"lemma":"creative","kind":"learner_note","body":"中文说“很有创意的想法”，不要直译成 a very idea 或 high creative idea，直接用 a creative idea 或 a really creative solution 即可：She came up with a creative way to organize our shared pantry。","sense_id":"imaginative"}
+{"lemma":"lower","kind":"collocation","body":"lower your voice — 压低声音"}
+{"lemma":"lower","kind":"collocation","body":"lower the cost — 降低成本"}
+{"lemma":"lower","kind":"collocation","body":"lower the risk of something — 降低……的风险"}
+{"lemma":"lower","kind":"collocation","body":"lower the volume — 调低音量"}
+{"lemma":"lower","kind":"collocation","body":"the lower floor — 较低的楼层"}
+{"lemma":"lower","kind":"collocation","body":"at a lower price — 以更低的价格"}
+{"lemma":"lower","kind":"confusable","body":"lower vs reduce：lower 既可用于抽象数值（lower costs），也可用于放下实物（lower the blinds）；reduce 多指数量或开支减少。"}
+{"lemma":"lower","kind":"learner_note","body":"表示“降低价格/成本/音量”时，lower 是及物动词，后面直接跟宾语，不要加 down（lower down the price 属于中式冗余）：Could you lower the music volume after eleven o'clock?。","sense_id":"reduce-or-move-down"}
+{"lemma":"licence","kind":"collocation","body":"a driving licence — 驾驶执照（英式）"}
+{"lemma":"licence","kind":"collocation","body":"apply for a licence — 申请执照"}
+{"lemma":"licence","kind":"collocation","body":"renew a licence — 续期执照"}
+{"lemma":"licence","kind":"collocation","body":"hold a valid licence — 持有有效执照"}
+{"lemma":"licence","kind":"collocation","body":"a software licence — 软件许可证"}
+{"lemma":"licence","kind":"confusable","body":"licence vs license：英式英语里 licence 是名词、license 是动词；美式英语里名词和动词都拼作 license，同一篇文章中应保持拼写体系一致。"}
+{"lemma":"licence","kind":"learner_note","body":"写留学申请文书或论文时，英式和美式拼写不要混搭：英国院校用 driving licence（名词带 c），美国院校用 driver's license（名词带 s）。且注意英式通常说 driving licence，美式常说 driver's license。","sense_id":"official-permit-document"}
+{"lemma":"gay","kind":"collocation","body":"gay rights — 同性恋权益"}
+{"lemma":"gay","kind":"collocation","body":"a gay couple — 同性伴侣"}
+{"lemma":"gay","kind":"collocation","body":"the gay community — 同性恋群体"}
+{"lemma":"gay","kind":"collocation","body":"a gay atmosphere — 欢快的气氛（旧式用法）"}
+{"lemma":"gay","kind":"confusable","body":"gay vs cheerful：现代日常英语形容人或氛围“开朗愉快”请用 cheerful、lively 或 joyful；gay 现今几乎专指性取向，避免在现代语境中误用作“开心”。"}
+{"lemma":"gay","kind":"learner_note","body":"读古典文学时看到 gay 常表示“欢快明朗的”，但在现代口语和写作中切勿用 gay 夸人“开朗快乐”，否则会造成明显误解：描述气氛愉快请用 cheerful 或 lively，例如 a lively campus festival。","sense_id":"cheerful-lively"}
+{"lemma":"abandon","kind":"collocation","body":"abandon a plan — 放弃一项计划"}
+{"lemma":"abandon","kind":"collocation","body":"abandon hope — 放弃希望"}
+{"lemma":"abandon","kind":"collocation","body":"abandon a project — 中止一个项目"}
+{"lemma":"abandon","kind":"collocation","body":"abandon a pet — 遗弃宠物"}
+{"lemma":"abandon","kind":"collocation","body":"abandon ship — 弃船"}
+{"lemma":"abandon","kind":"confusable","body":"abandon vs desert：abandon 既可指抛弃人、动物、地点，也可指放弃计划或想法；desert 多指背弃职责、同伴或离开某地（如逃兵、荒废村庄），一般不接“计划”。"}
+{"lemma":"abandon","kind":"confusable","body":"abandon vs give up：give up 偏口语，常用于戒掉习惯或认输（give up smoking）；abandon 更正式，强调彻底丢弃或半途终止重大计划。"}
+{"lemma":"abandon","kind":"learner_note","body":"表示“放弃做某事”时，abandon 后面通常接名词（abandon the idea / abandon the search），不像 give up 那样常接动词 -ing 形式；不要写成 abandon to study，可说 abandon the plan to study abroad。","sense_id":"give-up-plan"}
+{"lemma":"campus","kind":"collocation","body":"on campus — 在校园内"}
+{"lemma":"campus","kind":"collocation","body":"off campus — 在校外"}
+{"lemma":"campus","kind":"collocation","body":"campus life — 校园生活"}
+{"lemma":"campus","kind":"collocation","body":"a campus tour — 校园参观"}
+{"lemma":"campus","kind":"collocation","body":"across campus — 遍及整个校园"}
+{"lemma":"campus","kind":"collocation","body":"the main campus — 主校区"}
+{"lemma":"campus","kind":"confusable","body":"campus vs school：campus 特指大学或大型机构的场地与建筑群（in/on campus）；school 泛指学校教育机构，尤指中小学，也指大学里的某个学院。"}
+{"lemma":"campus","kind":"learner_note","body":"表达“在校园里”通常用介词 on，且 campus 前不加冠词：live on campus / work on campus，而不是 in the campus；只有在特指某个具体校区内部范围时才可能用 in the campus 或 across the campus。","sense_id":"university-grounds"}
+{"lemma":"guilty","kind":"collocation","body":"feel guilty about something — 对某事感到内疚"}
+{"lemma":"guilty","kind":"collocation","body":"plead guilty — 认罪"}
+{"lemma":"guilty","kind":"collocation","body":"be found guilty of something — 被判犯有……罪"}
+{"lemma":"guilty","kind":"collocation","body":"a guilty conscience — 内疚感；问心有愧"}
+{"lemma":"guilty","kind":"collocation","body":"a guilty pleasure — 带点负罪感的小爱好"}
+{"lemma":"guilty","kind":"confusable","body":"guilty vs ashamed：guilty 侧重因做错事或失职产生的愧疚或法律罪责；ashamed 侧重因丢脸、尴尬或不符合道德标准而感到羞愧难堪。"}
+{"lemma":"guilty","kind":"learner_note","body":"注意介词搭配：表示“因某事感到内疚”常用 feel guilty about 或 feel guilty for，而法律上“被判犯有某罪”固定用 of：He felt guilty about missing the group meeting, not guilty of it。另外 u 不发音，读 /ˈɡɪlti/。","sense_id":"feeling-ashamed"}
+{"lemma":"formation","kind":"collocation","body":"habit formation — 习惯养成"}
+{"lemma":"formation","kind":"collocation","body":"rock formation — 岩层；岩石地貌"}
+{"lemma":"formation","kind":"collocation","body":"cloud formation — 云层形态"}
+{"lemma":"formation","kind":"collocation","body":"in formation — 排成队形"}
+{"lemma":"formation","kind":"collocation","body":"the formation of a committee — 委员会的成立"}
+{"lemma":"formation","kind":"confusable","body":"formation vs format：formation 指事物的形成过程、岩层或队伍阵型；format 指文件、节目、比赛的版式、格式或编排方式。"}
+{"lemma":"formation","kind":"learner_note","body":"注意词义和可数性变化：表示“某种事物的形成过程”时 formation 多不可数（the formation of clouds）；表示具体的“岩层、云型或队列阵型”时可数，常以复数出现（unusual rock formations along the coast）。","sense_id":"process-of-developing"}
+{"lemma":"transaction","kind":"collocation","body":"a bank transaction — 银行交易"}
+{"lemma":"transaction","kind":"collocation","body":"transaction fee — 手续费；交易费"}
+{"lemma":"transaction","kind":"collocation","body":"complete a transaction — 完成交易"}
+{"lemma":"transaction","kind":"collocation","body":"a cash transaction — 现金交易"}
+{"lemma":"transaction","kind":"collocation","body":"foreign transaction fee — 境外交易手续费"}
+{"lemma":"transaction","kind":"confusable","body":"transaction vs deal：transaction 偏正式或金融技术语境，指具体的一笔转账、刷卡或买卖记录；deal 偏日常和商业谈判，指双方达成的协议或划算的买卖。"}
+{"lemma":"transaction","kind":"learner_note","body":"查英文银行账单时，“手续费”常用 transaction fee，尤其是留学生刷国内卡常见的 foreign transaction fee（境外刷卡手续费）。transaction 多作可数名词，说“一笔交易”用 a transaction。","sense_id":"payment-deal"}
+{"lemma":"dispute","kind":"collocation","body":"settle a dispute — 解决争端"}
+{"lemma":"dispute","kind":"collocation","body":"a pay dispute — 劳资纠纷；薪资争议"}
+{"lemma":"dispute","kind":"collocation","body":"beyond dispute — 无可争议；不容置疑"}
+{"lemma":"dispute","kind":"collocation","body":"in dispute — 处于争议之中"}
+{"lemma":"dispute","kind":"collocation","body":"dispute a charge — 对一笔扣款提出异议"}
+{"lemma":"dispute","kind":"collocation","body":"a heated dispute — 激烈的争执"}
+{"lemma":"dispute","kind":"confusable","body":"dispute vs argument：argument 既指日常口角争吵，也指论文里的论点；dispute 多指较为正式、持久的利益、合同或边界纠纷，作动词指质疑某事的真实性。"}
+{"lemma":"dispute","kind":"learner_note","body":"作动词表示“对账单、结论提出质疑”时，dispute 是及物动词，直接接宾语，不加 about 或 against：You can dispute the unauthorized fee online，不要写成 dispute about the fee。","sense_id":"challenge-truth-or-claim"}
+{"lemma":"inquiry","kind":"collocation","body":"make an inquiry — 进行咨询；打听"}
+{"lemma":"inquiry","kind":"collocation","body":"a public inquiry — 公开调查"}
+{"lemma":"inquiry","kind":"collocation","body":"launch an inquiry into something — 对某事展开调查"}
+{"lemma":"inquiry","kind":"collocation","body":"general inquiries — 常规咨询"}
+{"lemma":"inquiry","kind":"collocation","body":"an inquiry desk — 咨询台"}
+{"lemma":"inquiry","kind":"confusable","body":"inquiry vs question：question 泛指任何口头或书面的问题；inquiry 更正式，常指写邮件向学校或机构咨询信息，或官方发起的严肃调查。"}
+{"lemma":"inquiry","kind":"learner_note","body":"给学校招生办或房东发咨询邮件时，说“提出咨询”要用 make an inquiry（about something），不用 ask an inquiry：I wrote to make an inquiry about summer housing availability。","sense_id":"request-for-information"}
+{"lemma":"immigrant","kind":"collocation","body":"a first-generation immigrant — 第一代移民"}
+{"lemma":"immigrant","kind":"collocation","body":"an immigrant community — 移民社区"}
+{"lemma":"immigrant","kind":"collocation","body":"an illegal immigrant — 非法移民"}
+{"lemma":"immigrant","kind":"collocation","body":"skilled immigrant — 技术移民"}
+{"lemma":"immigrant","kind":"collocation","body":"immigrant workers — 外籍移民劳工"}
+{"lemma":"immigrant","kind":"confusable","body":"immigrant vs emigrant：immigrant 强调“迁入”目标国家的人（immigrate to Canada）；emigrant 强调“迁出”原籍国的人（emigrate from Italy）。"}
+{"lemma":"immigrant","kind":"confusable","body":"immigrant vs migrant：immigrant 通常指打算长期定居外国的人；migrant 范围更广，包括为工作或季节性原因短期迁徙的人。"}
+{"lemma":"immigrant","kind":"learner_note","body":"切勿把“去某国的移民”说成 immigrant of Canada，英语习惯搭配介词 to 或 in：immigrants to Australia（迁入澳大利亚的移民）或 immigrants in Toronto（住在多伦多的移民）。另外拼写要注意双 m。","sense_id":"person-moving-to-new-country"}
+{"lemma":"kingdom","kind":"collocation","body":"the animal kingdom — 动物界"}
+{"lemma":"kingdom","kind":"collocation","body":"the plant kingdom — 植物界"}
+{"lemma":"kingdom","kind":"collocation","body":"an ancient kingdom — 古老王国"}
+{"lemma":"kingdom","kind":"collocation","body":"rule a kingdom — 统治一个王国"}
+{"lemma":"kingdom","kind":"collocation","body":"a fairy-tale kingdom — 童话王国"}
+{"lemma":"kingdom","kind":"confusable","body":"kingdom vs empire：kingdom 指由国王或女王统治的单一王国；empire 指版图更广、常涵盖多个地区或民族的帝国（由皇帝 emperor 统治）。"}
+{"lemma":"kingdom","kind":"learner_note","body":"英国全称 the United Kingdom 中虽然包含 kingdom，但前面必须加定冠词 the（缩写 the UK）；而在生物课上讲“动植物界”时也习惯带 the：the animal kingdom / the plant kingdom。","sense_id":"monarch-ruled-state"}
+{"lemma":"illegal","kind":"collocation","body":"illegal parking — 违章停车"}
+{"lemma":"illegal","kind":"collocation","body":"illegal downloads — 非法下载"}
+{"lemma":"illegal","kind":"collocation","body":"make something illegal — 宣布某事非法"}
+{"lemma":"illegal","kind":"collocation","body":"it is illegal to do something — 做某事是违法的"}
+{"lemma":"illegal","kind":"collocation","body":"illegal drugs — 违禁毒品"}
+{"lemma":"illegal","kind":"confusable","body":"illegal vs unlawful：illegal 最常用，泛指明确违反刑法、交规或法规的行为；unlawful 偏法律文书用语，强调缺乏法律授权或不合规。"}
+{"lemma":"illegal","kind":"learner_note","body":"表达“做某事是违法的”最自然的结构是 It is illegal to do something，而不是 Doing something is illegal to do：It is illegal to ride an electric scooter on the sidewalk in this city。","sense_id":"against-the-law"}
+{"lemma":"database","kind":"collocation","body":"search a database — 检索数据库"}
+{"lemma":"database","kind":"collocation","body":"a library database — 图书馆数据库"}
+{"lemma":"database","kind":"collocation","body":"update a database — 更新数据库"}
+{"lemma":"database","kind":"collocation","body":"access a database — 访问数据库"}
+{"lemma":"database","kind":"collocation","body":"build a database — 建立数据库"}
+{"lemma":"database","kind":"confusable","body":"database vs spreadsheet：database 是结构化、适合大规模查询和多用户调用的数据库；spreadsheet 指电子表格文件（如 Excel），偏重中小规模表格计算。"}
+{"lemma":"database","kind":"learner_note","body":"在大学图书馆检索论文时，常搭配动词 search 或 access，不说 look up a database（look up 后面接要查的词条或信息本身）：Use your student ID to access the university journal database from home。","sense_id":"organized-data-store"}
+{"lemma":"hi","kind":"collocation","body":"say hi to someone — 向某人问好；替某人带好"}
+{"lemma":"hi","kind":"collocation","body":"hi there — 嗨，你好呀"}
+{"lemma":"hi","kind":"collocation","body":"hi everyone — 大家好"}
+{"lemma":"hi","kind":"collocation","body":"a quick hi — 简单打声招呼"}
+{"lemma":"hi","kind":"confusable","body":"hi vs hello：hi 语气更轻松随意，常用于熟人、同学或友好的日常打招呼；hello 适用范围更广，正式和日常场合都合适。"}
+{"lemma":"hi","kind":"learner_note","body":"给国外教授或陌生人写第一封正式邮件时，尽量用 Dear Professor Smith 或 Hello，不要直接写 Hi Professor；但和熟络的同学、室友或发微信、Slack 消息时，Hi there 或 Hi everyone 非常自然。","sense_id":"casual-greeting"}
+{"lemma":"interaction","kind":"collocation","body":"social interaction — 社交互动"}
+{"lemma":"interaction","kind":"collocation","body":"face-to-face interaction — 面对面交流"}
+{"lemma":"interaction","kind":"collocation","body":"classroom interaction — 课堂互动"}
+{"lemma":"interaction","kind":"collocation","body":"drug interaction — 药物相互作用"}
+{"lemma":"interaction","kind":"collocation","body":"interaction between A and B — 甲与乙之间的互动"}
+{"lemma":"interaction","kind":"confusable","body":"interaction vs communication：communication 侧重信息传递本身（可以是单向广播或邮件）；interaction 强调双方或多方有来有往的双向反馈与相互影响。"}
+{"lemma":"interaction","kind":"learner_note","body":"表示“与某人的互动”常用 interaction with someone，表示“两者之间的相互作用”常用 interaction between A and B：Online lectures offer less spontaneous interaction with classmates than small seminars。","sense_id":"mutual-communication-or-effect"}
+{"lemma":"fault","kind":"collocation","body":"be someone's fault — 是某人的错"}
+{"lemma":"fault","kind":"collocation","body":"find fault with something — 对……吹毛求疵；挑毛病"}
+{"lemma":"fault","kind":"collocation","body":"a technical fault — 技术故障"}
+{"lemma":"fault","kind":"collocation","body":"at fault — 有过错；负有责任"}
+{"lemma":"fault","kind":"collocation","body":"through no fault of one's own — 并非由于自己的过错"}
+{"lemma":"fault","kind":"confusable","body":"fault vs mistake：mistake 指无意做错的具体失误（make a mistake）；fault 强调责任归属（my fault）或设备缺点，不说 make a fault。"}
+{"lemma":"fault","kind":"learner_note","body":"中国学生常受中文“犯错”影响说出 make a fault，这是不地道表达：“犯错”要用 make a mistake，“是我的错”才用 It's my fault。表示“挑毛病”则用固定短语 find fault with。","sense_id":"blame-for-mistake"}
+{"lemma":"personality","kind":"collocation","body":"a strong personality — 鲜明的个性；强势的性格"}
+{"lemma":"personality","kind":"collocation","body":"a warm personality — 热情温和的性格"}
+{"lemma":"personality","kind":"collocation","body":"personality traits — 性格特征"}
+{"lemma":"personality","kind":"collocation","body":"a personality clash — 性格不合"}
+{"lemma":"personality","kind":"collocation","body":"a TV personality — 电视名人；知名主持人"}
+{"lemma":"personality","kind":"confusable","body":"personality vs character：personality 侧重外在表现出的性格气质（如开朗、幽默）；character 侧重内在的品格、道德操守或小说里的角色。"}
+{"lemma":"personality","kind":"learner_note","body":"夸别人“很有个性、有魅力”可以说 have a great personality 或 have a strong personality；但说“性格合得来/合不来”通常用 personalities clash 或 get along，不用 bad personality 笼统批评（除非真想说人品/脾气糟糕）。","sense_id":"individual-character-traits"}
+{"lemma":"badly","kind":"collocation","body":"need something badly — 迫切需要某物"}
+{"lemma":"badly","kind":"collocation","body":"want something badly — 非常想要某物"}
+{"lemma":"badly","kind":"collocation","body":"be badly injured — 受重伤"}
+{"lemma":"badly","kind":"collocation","body":"be badly damaged — 严重受损"}
+{"lemma":"badly","kind":"collocation","body":"go badly — 进展不顺"}
+{"lemma":"badly","kind":"collocation","body":"feel badly about something — 对某事感到难过或内疚"}
+{"lemma":"badly","kind":"confusable","body":"badly vs bad：修饰动作用 badly（drove badly）；跟在 feel 后表“难过/内疚”常说 feel bad，美式口语也会说 feel badly。"}
+{"lemma":"badly","kind":"learner_note","body":"看到 I badly need a break 千万别理解成“我糟糕地需要休息”！badly 搭配 need、want、miss 时表示“非常、迫切地”。另外记住它的不规则比较级是 worse、最高级是 worst，没有 more badly。","sense_id":"severely-or-greatly"}
+{"lemma":"assistance","kind":"collocation","body":"financial assistance — 经济资助；助学金"}
+{"lemma":"assistance","kind":"collocation","body":"medical assistance — 医疗救助"}
+{"lemma":"assistance","kind":"collocation","body":"ask for assistance — 请求协助"}
+{"lemma":"assistance","kind":"collocation","body":"offer assistance to someone — 向某人提供帮助"}
+{"lemma":"assistance","kind":"collocation","body":"technical assistance — 技术支持"}
+{"lemma":"assistance","kind":"collocation","body":"with the assistance of someone — 在某人的协助下"}
+{"lemma":"assistance","kind":"confusable","body":"assistance vs help：help 最通用且口语化；assistance 更正式，常用于官方机构、客服、财务资助或医疗急救等场合。"}
+{"lemma":"assistance","kind":"learner_note","body":"assistance 通常是不可数名词，不说 an assistance 或 many assistances；表示“需要帮助”用 need assistance，“经济援助”用 financial assistance：Students facing unexpected bills can apply for emergency financial assistance。","sense_id":"practical-help"}
+{"lemma":"phrase","kind":"collocation","body":"a common phrase — 常用短语"}
+{"lemma":"phrase","kind":"collocation","body":"a set phrase — 固定搭配；固定词组"}
+{"lemma":"phrase","kind":"collocation","body":"a catchy phrase — 朗朗上口的短语"}
+{"lemma":"phrase","kind":"collocation","body":"coin a phrase — 创造新说法"}
+{"lemma":"phrase","kind":"collocation","body":"phrase a question politely — 礼貌地组织问题措辞"}
+{"lemma":"phrase","kind":"confusable","body":"phrase vs sentence：phrase 是不含完整主谓结构的短语（如 in the morning）；sentence 则是语义完整、带主谓结构的完整句子。"}
+{"lemma":"phrase","kind":"confusable","body":"phrase vs idiom：phrase 泛指任意词组；idiom 特指字面意思与实际含义不同的习语或成语（如 break the ice）。"}
+{"lemma":"phrase","kind":"learner_note","body":"记单词时，把整个 phrase（短语）记下来比孤立背单词更有效；同时别忘了 phrase 还能作动词表示“措辞”，常搭配副词 politely、carefully 等：Let me phrase that request more clearly in my email。","sense_id":"expression"}
+{"lemma":"forever","kind":"collocation","body":"take forever — 花很长时间；磨蹭老半天"}
+{"lemma":"forever","kind":"collocation","body":"last forever — 永远持续"}
+{"lemma":"forever","kind":"collocation","body":"friends forever — 永远的朋友"}
+{"lemma":"forever","kind":"collocation","body":"wait forever — 等了老半天"}
+{"lemma":"forever","kind":"collocation","body":"gone forever — 一去不复返"}
+{"lemma":"forever","kind":"confusable","body":"forever vs always：forever 强调从现在起一直延续到未来“永不停止”或口语“极久”；always 侧重“每次、一贯如此”（She is always on time）。"}
+{"lemma":"forever","kind":"learner_note","body":"在美式英语中“永远”通常连写成一个词 forever；英式英语表达“老半天”时也常写作 for ever 或 forever。口语里说某事等得不耐烦，用 It takes forever to do something 非常地道：It took forever to clear customs at Heathrow。","sense_id":"very-long-time"}
+{"lemma":"quantity","kind":"collocation","body":"in large quantities — 大量地"}
+{"lemma":"quantity","kind":"collocation","body":"a large quantity of something — 大量的某物"}
+{"lemma":"quantity","kind":"collocation","body":"quality over quantity — 重质不重量"}
+{"lemma":"quantity","kind":"collocation","body":"in small quantities — 少量地"}
+{"lemma":"quantity","kind":"collocation","body":"an unknown quantity — 未知数；难以预料的人或事"}
+{"lemma":"quantity","kind":"confusable","body":"quantity vs quality：quantity 指数量、数额；quality 指质量、品质，拼写只差 n 与 l，极易看混或拼错。"}
+{"lemma":"quantity","kind":"confusable","body":"quantity vs amount：amount 多用于不可数名词；quantity 既可接不可数名词也可接复数可数名词，常用于正式或科技语境。"}
+{"lemma":"quantity","kind":"learner_note","body":"a large quantity of 后接不可数名词或复数名词都可以，但主谓一致看 quantity 本身的单复数：Large quantities of data were collected（复数谓语），而 A large quantity of water was wasted（单数谓语）。","sense_id":"measured-amount"}
+{"lemma":"unknown","kind":"collocation","body":"for unknown reasons — 由于不明原因"}
+{"lemma":"unknown","kind":"collocation","body":"an unknown number — 未知号码"}
+{"lemma":"unknown","kind":"collocation","body":"be unknown to someone — 不为某人所知"}
+{"lemma":"unknown","kind":"collocation","body":"fear of the unknown — 对未知的恐惧"}
+{"lemma":"unknown","kind":"collocation","body":"a relatively unknown writer — 名不见经传的作家"}
+{"lemma":"unknown","kind":"confusable","body":"unknown vs unfamiliar：unknown 指客观上不为人知或身份不明；unfamiliar 侧重主观上“不熟悉、陌生”（unfamiliar with the city）。"}
+{"lemma":"unknown","kind":"learner_note","body":"表达“不为某人所知”时，unknown 后面搭配介词 to，不用 by：The exact cause of the software crash remains unknown to the engineers。另外开头的 k 不发音，读 /ˌʌnˈnəʊn/。","sense_id":"not-known"}
+{"lemma":"naturally","kind":"collocation","body":"come naturally to someone — 对某人来说轻而易举；自然习得"}
+{"lemma":"naturally","kind":"collocation","body":"naturally occurring — 天然存在的"}
+{"lemma":"naturally","kind":"collocation","body":"act naturally — 表现自然"}
+{"lemma":"naturally","kind":"collocation","body":"speak naturally — 说话自然流利"}
+{"lemma":"naturally","kind":"collocation","body":"naturally enough — 很自然地；毫不奇怪"}
+{"lemma":"naturally","kind":"confusable","body":"naturally vs of course：两者放句首都能表“理所当然”；但 of course 只能表语气，naturally 还能修饰动词和形容词表“天然地、不造作地”。"}
+{"lemma":"naturally","kind":"learner_note","body":"表示“某事对某人来说很自然、轻而易举”，地道句型是 something comes naturally to someone：Speaking in front of large crowds does not come naturally to everyone。注意拼写是双 l（natural + ly）。","sense_id":"without-artificial-help"}
+{"lemma":"lab","kind":"collocation","body":"a lab report — 实验报告"}
+{"lemma":"lab","kind":"collocation","body":"a lab partner — 实验搭档"}
+{"lemma":"lab","kind":"collocation","body":"a computer lab — 机房；计算机实验室"}
+{"lemma":"lab","kind":"collocation","body":"lab results — 化验结果；实验结果"}
+{"lemma":"lab","kind":"collocation","body":"work in a lab — 在实验室工作"}
+{"lemma":"lab","kind":"confusable","body":"lab vs laboratory：两者意思完全相同，lab 是日常口语和大学课程表里的常用简称，laboratory 多用于正式论文、新闻或建筑铭牌。"}
+{"lemma":"lab","kind":"learner_note","body":"在大学选课表里，一门理工科课常分为 lecture（大课）和 lab（实验课），例如 I have biology lab on Thursday afternoon。lab 是日常正式度适中的缩略词，不需要加句点写成 lab.。","sense_id":"science-workspace"}
+{"lemma":"proceed","kind":"collocation","body":"proceed to do something — 接着做某事；进而做某事"}
+{"lemma":"proceed","kind":"collocation","body":"proceed with something — 继续进行某事"}
+{"lemma":"proceed","kind":"collocation","body":"proceed to checkout — 前往结账"}
+{"lemma":"proceed","kind":"collocation","body":"proceed straight to something — 径直前往某处"}
+{"lemma":"proceed","kind":"collocation","body":"proceed as planned — 按计划推进"}
+{"lemma":"proceed","kind":"confusable","body":"proceed vs precede：proceed 意为“继续进行、前行”；precede 意为“在……之前发生、领先于”，发音和拼写都极易混淆。"}
+{"lemma":"proceed","kind":"learner_note","body":"proceed 是不及物动词，表示“继续进行某项工作”时要加介词 with（proceed with the experiment），不要直接说 proceed the experiment；表示“接着做下一步动作”用 proceed to do something。","sense_id":"continue-or-move-forward"}
+{"lemma":"wrap","kind":"collocation","body":"wrap a gift — 包装礼物"}
+{"lemma":"wrap","kind":"collocation","body":"wrap something in paper — 用纸把某物包起来"}
+{"lemma":"wrap","kind":"collocation","body":"wrap up a meeting — 结束会议"}
+{"lemma":"wrap","kind":"collocation","body":"wrap yourself in a blanket — 用毯子把自己裹起来"}
+{"lemma":"wrap","kind":"collocation","body":"a chicken wrap — 鸡肉卷饼"}
+{"lemma":"wrap","kind":"collocation","body":"keep something under wraps — 对某事保密"}
+{"lemma":"wrap","kind":"confusable","body":"wrap vs pack：wrap 强调把纸、布或保鲜膜绕在物体外层包裹好；pack 侧重把多件物品装进箱子、背包或纸盒里打包。"}
+{"lemma":"wrap","kind":"learner_note","body":"注意两个易错点：一是开头字母 w 不发音（/ræp/，与 rap 同音）；二是变过去式和现在分词要双写 p：wrapped、wrapping。另外在国外点餐时，menu 上的 wrap 指薄饼卷菜肉的卷饼。","sense_id":"cover-by-folding-around"}
+{"lemma":"preparation","kind":"collocation","body":"make preparations for something — 为某事做筹备工作"}
+{"lemma":"preparation","kind":"collocation","body":"in preparation for something — 为……做准备"}
+{"lemma":"preparation","kind":"collocation","body":"exam preparation — 备考"}
+{"lemma":"preparation","kind":"collocation","body":"careful preparation — 充分准备"}
+{"lemma":"preparation","kind":"collocation","body":"meal preparation — 备餐；提前备菜"}
+{"lemma":"preparation","kind":"confusable","body":"preparation vs arrangement：preparation 侧重让知识、物品或自身达到就绪状态（如备考、备菜）；arrangement 侧重敲定时间、行程、住宿等具体日程安排。"}
+{"lemma":"preparation","kind":"learner_note","body":"表示“为某事做各项筹备”时，英语习惯用复数搭配 make：make preparations for the trip；表示“作为……的准备”则用单数不可数短语 in preparation for：I read two overview papers in preparation for the seminar。","sense_id":"getting-ready"}
+{"lemma":"tension","kind":"collocation","body":"ease the tension — 缓和紧张气氛"}
+{"lemma":"tension","kind":"collocation","body":"relieve tension — 缓解紧张或压力"}
+{"lemma":"tension","kind":"collocation","body":"political tension — 政治紧张局势"}
+{"lemma":"tension","kind":"collocation","body":"muscle tension — 肌肉紧张"}
+{"lemma":"tension","kind":"collocation","body":"growing tension between A and B — 甲与乙之间日益紧张的关系"}
+{"lemma":"tension","kind":"collocation","body":"surface tension — 表面张力"}
+{"lemma":"tension","kind":"confusable","body":"tension vs stress：stress 侧重学业、工作或生活带来的持续压力；tension 侧重一触即发的紧绷感，常指人与人之间的微妙对立或肌肉、绳索的紧绷状态。"}
+{"lemma":"tension","kind":"learner_note","body":"表示“气氛或双方关系紧张”时，既可用不可数（The tension in the room was obvious），也可用复数 tensions 强调多方面的矛盾摩擦（border tensions / rising tensions between roommates）。","sense_id":"mental-strain"}
+{"lemma":"interpret","kind":"collocation","body":"interpret data — 解读数据"}
+{"lemma":"interpret","kind":"collocation","body":"interpret something as something — 把某事理解为……"}
+{"lemma":"interpret","kind":"collocation","body":"interpret a dream — 解梦"}
+{"lemma":"interpret","kind":"collocation","body":"interpret for someone — 为某人做口译"}
+{"lemma":"interpret","kind":"collocation","body":"interpret someone's silence — 揣测某人的沉默"}
+{"lemma":"interpret","kind":"confusable","body":"interpret vs translate：translate 通常指将书面文本从一种语言译成另一种语言（笔译）；interpret 指实时口头翻译（口译），或阐释数据、艺术品与话语的深层含义。"}
+{"lemma":"interpret","kind":"learner_note","body":"表达“把某人的话或举动理解为某种意思”常用 interpret A as B：Please do not interpret my short reply as rudeness。注意重音在第二音节 /ɪnˈtɜːprɪt/，不要重读第一音节。","sense_id":"understand-meaning"}
+{"lemma":"depression","kind":"collocation","body":"suffer from depression — 患抑郁症"}
+{"lemma":"depression","kind":"collocation","body":"severe depression — 重度抑郁"}
+{"lemma":"depression","kind":"collocation","body":"an economic depression — 经济萧条"}
+{"lemma":"depression","kind":"collocation","body":"treat depression — 治疗抑郁症"}
+{"lemma":"depression","kind":"collocation","body":"a bout of depression — 一阵情绪低谷"}
+{"lemma":"depression","kind":"confusable","body":"depression vs recession：recession 指较常见的经济衰退（通常连续两个季度萎缩）；depression 指程度深重、持续多年的全面经济萧条（如 1930 年代大萧条）。"}
+{"lemma":"depression","kind":"learner_note","body":"注意语境分量：在英语里 depression 常指需要医疗干预的“抑郁症”（suffer from depression），不要把平时一时心情不好随便说成 I have depression，日常说“有点郁闷/沮丧”用 I feel a bit down 或 depressed 更准确。","sense_id":"persistent-low-mood-illness"}
+{"lemma":"incorporate","kind":"collocation","body":"incorporate A into B — 把甲融入乙之中"}
+{"lemma":"incorporate","kind":"collocation","body":"incorporate feedback — 采纳并融入反馈意见"}
+{"lemma":"incorporate","kind":"collocation","body":"incorporate new features — 加入新功能"}
+{"lemma":"incorporate","kind":"collocation","body":"incorporate a business — 注册成立公司"}
+{"lemma":"incorporate","kind":"collocation","body":"be incorporated into something — 被并入某事物"}
+{"lemma":"incorporate","kind":"confusable","body":"incorporate vs include：include 仅表示“清单或范围内包含”；incorporate 强调把新元素有机地吸收并融合成原有体系的一部分。"}
+{"lemma":"incorporate","kind":"learner_note","body":"写英文论文或项目汇报时，incorporate 是非常地道的学术高阶动词，最常搭配介词 into：We incorporated our tutor's comments into the final draft。不要误搭配成 incorporate with。","sense_id":"include-as-a-part"}
+{"lemma":"spiritual","kind":"collocation","body":"spiritual growth — 心灵成长"}
+{"lemma":"spiritual","kind":"collocation","body":"spiritual beliefs — 精神信仰；宗教信仰"}
+{"lemma":"spiritual","kind":"collocation","body":"spiritual life — 精神生活"}
+{"lemma":"spiritual","kind":"collocation","body":"spiritual well-being — 心灵健康；精神安宁"}
+{"lemma":"spiritual","kind":"collocation","body":"a spiritual leader — 精神领袖"}
+{"lemma":"spiritual","kind":"confusable","body":"spiritual vs mental：mental 指大脑思维、认知与心理健康（mental health）；spiritual 指内在心灵、信念或宗教层面的精神世界，不可互换。"}
+{"lemma":"spiritual","kind":"learner_note","body":"不要把中文里的“精神压力大”或“精神健康”直译成 spiritual pressure / spiritual health，英语应说 mental stress / mental health；spiritual 多用于描述宗教信仰、冥想或深层的内心价值追求。","sense_id":"inner-or-religious"}
+{"lemma":"musical","kind":"collocation","body":"a musical instrument — 乐器"}
+{"lemma":"musical","kind":"collocation","body":"musical talent — 音乐天赋"}
+{"lemma":"musical","kind":"collocation","body":"a Broadway musical — 百老汇音乐剧"}
+{"lemma":"musical","kind":"collocation","body":"a musical comedy — 音乐喜剧"}
+{"lemma":"musical","kind":"collocation","body":"musical taste — 音乐品味"}
+{"lemma":"musical","kind":"confusable","body":"musical vs music：music 作定语表类别（music teacher）；musical 侧重与音乐相关或富有乐感（musical instrument）。"}
+{"lemma":"musical","kind":"learner_note","body":"注意两个常见搭配差别：“音乐课/音乐老师”常用名词 music 修饰（music class / music teacher），而“乐器”和“音乐天赋”固定用形容词 musical：play a musical instrument / have musical talent。","sense_id":"related-to-music"}
+{"lemma":"prayer","kind":"collocation","body":"say a prayer — 做祈祷；念一段祷文"}
+{"lemma":"prayer","kind":"collocation","body":"a silent prayer — 默默的祈祷"}
+{"lemma":"prayer","kind":"collocation","body":"answer someone's prayers — 如某人所愿；应验某人的祈祷"}
+{"lemma":"prayer","kind":"collocation","body":"a prayer room — 祈祷室"}
+{"lemma":"prayer","kind":"collocation","body":"in prayer — 在祈祷中"}
+{"lemma":"prayer","kind":"confusable","body":"prayer vs pray：pray 是动词（pray for peace）；prayer 是名词（say a prayer for peace），写作时注意区分词性。"}
+{"lemma":"prayer","kind":"learner_note","body":"表示“祈祷”时，搭配名词 prayer 常用动词 say（say a prayer），不用 do a prayer 或 make a prayer。国外大学校园里常见 multi-faith prayer room，指供不同信仰学生使用的“多信仰祈祷室”。","sense_id":"words-to-god"}
+{"lemma":"secondary","kind":"collocation","body":"secondary school — 中学"}
+{"lemma":"secondary","kind":"collocation","body":"secondary education — 中等教育"}
+{"lemma":"secondary","kind":"collocation","body":"a secondary source — 二手文献；间接资料"}
+{"lemma":"secondary","kind":"collocation","body":"of secondary importance — 居于次要地位"}
+{"lemma":"secondary","kind":"collocation","body":"a secondary effect — 继发效应；次生影响"}
+{"lemma":"secondary","kind":"confusable","body":"secondary vs second：second 表顺序“第二”（second floor）；secondary 表“次要的”或“中级的、二手的”（secondary school）。"}
+{"lemma":"secondary","kind":"learner_note","body":"写学术论文查资料时，教授常强调区分 primary source（一手原始资料，如档案、实验数据）和 secondary source（二手文献，如综述、评论文章）；此外，英澳语境常说 secondary school（中学），美式则常说 high school。","sense_id":"high-school-education"}
+{"lemma":"journalist","kind":"collocation","body":"an investigative journalist — 调查记者"}
+{"lemma":"journalist","kind":"collocation","body":"a freelance journalist — 自由撰稿记者"}
+{"lemma":"journalist","kind":"collocation","body":"a broadcast journalist — 广播电视记者"}
+{"lemma":"journalist","kind":"collocation","body":"work as a journalist — 担任记者"}
+{"lemma":"journalist","kind":"collocation","body":"foreign journalists — 驻外记者"}
+{"lemma":"journalist","kind":"confusable","body":"journalist vs reporter：journalist 范围更广，涵盖采写、编辑、评论等所有新闻从业者；reporter 侧重跑一线采访并播报现场消息的出镜或文字记者。"}
+{"lemma":"journalist","kind":"learner_note","body":"不要把 journalist 误当成“学术期刊编辑”——虽然 journal 在大学里常指“学术期刊”，但 journalist 专指报社、网站、电视台的新闻记者或新闻工作者：She interns as a student journalist for the campus paper。","sense_id":"news-reporter"}
+{"lemma":"metre","kind":"collocation","body":"a square metre — 平方米"}
+{"lemma":"metre","kind":"collocation","body":"a cubic metre — 立方米"}
+{"lemma":"metre","kind":"collocation","body":"metres above sea level — 海拔……米"}
+{"lemma":"metre","kind":"collocation","body":"a 100-metre race — 百米赛跑"}
+{"lemma":"metre","kind":"collocation","body":"within a few metres of something — 距离某处几米之内"}
+{"lemma":"metre","kind":"confusable","body":"metre vs meter：metre 是英式拼法，表示长度单位“米”或诗歌格律；meter 在美式既表“米”也表“仪表”，在英式则专指水电表、计时器等计量表。"}
+{"lemma":"metre","kind":"learner_note","body":"数词与 metre 组成复合定语放在名词前时，metre 要用单数并加连字符：a 50-metre swimming pool（不说 a 50-metres pool）；作表语或独立使用时大于 1 用复数：The pool is 50 metres long。","sense_id":"metric-length-unit"}
+{"lemma":"scholar","kind":"collocation","body":"a visiting scholar — 访问学者"}
+{"lemma":"scholar","kind":"collocation","body":"a leading scholar — 权威学者"}
+{"lemma":"scholar","kind":"collocation","body":"a classical scholar — 古典文学学者"}
+{"lemma":"scholar","kind":"collocation","body":"a Rhodes scholar — 罗德奖学金获得者"}
+{"lemma":"scholar","kind":"collocation","body":"a legal scholar — 法学学者"}
+{"lemma":"scholar","kind":"confusable","body":"scholar vs student：student 泛指在读学生；scholar 指在某一领域钻研精深的专家学者，或在特定语境中指荣获某项知名奖学金的学生（a Fulbright scholar）。"}
+{"lemma":"scholar","kind":"learner_note","body":"读海外高校通知时常看到 visiting scholar（访问学者）和 Fulbright/Rhodes scholar（某奖学金得主）。注意开头 ch 读 /k/，发音为 /ˈskɒlə(r)/，和 school 一致。","sense_id":"academic-expert"}
+{"lemma":"climate","kind":"collocation","body":"climate change — 气候变化"}
+{"lemma":"climate","kind":"collocation","body":"a mild climate — 温和的气候"}
+{"lemma":"climate","kind":"collocation","body":"a tropical climate — 热带气候"}
+{"lemma":"climate","kind":"collocation","body":"the economic climate — 经济大环境"}
+{"lemma":"climate","kind":"collocation","body":"the political climate — 政治氛围；政治气候"}
+{"lemma":"climate","kind":"confusable","body":"climate vs weather：weather 指某地短时间内的晴雨冷暖（today's weather）；climate 指某地长年的总体气候特征，也可比喻社会、经济大环境。"}
+{"lemma":"climate","kind":"learner_note","body":"不要把“今天天气很好”说成 The climate is nice today，谈当天或本周冷暖晴雨要用 weather；climate 用来描述一个地区长年的气候类型（a humid climate），或比喻大环境（in the current economic climate）。","sense_id":"weather-pattern"}
+{"lemma":"russia","kind":"collocation","body":"in Russia — 在俄罗斯"}
+{"lemma":"russia","kind":"collocation","body":"travel across Russia — 横穿俄罗斯旅行"}
+{"lemma":"russia","kind":"collocation","body":"northern Russia — 俄罗斯北部"}
+{"lemma":"russia","kind":"collocation","body":"trade with Russia — 与俄罗斯的贸易"}
+{"lemma":"russia","kind":"confusable","body":"Russia vs Russian：Russia 是国家名“俄罗斯”；Russian 作形容词指“俄罗斯的”，作名词指“俄语”或“俄罗斯人”，切勿混用词性。"}
+{"lemma":"russia","kind":"learner_note","body":"Russia 是专有名词，句中任何位置都要首字母大写，且前面通常不加定冠词 the（说 in Russia，不说 in the Russia）；但用全称 the Russian Federation 时才加 the。","sense_id":"eurasian-country"}
+{"lemma":"cheese","kind":"collocation","body":"grated cheese — 擦碎的奶酪丝"}
+{"lemma":"cheese","kind":"collocation","body":"melted cheese — 融化的奶酪"}
+{"lemma":"cheese","kind":"collocation","body":"cream cheese — 奶油奶酪"}
+{"lemma":"cheese","kind":"collocation","body":"a slice of cheese — 一片奶酪"}
+{"lemma":"cheese","kind":"collocation","body":"macaroni and cheese — 芝士通心粉"}
+{"lemma":"cheese","kind":"confusable","body":"cheese vs butter：cheese 是由牛奶发酵凝结制成的奶酪（芝士）；butter 是从奶油搅打出的黄油，超市冷藏柜常摆在一起，但用途和口感不同。"}
+{"lemma":"cheese","kind":"learner_note","body":"cheese 泛指奶酪这种食材时通常不可数（some cheese / a slice of cheese）；但指“多种不同风味的奶酪”时可以作可数名词用复数：The market stall sells over twenty local cheeses。","sense_id":"dairy-block"}
+{"lemma":"childhood","kind":"collocation","body":"childhood memories — 童年回忆"}
+{"lemma":"childhood","kind":"collocation","body":"a childhood friend — 发小；儿时的朋友"}
+{"lemma":"childhood","kind":"collocation","body":"early childhood — 幼儿期；童年早期"}
+{"lemma":"childhood","kind":"collocation","body":"spend one's childhood in a place — 在某地度过童年"}
+{"lemma":"childhood","kind":"collocation","body":"childhood education — 儿童早期教育"}
+{"lemma":"childhood","kind":"confusable","body":"childhood vs youth：childhood 指从幼年到青春期前的“童年”；youth 指青少年及青年时期，范围比 childhood 更靠后。"}
+{"lemma":"childhood","kind":"learner_note","body":"表示“在我的童年时期”，英语常说 in my childhood 或 during my childhood；若笼统指“从童年时期起”，childhood 前常不加冠词：He has loved astronomy since childhood。","sense_id":"years-as-child"}
+{"lemma":"proceeding","kind":"collocation","body":"legal proceedings — 法律诉讼程序"}
+{"lemma":"proceeding","kind":"collocation","body":"conference proceedings — 会议论文集；会议录"}
+{"lemma":"proceeding","kind":"collocation","body":"court proceedings — 法庭审理程序"}
+{"lemma":"proceeding","kind":"collocation","body":"divorce proceedings — 离婚诉讼"}
+{"lemma":"proceeding","kind":"collocation","body":"start proceedings against someone — 对某人提起诉讼"}
+{"lemma":"proceeding","kind":"confusable","body":"proceedings vs procedure：procedure 指办事的标准流程或手术步骤（可单可复）；proceedings 几乎只用复数，专指法庭诉讼程序、正式活动进程或学术会议论文集。"}
+{"lemma":"proceeding","kind":"learner_note","body":"检索计算机或工程类文献时常遇到 conference proceedings（会议论文集），注意这里几乎总是用复数 proceedings，且作主语时通常配复数动词：The workshop proceedings are available through the campus library。","sense_id":"published-conference-record"}
+{"lemma":"cigarette","kind":"collocation","body":"a pack of cigarettes — 一包香烟"}
+{"lemma":"cigarette","kind":"collocation","body":"smoke a cigarette — 抽一支烟"}
+{"lemma":"cigarette","kind":"collocation","body":"light a cigarette — 点一支烟"}
+{"lemma":"cigarette","kind":"collocation","body":"cigarette smoke — 香烟烟雾"}
+{"lemma":"cigarette","kind":"collocation","body":"put out a cigarette — 掐灭香烟"}
+{"lemma":"cigarette","kind":"confusable","body":"cigarette vs cigar：cigarette 是纸卷细支香烟，通常带滤嘴；cigar 是整张烟叶卷成的粗雪茄。"}
+{"lemma":"cigarette","kind":"learner_note","body":"英语说“一包烟”美式常用 a pack of cigarettes，英式常用 a packet of cigarettes；“抽烟”直接说 smoke 或 smoke a cigarette，不说 eat/drink a cigarette。海外高校大多划定 smoke-free campus（无烟校园）。","sense_id":"tobacco-roll"}
+{"lemma":"moreover","kind":"collocation","body":"Moreover, ... — 此外，……（句首引出递进论点）"}
+{"lemma":"moreover","kind":"collocation","body":"...; moreover, ... — ……；而且，……（分号后衔接分句）"}
+{"lemma":"moreover","kind":"collocation","body":"..., and moreover, ... — ……，并且此外……"}
+{"lemma":"moreover","kind":"collocation","body":"... is, moreover, ... — ……此外还是……（句中插入语）"}
+{"lemma":"moreover","kind":"confusable","body":"moreover vs besides：moreover 较正式，常用于论文、报告补充强有力的新论据；besides 更偏口语，常在聊天时顺带补一句“况且、再说”。"}
+{"lemma":"moreover","kind":"confusable","body":"moreover vs however：moreover 表同向递进（此外、而且）；however 表语义转折（然而、不过），写作中切勿用反方向。"}
+{"lemma":"moreover","kind":"learner_note","body":"moreover 是连接副词而非并列连词，不能只用逗号连接两个完整句子（不能写 The room is cheap, moreover, it is quiet），应改用句号或分号隔开：The room is cheap; moreover, it is close to the subway。","sense_id":"in-addition-furthermore"}
+{"lemma":"bread","kind":"collocation","body":"a loaf of bread — 一条面包"}
+{"lemma":"bread","kind":"collocation","body":"a slice of bread — 一片面包"}
+{"lemma":"bread","kind":"collocation","body":"whole-wheat bread — 全麦面包"}
+{"lemma":"bread","kind":"collocation","body":"freshly baked bread — 新鲜出炉的面包"}
+{"lemma":"bread","kind":"collocation","body":"bread and butter — 涂黄油的面包；主要生计"}
+{"lemma":"bread","kind":"confusable","body":"bread vs toast：bread 是烤好的普通面包；toast 特指把面包片放进烤面包机再烤焦脆后的“吐司片”，同样通常不可数。"}
+{"lemma":"bread","kind":"learner_note","body":"bread 通常不可数，不要说 I bought two breads，应借助量词说 two loaves of bread（两条面包）或 two slices of bread（两片面包）。只有泛指不同种类的面包时才偶尔见到 breads（artisan breads）。","sense_id":"baked-loaf"}
+{"lemma":"subsequent","kind":"collocation","body":"subsequent events — 随后发生的事件"}
+{"lemma":"subsequent","kind":"collocation","body":"subsequent chapters — 后续章节"}
+{"lemma":"subsequent","kind":"collocation","body":"in subsequent years — 在随后的几年里"}
+{"lemma":"subsequent","kind":"collocation","body":"subsequent to something — 在某事之后"}
+{"lemma":"subsequent","kind":"collocation","body":"subsequent research — 后续研究"}
+{"lemma":"subsequent","kind":"confusable","body":"subsequent vs following：following 日常通用，常指紧接着的下一个（the following day）；subsequent 更正式书面，常用于论文、历史或新闻中指之后的一段时间或阶段。"}
+{"lemma":"subsequent","kind":"learner_note","body":"subsequent 表示“在……之后”作后置或表语搭配时，后面用介词 to，不用 of 或 after：Changes subsequent to the policy update lowered student transit fares。更常见的用法是直接作前置定语（subsequent studies）。","sense_id":"coming-afterward"}
+{"lemma":"currency","kind":"collocation","body":"foreign currency — 外币；外汇"}
+{"lemma":"currency","kind":"collocation","body":"local currency — 当地货币"}
+{"lemma":"currency","kind":"collocation","body":"currency exchange — 货币兑换"}
+{"lemma":"currency","kind":"collocation","body":"a single currency — 单一货币"}
+{"lemma":"currency","kind":"collocation","body":"digital currency — 数字货币"}
+{"lemma":"currency","kind":"confusable","body":"currency vs money：money 泛指钱财、资金（通常不可数）；currency 特指某个国家或地区法定的货币体系（如英镑、欧元），指多国货币时常用复数 currencies。"}
+{"lemma":"currency","kind":"learner_note","body":"出国换钱时，机场和市区的换汇柜台常写着 Currency Exchange，而不是 Money Exchange；问“能刷外币卡吗”或“按当地货币结算吗”时，用 local currency 非常地道：Always pay in the local currency at foreign ATMs。","sense_id":"money-system"}
+{"lemma":"graduate","kind":"collocation","body":"graduate from university — 从大学毕业"}
+{"lemma":"graduate","kind":"collocation","body":"graduate in a subject — 毕业于某专业"}
+{"lemma":"graduate","kind":"collocation","body":"a university graduate — 大学毕业生"}
+{"lemma":"graduate","kind":"collocation","body":"graduate school — 研究生院（美式）"}
+{"lemma":"graduate","kind":"collocation","body":"graduate student — 研究生（美式）"}
+{"lemma":"graduate","kind":"confusable","body":"graduate vs undergraduate：undergraduate 指正在读学士学位的本科生；graduate 指已拿到学位的毕业生，在美式英语中作定语还常指研究生（graduate student）。"}
+{"lemma":"graduate","kind":"learner_note","body":"表示“从某校毕业”，通常用不及物动词搭配 from：She graduated from Edinburgh in 2024（不说 graduated Edinburgh，尽管美式口语偶见及物用法）。表示“毕业于某专业”常用 in：graduate in computer science。同时注意动词读 /-eɪt/，名词读 /-ət/。","sense_id":"finish-degree"}
+{"lemma":"emotion","kind":"collocation","body":"mixed emotions — 百感交集；复杂的心情"}
+{"lemma":"emotion","kind":"collocation","body":"express one's emotions — 表达情感"}
+{"lemma":"emotion","kind":"collocation","body":"control one's emotions — 控制情绪"}
+{"lemma":"emotion","kind":"collocation","body":"human emotion — 人类情感"}
+{"lemma":"emotion","kind":"collocation","body":"with emotion — 充满感情地；激动地"}
+{"lemma":"emotion","kind":"confusable","body":"emotion vs feeling：feeling 范围更广，可指冷暖、疼痛等身体感觉，也可指直觉或情绪；emotion 专指较强烈的内心情感（喜怒哀惧等）。"}
+{"lemma":"emotion","kind":"learner_note","body":"表示泛指的“情感、激动”时 emotion 不可数（His voice trembled with emotion）；表示“多种具体情绪”时可数，常说 mixed emotions（百感交集）：I left my exchange city with mixed emotions。","sense_id":"strong-human-feeling"}
+{"lemma":"scream","kind":"collocation","body":"scream in fear — 吓得尖叫"}
+{"lemma":"scream","kind":"collocation","body":"scream for help — 大声呼救"}
+{"lemma":"scream","kind":"collocation","body":"scream at someone — 朝某人尖声大喊"}
+{"lemma":"scream","kind":"collocation","body":"let out a scream — 发出一声尖叫"}
+{"lemma":"scream","kind":"collocation","body":"a loud scream — 一声响亮的尖叫"}
+{"lemma":"scream","kind":"confusable","body":"scream vs shout：shout 指为了让远处的人听见或发怒时大声喊叫，声音不一定尖锐；scream 特指因惊恐、剧痛或狂喜发出的高音尖叫。"}
+{"lemma":"scream","kind":"learner_note","body":"“朝某人尖叫/吼叫”搭配介词 at（scream at someone），“大声呼救”用 scream for help，“吓得尖叫”用 scream in fear 或 scream with terror；不要把“大声提醒同学”误说成 scream to him，日常大声喊人用 shout to him 更合适。","sense_id":"cry-out-loudly"}
+{"lemma":"dramatic","kind":"collocation","body":"a dramatic increase — 急剧增长"}
+{"lemma":"dramatic","kind":"collocation","body":"a dramatic drop — 急剧下降"}
+{"lemma":"dramatic","kind":"collocation","body":"a dramatic change — 翻天覆地的变化"}
+{"lemma":"dramatic","kind":"collocation","body":"dramatic effect — 戏剧效果；震撼效果"}
+{"lemma":"dramatic","kind":"collocation","body":"a dramatic turnaround — 戏剧性的逆转"}
+{"lemma":"dramatic","kind":"confusable","body":"dramatic vs drastic：dramatic 强调变化幅度大且引人注目（褒贬皆可）；drastic 强调采取极端严厉、大刀阔斧的措施（drastic measures）。"}
+{"lemma":"dramatic","kind":"learner_note","body":"注意副词拼写陷阱：dramatic 变副词不是 dramaticly，而是加 -ally 写成 dramatically（a dramatically lower cost）。图表写作中搭配 rise、fall、drop、increase 非常地道。","sense_id":"sudden-and-striking"}
+{"lemma":"universe","kind":"collocation","body":"the whole universe — 整个宇宙"}
+{"lemma":"universe","kind":"collocation","body":"the origin of the universe — 宇宙的起源"}
+{"lemma":"universe","kind":"collocation","body":"a parallel universe — 平行宇宙"}
+{"lemma":"universe","kind":"collocation","body":"the expanding universe — 膨胀中的宇宙"}
+{"lemma":"universe","kind":"collocation","body":"explore the universe — 探索宇宙"}
+{"lemma":"universe","kind":"confusable","body":"universe vs space：space 指地球大气层外的太空区域（通常不加 the，如 travel in space）；the universe 指包含所有星系、时间与物质的整个宇宙，通常带定冠词 the。"}
+{"lemma":"universe","kind":"learner_note","body":"谈论我们所处的宇宙时，universe 前通常加定冠词 the（in the universe），不要漏掉 the；只有在科幻作品或物理学谈论“平行宇宙/多个宇宙”时才会用 a parallel universe 或 multiple universes。","sense_id":"all-of-space"}
+{"lemma":"alter","kind":"collocation","body":"alter a plan — 调整计划"}
+{"lemma":"alter","kind":"collocation","body":"alter clothes — 改衣服尺寸"}
+{"lemma":"alter","kind":"collocation","body":"alter the course of something — 改变某事的进程"}
+{"lemma":"alter","kind":"collocation","body":"alter one's appearance — 改变外貌"}
+{"lemma":"alter","kind":"collocation","body":"significantly alter something — 显著改变某事物"}
+{"lemma":"alter","kind":"confusable","body":"alter vs change：change 最宽泛，可指彻底替换（change clothes 换一身衣服）；alter 多指在原物基础上微调或修改（alter a coat 把大衣改合身）。"}
+{"lemma":"alter","kind":"confusable","body":"alter vs altar：两者发音相同（/ˈɔːltə(r)/），但 alter 是动词“改变、修改”，altar 是名词“祭坛、圣坛”。"}
+{"lemma":"alter","kind":"learner_note","body":"在国外找裁缝改裤脚或收腰时，动词要用 alter（名词 alterations），不要说 change my pants——change 指换掉另一条裤子，alter 才指把同一件衣服改合身：The dry cleaner near campus can alter these sleeves。","sense_id":"modify-slightly"}
+{"lemma":"deeply","kind":"collocation","body":"deeply moved — 深受感动"}
+{"lemma":"deeply","kind":"collocation","body":"deeply grateful — 深表感激"}
+{"lemma":"deeply","kind":"collocation","body":"breathe deeply — 深呼吸"}
+{"lemma":"deeply","kind":"collocation","body":"deeply concerned about something — 对某事深感担忧"}
+{"lemma":"deeply","kind":"collocation","body":"care deeply about something — 非常在乎某事"}
+{"lemma":"deeply","kind":"collocation","body":"deeply rooted — 根深蒂固的"}
+{"lemma":"deeply","kind":"confusable","body":"deeply vs deep：表具体空间深度常直接用副词 deep（dive deep）；表抽象情感、程度或深呼吸用 deeply（deeply moved）。"}
+{"lemma":"deeply","kind":"learner_note","body":"写英文感谢信或道歉信时，用 deeply 替代普通的 very 会更真诚自然：I am deeply grateful for your guidance / I am deeply sorry for the late submission。但说“深入海底”等具体距离时通常用副词 deep，如 go deep underground。","sense_id":"strongly-or-intensely"}
+{"lemma":"rarely","kind":"collocation","body":"rarely seen — 罕见的；少见的"}
+{"lemma":"rarely","kind":"collocation","body":"rarely ever — 几乎从不"}
+{"lemma":"rarely","kind":"collocation","body":"only rarely — 仅仅偶尔；极少"}
+{"lemma":"rarely","kind":"collocation","body":"rarely do something — 很少做某事"}
+{"lemma":"rarely","kind":"collocation","body":"Rarely have I ... — 我很少……（句首倒装强调）"}
+{"lemma":"rarely","kind":"confusable","body":"rarely vs seldom：两者都意为“很少”，意思几乎相同；rarely 在现代日常口语和新闻中更常见，seldom 语气略偏书面或正式。"}
+{"lemma":"rarely","kind":"learner_note","body":"rarely 本身已含否定意义，不要和 not 连用造成双重否定（不说 I don't rarely cook，应说 I rarely cook）。写作中将其置于句首可作部分倒装提升句式丰富度：Rarely does this small cafe stay quiet on weekends。","sense_id":"seldom"}
+{"lemma":"extension","kind":"collocation","body":"ask for an extension — 申请延期"}
+{"lemma":"extension","kind":"collocation","body":"grant an extension — 批准延期"}
+{"lemma":"extension","kind":"collocation","body":"a visa extension — 签证延期"}
+{"lemma":"extension","kind":"collocation","body":"an extension number — 分机号码"}
+{"lemma":"extension","kind":"collocation","body":"an extension cord — 电源延长线；插线板"}
+{"lemma":"extension","kind":"collocation","body":"a browser extension — 浏览器插件；扩展程序"}
+{"lemma":"extension","kind":"confusable","body":"extension vs expansion：extension 侧重时间上的延期、线路延伸或房屋加建；expansion 侧重体积、业务规模或领土的扩张膨胀。"}
+{"lemma":"extension","kind":"learner_note","body":"国外大学写作业赶不上截止日期，发邮件向教授申请延期最地道的说法是 request/ask for a short extension on the assignment；申请签证延期则是 apply for a visa extension。","sense_id":"extra-time"}
+{"lemma":"prize","kind":"collocation","body":"win first prize — 获得一等奖"}
+{"lemma":"prize","kind":"collocation","body":"prize money — 奖金"}
+{"lemma":"prize","kind":"collocation","body":"a Nobel Prize — 诺贝尔奖"}
+{"lemma":"prize","kind":"collocation","body":"a prize draw — 抽奖活动"}
+{"lemma":"prize","kind":"collocation","body":"prize something highly — 高度珍视某物"}
+{"lemma":"prize","kind":"confusable","body":"prize vs price：prize（/praɪz/）指竞赛或抽奖赢得的奖品、奖金，也可作动词表珍视；price（/praɪs/）指商品价格或代价。"}
+{"lemma":"prize","kind":"confusable","body":"prize vs award：prize 多指在比赛、竞赛或抽奖中凭名次赢取的奖品或奖金；award 多指官方评委会基于成就或贡献正式颁发的奖项或资助金。"}
+{"lemma":"prize","kind":"learner_note","body":"表示“赢得一等奖”习惯说 win first prize（常不加冠词 the），或 win a prize for something。注意区分发音：prize 尾音是浊辅音 /z/，price 尾音是清辅音 /s/，口语中要发清楚以免听混。","sense_id":"award-for-winning"}
+{"lemma":"lucky","kind":"collocation","body":"be lucky to do something — 有幸做某事"}
+{"lemma":"lucky","kind":"collocation","body":"get lucky — 走运；碰巧成功"}
+{"lemma":"lucky","kind":"collocation","body":"a lucky guess — 蒙对了；碰巧猜中"}
+{"lemma":"lucky","kind":"collocation","body":"a lucky break — 难得的好机会；转机"}
+{"lemma":"lucky","kind":"collocation","body":"a lucky charm — 护身符；吉祥物"}
+{"lemma":"lucky","kind":"confusable","body":"lucky vs fortunate：lucky 日常通用，偏口语，多指靠运气碰巧遇上好事；fortunate 较正式，常用于感谢自己拥有良好条件或躲过厄运。"}
+{"lemma":"lucky","kind":"learner_note","body":"祝别人好运时，英语通常说 Good luck!（名词 luck），而不说 Be lucky!。说“我很幸运能做某事”最自然的句型是 I'm lucky to do something：I was lucky to find a sunny studio near the train station。","sense_id":"having-good-fortune"}
+{"lemma":"drag","kind":"collocation","body":"drag and drop — 拖放；拖拽操作"}
+{"lemma":"drag","kind":"collocation","body":"drag one's feet — 拖拖拉拉；故意拖延"}
+{"lemma":"drag","kind":"collocation","body":"drag on — 拖延太久；冗长乏味"}
+{"lemma":"drag","kind":"collocation","body":"drag someone into something — 把某人卷入某事"}
+{"lemma":"drag","kind":"collocation","body":"drag a heavy suitcase — 拖着沉重的行李箱"}
+{"lemma":"drag","kind":"confusable","body":"drag vs pull：pull 泛指一切“拉”的动作，可轻可重（pull the door）；drag 强调物体很沉或对方不情愿，费劲地沿地面或屏幕一路拖着走。"}
+{"lemma":"drag","kind":"learner_note","body":"注意动词变形要双写 g：dragged、dragging，切勿漏写写成 draged。此外，表达“某事拖拖拉拉没完没了”常用不及物短语 drag on：The registration meeting dragged on for nearly three hours。","sense_id":"pull-heavily"}
+{"lemma":"airline","kind":"collocation","body":"a budget airline — 廉价航空公司"}
+{"lemma":"airline","kind":"collocation","body":"an airline ticket — 机票"}
+{"lemma":"airline","kind":"collocation","body":"airline passengers — 航空旅客"}
+{"lemma":"airline","kind":"collocation","body":"a major airline — 大型航空公司"}
+{"lemma":"airline","kind":"collocation","body":"book directly with an airline — 直接在航空公司官网订票"}
+{"lemma":"airline","kind":"confusable","body":"airline vs flight：airline 指航空公司（British Airways）；flight 指具体航班（my flight to Tokyo），延误的是 flight。"}
+{"lemma":"airline","kind":"learner_note","body":"坐飞机出国时别混淆 airline 和 flight：“我搭的航班延误了”要说 My flight was delayed，而不是 My airline was delayed；“这家航空公司允许免费托运两件行李”才用 This airline allows two checked bags。","sense_id":"carrier"}
+{"lemma":"mill","kind":"collocation","body":"a flour mill — 面粉厂；磨面坊"}
+{"lemma":"mill","kind":"collocation","body":"a paper mill — 造纸厂"}
+{"lemma":"mill","kind":"collocation","body":"a pepper mill — 胡椒研磨器"}
+{"lemma":"mill","kind":"collocation","body":"a coffee mill — 咖啡磨豆机"}
+{"lemma":"mill","kind":"collocation","body":"run of the mill — 普通的；平淡无奇的"}
+{"lemma":"mill","kind":"confusable","body":"mill vs factory：factory 泛指各类制造工厂（car factory）；mill 多用于传统原料加工厂（如面粉、造纸、纺织、钢铁厂）或桌面小型研磨器（pepper mill）。"}
+{"lemma":"mill","kind":"learner_note","body":"去英美餐厅或超市买厨具时，pepper mill 指手拧的“胡椒研磨器”，并不是大型工厂；此外在英国曼彻斯特等工业城市游览时，常见历史建筑改造成的 cotton mill（旧棉纺厂）公寓或博物馆。","sense_id":"grain-grinding-building"}
+{"lemma":"possess","kind":"collocation","body":"possess a skill — 具备一项技能"}
+{"lemma":"possess","kind":"collocation","body":"possess great patience — 拥有极大耐心"}
+{"lemma":"possess","kind":"collocation","body":"possess wealth — 拥有财富"}
+{"lemma":"possess","kind":"collocation","body":"possess a valid passport — 持有有效护照"}
+{"lemma":"possess","kind":"collocation","body":"possess the ability to do something — 具备做某事的能力"}
+{"lemma":"possess","kind":"confusable","body":"possess vs own：own 侧重法律产权（own a house）；possess 更正式，既可指拥有财物，也常指具备品质或才能（possess skills）。"}
+{"lemma":"possess","kind":"learner_note","body":"possess 表示“拥有、具有”时是状态动词，通常不用于进行时（不说 He is possessing a car，应说 He possesses/owns a car）。写求职简历或个人陈述时，用 possess strong communication skills 显得很得体。","sense_id":"own-or-have"}
+{"lemma":"agenda","kind":"collocation","body":"on the agenda — 在议程上；列入计划"}
+{"lemma":"agenda","kind":"collocation","body":"set the agenda — 制定议程；主导讨论方向"}
+{"lemma":"agenda","kind":"collocation","body":"a hidden agenda — 不可告人的动机；隐藏意图"}
+{"lemma":"agenda","kind":"collocation","body":"top of the agenda — 首要议题；头等大事"}
+{"lemma":"agenda","kind":"collocation","body":"a political agenda — 政治议程"}
+{"lemma":"agenda","kind":"confusable","body":"agenda vs schedule：schedule 侧重按时间点排好的日程表或时刻表（train schedule）；agenda 侧重会议要逐项讨论的议题清单或机构推进的目标清单。"}
+{"lemma":"agenda","kind":"learner_note","body":"agenda 原为拉丁语复数，但在现代英语中已完全作单数可数名词使用（复数 agendas），搭配单数动词：The agenda for tomorrow's club meeting is already posted online。“排在首要位置”常说 high on the agenda。","sense_id":"meeting-list"}
+{"lemma":"tower","kind":"collocation","body":"a clock tower — 钟楼"}
+{"lemma":"tower","kind":"collocation","body":"a water tower — 水塔"}
+{"lemma":"tower","kind":"collocation","body":"tower over someone or something — 高耸于……之上；远高于"}
+{"lemma":"tower","kind":"collocation","body":"a tower block — 高楼大厦；塔楼住宅（英式）"}
+{"lemma":"tower","kind":"collocation","body":"a control tower — 机场控制塔台"}
+{"lemma":"tower","kind":"confusable","body":"tower vs skyscraper：skyscraper 专指现代城市里极高的摩天写字楼或住宅；tower 涵盖范围更广，包括古钟楼、教堂尖塔、信号塔及住宅塔楼。"}
+{"lemma":"tower","kind":"learner_note","body":"作动词表示“高耸于……之上”或“身材远高于某人”时，tower 是不及物动词，后面常搭配介词 over 或 above：The new glass science building towers over the older brick cottages。","sense_id":"rise-far-above"}
+{"lemma":"bother","kind":"collocation","body":"sorry to bother you — 不好意思打扰一下"}
+{"lemma":"bother","kind":"collocation","body":"not bother to do something — 懒得做某事；不费心做某事"}
+{"lemma":"bother","kind":"collocation","body":"not bother doing something — 不费事去做某事"}
+{"lemma":"bother","kind":"collocation","body":"can't be bothered to do something — 懒得做某事（口语）"}
+{"lemma":"bother","kind":"collocation","body":"bother someone with something — 拿某事烦扰某人"}
+{"lemma":"bother","kind":"collocation","body":"no bother at all — 一点也不麻烦"}
+{"lemma":"bother","kind":"confusable","body":"bother vs disturb：bother 偏口语，常用于礼貌插话（Sorry to bother you）；disturb 强调打断专注、睡眠或破坏安静（Do not disturb）。"}
+{"lemma":"bother","kind":"learner_note","body":"表达“懒得做某事”时，not bother 后既可接 to do，也可接 doing：Don't bother cooking tonight（今晚别费事做饭了）。另外英美学生口语超常用 I can't be bothered（我懒得弄了），注意这里用被动形式 be bothered。","sense_id":"make-the-effort"}
+{"lemma":"arrest","kind":"collocation","body":"under arrest — 被捕；处于拘捕状态"}
+{"lemma":"arrest","kind":"collocation","body":"arrest someone for something — 因某事逮捕某人"}
+{"lemma":"arrest","kind":"collocation","body":"make an arrest — 实施逮捕"}
+{"lemma":"arrest","kind":"collocation","body":"cardiac arrest — 心脏骤停"}
+{"lemma":"arrest","kind":"collocation","body":"house arrest — 软禁"}
+{"lemma":"arrest","kind":"confusable","body":"arrest vs catch：catch 泛指抓住逃跑的人或接住物体（catch a thief）；arrest 专指警方依法正式拘捕并带回警局。"}
+{"lemma":"arrest","kind":"learner_note","body":"表示“因某罪名逮捕某人”，搭配介词 for（不用 because of）：Police arrested two suspects for bicycle theft near the station。“处于被捕状态”则是固定短语 under arrest，中间不加冠词。","sense_id":"police-detain"}
+{"lemma":"primarily","kind":"collocation","body":"primarily because of something — 主要因为某事"}
+{"lemma":"primarily","kind":"collocation","body":"be primarily used for something — 主要用于某事"}
+{"lemma":"primarily","kind":"collocation","body":"focus primarily on something — 主要聚焦于某事"}
+{"lemma":"primarily","kind":"collocation","body":"aimed primarily at someone — 主要面向某群体"}
+{"lemma":"primarily","kind":"collocation","body":"be primarily responsible for something — 主要负责某事"}
+{"lemma":"primarily","kind":"confusable","body":"primarily vs mainly：mainly 日常通用；primarily 偏书面正式，强调在多个原因或用途中居于首要位置。"}
+{"lemma":"primarily","kind":"learner_note","body":"写英文论文解释原因或界定范围时，primarily 通常紧挨着它修饰的介词短语或从句：The study focuses primarily on first-year students。不要受中文“首先”影响把它当成列举序号词（列举第一点请用 First 或 Firstly）。","sense_id":"mainly-or-chiefly"}
+{"lemma":"premise","kind":"collocation","body":"on the premise that ... — 基于……的前提"}
+{"lemma":"premise","kind":"collocation","body":"a basic premise — 基本前提"}
+{"lemma":"premise","kind":"collocation","body":"a false premise — 错误的前提"}
+{"lemma":"premise","kind":"collocation","body":"on the premises — 在场所内；在店内或校内"}
+{"lemma":"premise","kind":"collocation","body":"off the premises — 在场所外"}
+{"lemma":"premise","kind":"collocation","body":"business premises — 营业场所"}
+{"lemma":"premise","kind":"confusable","body":"premise vs promise：premise（/ˈpremɪs/）指前提或营业场所；promise（/ˈprɒmɪs/）指承诺，两者只差一个字母 e 与 o。"}
+{"lemma":"premise","kind":"learner_note","body":"表示“公司、学校或商店的房屋及场地”时，几乎总是用复数 premises，常见告示如 No smoking on the premises（本场所禁止吸烟），不要漏掉词尾 s 写成 on the premise。","sense_id":"business-building-grounds"}
+{"lemma":"coat","kind":"collocation","body":"a winter coat — 冬季大衣"}
+{"lemma":"coat","kind":"collocation","body":"a lab coat — 实验服；白大褂"}
+{"lemma":"coat","kind":"collocation","body":"put on a coat — 穿上外套"}
+{"lemma":"coat","kind":"collocation","body":"a coat of paint — 一层油漆"}
+{"lemma":"coat","kind":"collocation","body":"a thick coat — 厚外套；浓密皮毛"}
+{"lemma":"coat","kind":"confusable","body":"coat vs jacket：coat 通常衣身较长、质地偏厚（如风衣、呢大衣）；jacket 多指齐腰或齐臀的短夹克。"}
+{"lemma":"coat","kind":"learner_note","body":"进化学或生物实验室必须穿的白大褂叫 lab coat，不要直译成 white clothes；搬进旧公寓自己粉刷墙面时，“刷两遍漆”地道说法是 apply two coats of paint。","sense_id":"outer-garment"}
+{"lemma":"funding","kind":"collocation","body":"research funding — 科研经费"}
+{"lemma":"funding","kind":"collocation","body":"government funding — 政府拨款"}
+{"lemma":"funding","kind":"collocation","body":"secure funding — 获得资金；争取到拨款"}
+{"lemma":"funding","kind":"collocation","body":"cut funding for something — 削减某项经费"}
+{"lemma":"funding","kind":"collocation","body":"lack of funding — 资金短缺"}
+{"lemma":"funding","kind":"collocation","body":"apply for funding — 申请资助经费"}
+{"lemma":"funding","kind":"confusable","body":"funding vs fund：funding 通常不可数，指某项目获得的资金来源或拨款支持；fund 可数，常指专门设立的某支基金（a scholarship fund）。"}
+{"lemma":"funding","kind":"learner_note","body":"funding 是不可数名词，不能说 a funding 或 many fundings；表达“拿到科研经费”常用 receive/secure/get funding，说“经费被削减”用 funding cuts。申请海外硕博时常见 full funding（全额资助）。","sense_id":"financial-support-money"}
+{"lemma":"analyse","kind":"collocation","body":"analyse data — 分析数据"}
+{"lemma":"analyse","kind":"collocation","body":"analyse a sample — 化验样本"}
+{"lemma":"analyse","kind":"collocation","body":"analyse the results — 分析结果"}
+{"lemma":"analyse","kind":"collocation","body":"analyse a problem — 剖析问题"}
+{"lemma":"analyse","kind":"collocation","body":"closely analyse something — 仔细分析某事物"}
+{"lemma":"analyse","kind":"confusable","body":"analyse vs analyze：两者语义和发音完全相同，analyse 是英式拼法，analyze 是美式拼法，同一份作业中需保持一致。"}
+{"lemma":"analyse","kind":"learner_note","body":"去英国或澳大利亚留学写论文时，使用英式拼法 analyse（过去式 analysed）；去美国留学则统一用 analyze（analyzed）。另外，不要混淆动词第三人称单数 analyses（/ˈænəlaɪzɪz/）与名词复数 analyses（/əˈnæləsiːz/）。","sense_id":"examine-in-detail"}
+{"lemma":"therapy","kind":"collocation","body":"physical therapy — 物理治疗；康复理疗"}
+{"lemma":"therapy","kind":"collocation","body":"go to therapy — 接受心理咨询或治疗"}
+{"lemma":"therapy","kind":"collocation","body":"speech therapy — 言语治疗"}
+{"lemma":"therapy","kind":"collocation","body":"music therapy — 音乐疗法"}
+{"lemma":"therapy","kind":"collocation","body":"group therapy — 团体心理治疗"}
+{"lemma":"therapy","kind":"confusable","body":"therapy vs treatment：treatment 泛指各种医疗诊治（包括吃药、开刀）；therapy 特指不用手术、持续进行的理疗、放疗或心理咨询疗法。"}
+{"lemma":"therapy","kind":"learner_note","body":"在欧美大学校园里，谈论去校心理咨询中心接受定期心理疏导时，学生常很自然地说 I'm in therapy 或 I go to therapy once a week（不可数，不加冠词 a）。做复数 therapies 时指多种不同疗法。","sense_id":"mental-health-counseling"}
+{"lemma":"schedule","kind":"collocation","body":"on schedule — 按计划；准时"}
+{"lemma":"schedule","kind":"collocation","body":"behind schedule — 落后于预定进度"}
+{"lemma":"schedule","kind":"collocation","body":"ahead of schedule — 提前完成；超前于计划"}
+{"lemma":"schedule","kind":"collocation","body":"a busy schedule — 繁忙的日程"}
+{"lemma":"schedule","kind":"collocation","body":"a class schedule — 课程表"}
+{"lemma":"schedule","kind":"collocation","body":"schedule a meeting — 安排一次会议"}
+{"lemma":"schedule","kind":"confusable","body":"schedule vs timetable：schedule 兼指日程安排、进度表与车次时刻（美式高频）；timetable 在英式更常用于学校课表或公交火车时刻表。"}
+{"lemma":"schedule","kind":"learner_note","body":"表示“按计划定于某时间做某事”，常用被动结构 be scheduled for + 时间 / be scheduled to do：My advisor meeting is scheduled for three o'clock。注意英美读音差异：英式开头常发 /ʃ/，美式发 /sk/。","sense_id":"timetable"}
+{"lemma":"spokesman","kind":"collocation","body":"a government spokesman — 政府发言人"}
+{"lemma":"spokesman","kind":"collocation","body":"a company spokesman — 公司发言人"}
+{"lemma":"spokesman","kind":"collocation","body":"an official spokesman — 官方发言人"}
+{"lemma":"spokesman","kind":"collocation","body":"act as a spokesman for someone — 担任某方的发言人"}
+{"lemma":"spokesman","kind":"confusable","body":"spokesman vs spokesperson：spokesman 特指男性发言人（女性用 spokeswoman）；spokesperson 不区分性别，现代新闻和正式写作中更为常用。"}
+{"lemma":"spokesman","kind":"learner_note","body":"注意两个细节：第一，复数是不规则变化 spokesmen（不是 spokesmans）；第二，现代英美大学与媒体在不确定性别或泛指职务时，普遍优先使用性别中立的 spokesperson，例如 a university spokesperson。","sense_id":"official-male-speaker"}
+{"lemma":"sad","kind":"collocation","body":"feel sad about something — 为某事感到难过"}
+{"lemma":"sad","kind":"collocation","body":"sad news — 令人伤心的消息"}
+{"lemma":"sad","kind":"collocation","body":"a sad story — 悲伤的故事"}
+{"lemma":"sad","kind":"collocation","body":"look sad — 看起来闷闷不乐"}
+{"lemma":"sad","kind":"collocation","body":"it is sad that ... — 遗憾的是……"}
+{"lemma":"sad","kind":"confusable","body":"sad vs upset：sad 侧重悲伤、惋惜、低落；upset 既可指难过，也常含心烦意乱、生气或被冒犯的情绪。"}
+{"lemma":"sad","kind":"learner_note","body":"比较级和最高级要双写 d：sadder、saddest。表示“因某事感到难过”常用 sad about something 或 sad to hear/see something：I was sad to leave my exchange friends at the end of June。","sense_id":"feeling-unhappy"}
+{"lemma":"communist","kind":"collocation","body":"the Communist Party — 共产党"}
+{"lemma":"communist","kind":"collocation","body":"a communist country — 社会主义/共产主义国家"}
+{"lemma":"communist","kind":"collocation","body":"communist ideology — 共产主义意识形态"}
+{"lemma":"communist","kind":"collocation","body":"a communist party member — 共产党员"}
+{"lemma":"communist","kind":"confusable","body":"communist vs socialist：两词在政治学与历史课上常并列讨论：communist 指共产主义（者）的；socialist 指社会主义（者）的，涉及具体政党名称时需按专名区分。"}
+{"lemma":"communist","kind":"learner_note","body":"在历史或政治课写作中，特指某一具体政党名称时首字母要大写（the Communist Party）；泛指意识形态或一般概念时则用小写（communist ideas / early communists）。","sense_id":"of-communism"}
+{"lemma":"pollution","kind":"collocation","body":"air pollution — 空气污染"}
+{"lemma":"pollution","kind":"collocation","body":"water pollution — 水污染"}
+{"lemma":"pollution","kind":"collocation","body":"noise pollution — 噪音污染"}
+{"lemma":"pollution","kind":"collocation","body":"reduce pollution — 减少污染"}
+{"lemma":"pollution","kind":"collocation","body":"environmental pollution — 环境污染"}
+{"lemma":"pollution","kind":"collocation","body":"plastic pollution — 塑料污染"}
+{"lemma":"pollution","kind":"confusable","body":"pollution vs contamination：pollution 多指空气、河流、海洋等大环境污染；contamination 侧重食物、饮水、实验样本被细菌或化学物质沾染变质。"}
+{"lemma":"pollution","kind":"learner_note","body":"pollution 是不可数名词，写作中不要写 a serious pollution 或 many pollutions，应说 serious air pollution 或 different types of pollution：Cycling instead of driving helps cut urban air pollution。","sense_id":"environmental-harm"}
+{"lemma":"constitution","kind":"collocation","body":"a written constitution — 成文宪法"}
+{"lemma":"constitution","kind":"collocation","body":"amend the constitution — 修订宪法"}
+{"lemma":"constitution","kind":"collocation","body":"under the constitution — 根据宪法"}
+{"lemma":"constitution","kind":"collocation","body":"a strong constitution — 强健的体质"}
+{"lemma":"constitution","kind":"collocation","body":"a club constitution — 社团章程"}
+{"lemma":"constitution","kind":"confusable","body":"constitution vs law：law 泛指各类法律法规或单条法律；constitution 指国家最高效力的根本大法“宪法”，或社团、组织的最高章程。"}
+{"lemma":"constitution","kind":"learner_note","body":"特指某国现行宪法时（如美国宪法）通常首字母大写并加 the：under the US Constitution；泛指社团章程或人的“体质”时则小写且常与不定冠词连用：a student club constitution / a healthy constitution。","sense_id":"supreme-law"}
+{"lemma":"implement","kind":"collocation","body":"implement a policy — 实施一项政策"}
+{"lemma":"implement","kind":"collocation","body":"implement a plan — 执行计划"}
+{"lemma":"implement","kind":"collocation","body":"implement changes — 落实改革或改动"}
+{"lemma":"implement","kind":"collocation","body":"implement a new system — 部署新系统"}
+{"lemma":"implement","kind":"collocation","body":"fully implement something — 全面落实某事"}
+{"lemma":"implement","kind":"confusable","body":"implement vs carry out：两者都表“执行、落实”；carry out 较口语通用，常接任务、调查、实验；implement 更正式书面，常接政策、计划、制度或软件功能。"}
+{"lemma":"implement","kind":"learner_note","body":"注意 implement 既可作动词“实施”（尾音读 /-ment/），也可作名词“工具、器具”（如 farm implements，尾音弱读 /-mənt/）。作动词时直接接宾语，不说 implement on a plan，应说 implement a plan。","sense_id":"put-into-action"}
+{"lemma":"purchase","kind":"collocation","body":"make a purchase — 进行购买；买东西"}
+{"lemma":"purchase","kind":"collocation","body":"proof of purchase — 购买凭证；小票"}
+{"lemma":"purchase","kind":"collocation","body":"purchase tickets online — 在网上购票"}
+{"lemma":"purchase","kind":"collocation","body":"a major purchase — 大额消费；大件采购"}
+{"lemma":"purchase","kind":"collocation","body":"purchase price — 购买价格"}
+{"lemma":"purchase","kind":"confusable","body":"purchase vs buy：buy 是日常口语最常用的“买”；purchase 语气较正式，常用于网购界面、商业采购、房产交易或作名词指“所购商品”。"}
+{"lemma":"purchase","kind":"learner_note","body":"退换商品或申请学校报销时，客服常要求提供 proof of purchase（购买凭证/收据）。purchase 既可作动词（purchase a transit pass），也可作可数名词表示“买到的东西”（a recent purchase）。","sense_id":"buy-formally"}
+{"lemma":"gene","kind":"collocation","body":"pass on a gene — 遗传某种基因"}
+{"lemma":"gene","kind":"collocation","body":"a gene mutation — 基因突变"}
+{"lemma":"gene","kind":"collocation","body":"gene editing — 基因编辑"}
+{"lemma":"gene","kind":"collocation","body":"gene therapy — 基因疗法"}
+{"lemma":"gene","kind":"collocation","body":"carry a gene — 携带某种基因"}
+{"lemma":"gene","kind":"confusable","body":"gene vs jeans：gene（复数 genes）指生物遗传基因；jeans（恒用复数）指牛仔裤，两者同音（/dʒiːnz/），听力和拼写时需靠语境区分。"}
+{"lemma":"gene","kind":"learner_note","body":"日常口语里常用 in someone's genes 表示“天生的、家族遗传的”（Musical talent runs in her genes）。注意读音是 /dʒiːn/，不要读成 /ɡiːn/。","sense_id":"hereditary-dna-unit"}
+{"lemma":"steel","kind":"collocation","body":"stainless steel — 不锈钢"}
+{"lemma":"steel","kind":"collocation","body":"the steel industry — 钢铁工业"}
+{"lemma":"steel","kind":"collocation","body":"a steel bridge — 钢结构桥梁"}
+{"lemma":"steel","kind":"collocation","body":"nerves of steel — 钢铁般的意志；沉着冷静"}
+{"lemma":"steel","kind":"collocation","body":"steel yourself for something — 硬起心肠应对某事；鼓足勇气"}
+{"lemma":"steel","kind":"confusable","body":"steel vs steal：两者发音相同（/stiːl/），steel 是名词“钢铁”，steal 是动词“偷窃”。"}
+{"lemma":"steel","kind":"confusable","body":"steel vs iron：iron 指化学元素铁或生铁、熨斗；steel 指铁与碳冶炼而成的钢，强度更高、常用于建筑和不锈钢器具。"}
+{"lemma":"steel","kind":"learner_note","body":"出国租房买锅碗瓢盆或保温杯，最常见的材质词是 stainless steel（不锈钢），不可数，不说 a stainless steel，应说 a stainless steel pan / bottle。","sense_id":"strong-alloy-metal"}
+{"lemma":"heavily","kind":"collocation","body":"rain heavily — 下大雨"}
+{"lemma":"heavily","kind":"collocation","body":"rely heavily on something — 高度依赖某事物"}
+{"lemma":"heavily","kind":"collocation","body":"invest heavily in something — 大力投资某领域"}
+{"lemma":"heavily","kind":"collocation","body":"breathe heavily — 粗重地喘气"}
+{"lemma":"heavily","kind":"collocation","body":"heavily influenced by something — 深受某事物影响"}
+{"lemma":"heavily","kind":"collocation","body":"be heavily fined — 被处以重罚"}
+{"lemma":"heavily","kind":"confusable","body":"heavily vs hard：形容下大雨或大雪时，rain heavily 和 rain hard 都地道；但搭配 rely on、invest in、damaged 等抽象程度词时通常用 heavily。"}
+{"lemma":"heavily","kind":"learner_note","body":"写英文作文表达“非常依赖手机/网络”时，不要只会用 rely on ... very much，换用 rely heavily on 更地道：Many commuters rely heavily on live transit apps during winter storms。","sense_id":"to-great-degree"}
+{"lemma":"regarding","kind":"collocation","body":"write regarding something — 就某事致信"}
+{"lemma":"regarding","kind":"collocation","body":"questions regarding something — 关于某事的问题"}
+{"lemma":"regarding","kind":"collocation","body":"regarding your inquiry — 关于您的咨询"}
+{"lemma":"regarding","kind":"collocation","body":"information regarding something — 有关某事的信息"}
+{"lemma":"regarding","kind":"collocation","body":"policy regarding something — 关于某事的政策"}
+{"lemma":"regarding","kind":"confusable","body":"regarding vs regardless：regarding 是介词“关于”（regarding your email）；regardless 是副词“不管、不顾”（regardless of）。"}
+{"lemma":"regarding","kind":"confusable","body":"regarding vs about：about 日常口语和书面通用；regarding 更正式简洁，高频用于邮件、公函和通知中。"}
+{"lemma":"regarding","kind":"learner_note","body":"regarding 本身就是介词，后面直接接名词或动名词，千万不要多余地加上 to 或 of（不能写 regarding to your email，正确写法是 regarding your email；只有用名词短语 with regard to 时才带 to）。","sense_id":"concerning-or-about"}
+{"lemma":"visual","kind":"collocation","body":"visual aids — 视觉辅助教具；图表道具"}
+{"lemma":"visual","kind":"collocation","body":"visual arts — 视觉艺术"}
+{"lemma":"visual","kind":"collocation","body":"visual effects — 视觉特效"}
+{"lemma":"visual","kind":"collocation","body":"a visual learner — 视觉型学习者"}
+{"lemma":"visual","kind":"collocation","body":"visual impact — 视觉冲击力"}
+{"lemma":"visual","kind":"confusable","body":"visual vs visible：visual 指“视觉上的、靠眼睛感知的”（visual arts 视觉艺术）；visible 指“肉眼可见的、看得见的”（stars visible tonight）。"}
+{"lemma":"visual","kind":"learner_note","body":"做英文课堂展示（presentation）时，老师常提醒加入清晰图表作为 visual aids，或直接用复数名词 visuals 指“配图、画面效果”：Clean visuals make a ten-minute seminar talk much easier to follow。","sense_id":"relating-to-sight"}
+{"lemma":"inch","kind":"collocation","body":"a 15-inch screen — 十五英寸的屏幕"}
+{"lemma":"inch","kind":"collocation","body":"inch by inch — 一点一点地；逐步地"}
+{"lemma":"inch","kind":"collocation","body":"within an inch of something — 差一点就……；险些"}
+{"lemma":"inch","kind":"collocation","body":"inch forward — 缓慢向前挪动"}
+{"lemma":"inch","kind":"collocation","body":"not give an inch — 寸步不让；毫不妥协"}
+{"lemma":"inch","kind":"confusable","body":"inch vs foot：两者都是英制长度单位：1 inch（英寸）约 2.54 厘米，12 inches 等于 1 foot（英尺，约 30.5 厘米）。"}
+{"lemma":"inch","kind":"learner_note","body":"在美英买行李箱、披萨或笔记本电脑，尺寸常写作连字符复合形容词，且 inch 用单数：a 13-inch laptop / a 12-inch pizza（不说 13-inches laptop）。作动词表示“缓慢移动”时常与 forward、along、toward 等副词或介词搭配。","sense_id":"length-unit-imperial"}
+{"lemma":"violent","kind":"collocation","body":"a violent storm — 猛烈的暴风雨"}
+{"lemma":"violent","kind":"collocation","body":"violent crime — 暴力犯罪"}
+{"lemma":"violent","kind":"collocation","body":"violent behavior — 暴力行为"}
+{"lemma":"violent","kind":"collocation","body":"a violent reaction — 剧烈反应"}
+{"lemma":"violent","kind":"collocation","body":"turn violent — 演变为暴力冲突"}
+{"lemma":"violent","kind":"confusable","body":"violent vs violet：violent 意为“暴力的、猛烈的”；violet 意为“紫罗兰、紫罗兰色”，拼写只差字母 n，极易误读误写。"}
+{"lemma":"violent","kind":"learner_note","body":"不要只把 violent 当作“打架斗殴的暴力”：在英文天气预报、新闻和理科课上，它常用来形容力量剧烈失控的自然现象或身体反应，如 a violent storm（强风暴）、a violent earthquake（强震）、a violent cough（剧烈咳嗽）。","sense_id":"fierce-and-sudden"}
+{"lemma":"chip","kind":"collocation","body":"a computer chip — 电脑芯片"}
+{"lemma":"chip","kind":"collocation","body":"fish and chips — 炸鱼薯条（英式）"}
+{"lemma":"chip","kind":"collocation","body":"a bag of potato chips — 一袋薯片（美式）"}
+{"lemma":"chip","kind":"collocation","body":"chip in — 凑钱；插话帮忙"}
+{"lemma":"chip","kind":"collocation","body":"chocolate chips — 巧克力豆；巧克力碎"}
+{"lemma":"chip","kind":"confusable","body":"chips vs fries：美式英语中薯条叫 fries、薯片叫 chips；英式英语中粗薯条叫 chips（fish and chips）、脆薯片叫 crisps。"}
+{"lemma":"chip","kind":"learner_note","body":"去英国餐厅点 fish and chips 端上来的是热腾腾的粗炸薯条，而超市里袋装的脆薯片在英国叫 crisps；在美国则反过来，袋装脆薯片叫 potato chips，炸薯条叫 French fries。另外动词过去式要双写 p：chipped。","sense_id":"crisp-fried-potato-slice"}
+{"lemma":"depth","kind":"collocation","body":"in depth — 深入地；详尽地"}
+{"lemma":"depth","kind":"collocation","body":"an in-depth analysis — 深入分析"}
+{"lemma":"depth","kind":"collocation","body":"out of one's depth — 超出某人的能力范围"}
+{"lemma":"depth","kind":"collocation","body":"water depth — 水深"}
+{"lemma":"depth","kind":"collocation","body":"depth of knowledge — 知识的深度"}
+{"lemma":"depth","kind":"confusable","body":"depth vs deep：deep 是形容词或副词（a deep lake）；depth 是名词（the depth of the lake），深入讨论说 in depth。"}
+{"lemma":"depth","kind":"learner_note","body":"论文或课堂汇报想表达“深入分析/讨论”，用 in depth（作状语，不加连字符：explore the issue in depth）或 in-depth（作前置定语，加连字符：an in-depth interview）。此外，觉得某门课太难跟不上，地道口语可以说 I feel out of my depth。","sense_id":"rich-understanding"}
+{"lemma":"silent","kind":"collocation","body":"silent mode — 静音模式"}
+{"lemma":"silent","kind":"collocation","body":"remain silent — 保持沉默"}
+{"lemma":"silent","kind":"collocation","body":"a silent letter — 不发音的字母"}
+{"lemma":"silent","kind":"collocation","body":"fall silent — 陷入沉默；安静下来"}
+{"lemma":"silent","kind":"collocation","body":"a silent film — 无声电影；默片"}
+{"lemma":"silent","kind":"confusable","body":"silent vs quiet：quiet 指声音很小或环境平和安静（a quiet cafe）；silent 强调彻底没有声音或不开口说话（remain silent / silent mode）。"}
+{"lemma":"silent","kind":"learner_note","body":"注意两个高频留学场景表达：进教室或图书馆把手机调静音是 put your phone on silent（或 silent mode）；学英语发音时“不发音的字母”叫 silent letter，例如 knee 里的 k 就是 a silent k。","sense_id":"making-no-sound"}
+{"lemma":"assist","kind":"collocation","body":"assist someone with something — 协助某人做某事"}
+{"lemma":"assist","kind":"collocation","body":"assist someone in doing something — 帮助某人做某事"}
+{"lemma":"assist","kind":"collocation","body":"happy to assist — 乐意效劳；随时协助"}
+{"lemma":"assist","kind":"collocation","body":"assist a professor — 协助教授"}
+{"lemma":"assist","kind":"collocation","body":"assist with research — 协助开展研究"}
+{"lemma":"assist","kind":"confusable","body":"assist vs help：help 日常通用，后面可直接接动词原形（help me carry this）；assist 更正式，通常搭配 with + 名词或 in + doing，不直接接动词原形。"}
+{"lemma":"assist","kind":"learner_note","body":"中国学生常套用 help 的句型误写出 assist someone do something，这是不地道用法；assist 后面通常搭配 with + 名词或 in + doing：I assisted our lab supervisor in organizing the weekly data sheets。","sense_id":"help-formally"}

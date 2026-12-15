@@ -1,0 +1,852 @@
+{"lemma":"mine","kind":"collocation","body":"a friend of mine — 我的一个朋友"}
+{"lemma":"mine","kind":"collocation","body":"It's mine. — 这是我的。"}
+{"lemma":"mine","kind":"collocation","body":"yours and mine — 你的和我的"}
+{"lemma":"mine","kind":"collocation","body":"a coal mine — 煤矿"}
+{"lemma":"mine","kind":"collocation","body":"work in a mine — 在矿井里工作"}
+{"lemma":"mine","kind":"confusable","body":"mine vs my：my 后面必须接名词（my bag）；mine 单独使用，相当于 my + 名词（The bag is mine）。"}
+{"lemma":"mine","kind":"learner_note","body":"mine 后面不能再接名词：说 This is mine 或 This is my book，不说 This is mine book。「我的一个朋友」说 a friend of mine 或 one of my friends，不说 a friend of me，也不说 one of my friend。","sense_id":"belonging-to-me"}
+{"lemma":"myself","kind":"collocation","body":"by myself — 独自；靠我自己"}
+{"lemma":"myself","kind":"collocation","body":"enjoy myself — 我玩得很开心"}
+{"lemma":"myself","kind":"collocation","body":"introduce myself — 做自我介绍"}
+{"lemma":"myself","kind":"collocation","body":"teach myself something — 自学某事"}
+{"lemma":"myself","kind":"collocation","body":"talk to myself — 自言自语"}
+{"lemma":"myself","kind":"collocation","body":"help myself to something — （我）自己取用某物"}
+{"lemma":"myself","kind":"confusable","body":"myself vs me：主语和宾语是同一个人才用 myself（I hurt myself）；不是同一人就用 me（She helped me）。"}
+{"lemma":"myself","kind":"learner_note","body":"enjoy 必须带宾语。「我玩得很开心」说 I enjoyed myself，不说 I enjoyed 或 I enjoyed very much。同类动词还有 hurt、introduce：Let me introduce myself。","sense_id":"speaker-reflexive"}
+{"lemma":"myself","kind":"learner_note","body":"不要把 myself 当成更客气的 me：说 Please email Anna or me，不说 Anna or myself；myself 也不能单独作主语：说 My roommate and I went，不说 My roommate and myself went。"}
+{"lemma":"us","kind":"collocation","body":"Let's ... — 我们一起……吧"}
+{"lemma":"us","kind":"collocation","body":"all of us — 我们所有人"}
+{"lemma":"us","kind":"collocation","body":"both of us — 我们俩"}
+{"lemma":"us","kind":"collocation","body":"join us for dinner — 和我们一起吃晚饭"}
+{"lemma":"us","kind":"collocation","body":"us students — 我们这些学生（作宾语）"}
+{"lemma":"us","kind":"confusable","body":"we vs us：we 作主语（We are late）；us 作宾语或放在介词后（Wait for us）。"}
+{"lemma":"us","kind":"confusable","body":"let's vs let us：let's 是邀请对方一起做（Let's eat）；let us 还可以请求对方允许我们做（Please let us in）。"}
+{"lemma":"us","kind":"learner_note","body":"动词和介词后面要用宾格：for us、between us、with us，不说 for we。带同位语时也一样：The tutor gave us students extra time，不说 gave we students。","sense_id":"group-object"}
+{"lemma":"us","kind":"learner_note","body":"大写的 US 是 the United States（美国）的缩写，逐个字母读 U-S；小写 us 读 /ʌs/，两者不要混。"}
+{"lemma":"ours","kind":"collocation","body":"a friend of ours — 我们的一个朋友"}
+{"lemma":"ours","kind":"collocation","body":"The decision is ours. — 由我们来决定。"}
+{"lemma":"ours","kind":"collocation","body":"Ours is on the left. — 我们的在左边。"}
+{"lemma":"ours","kind":"collocation","body":"theirs and ours — 他们的和我们的"}
+{"lemma":"ours","kind":"confusable","body":"ours vs our's：所有格代词不加撇号，our's 是错误拼写；同理 yours、hers、theirs 都没有撇号。"}
+{"lemma":"ours","kind":"confusable","body":"ours vs our：our 后面接名词（our flat）；ours 单独使用，自己就代表名词（The flat is ours）。"}
+{"lemma":"ours","kind":"learner_note","body":"ours 代替复数名词时，谓语用复数：Their rooms are small, but ours are bigger。中文「我们的」不分单复数，很多人一律写成 ours is。","sense_id":"belonging-to-us"}
+{"lemma":"ourselves","kind":"collocation","body":"by ourselves — 我们自己（没人帮忙）"}
+{"lemma":"ourselves","kind":"collocation","body":"enjoy ourselves — 我们玩得很开心"}
+{"lemma":"ourselves","kind":"collocation","body":"introduce ourselves — 我们做自我介绍"}
+{"lemma":"ourselves","kind":"collocation","body":"help ourselves to something — 我们自己取用某物"}
+{"lemma":"ourselves","kind":"collocation","body":"between ourselves — 只在我们之间（别外传）"}
+{"lemma":"ourselves","kind":"confusable","body":"ourselves vs each other：ourselves 是每个人对自己做（We blamed ourselves 各自自责）；each other 是互相做（We blamed each other 互相指责）。"}
+{"lemma":"ourselves","kind":"learner_note","body":"复数反身代词结尾是 -selves：ourselves，不写 ourself 或 ourselfs。f 变 v 再加 es，和 shelf → shelves 一样。","sense_id":"we-reflexive"}
+{"lemma":"yours","kind":"collocation","body":"a friend of yours — 你的一个朋友"}
+{"lemma":"yours","kind":"collocation","body":"Is this yours? — 这是你的吗？"}
+{"lemma":"yours","kind":"collocation","body":"Yours sincerely, — 谨上（正式信件落款）"}
+{"lemma":"yours","kind":"collocation","body":"mine and yours — 我的和你的"}
+{"lemma":"yours","kind":"confusable","body":"yours vs your's：所有格代词不加撇号，your's 是错误拼写，正确写法只有 yours。"}
+{"lemma":"yours","kind":"confusable","body":"yours vs your：your 后面接名词（your phone）；yours 单独使用（Is this phone yours?）。"}
+{"lemma":"yours","kind":"learner_note","body":"「你的一个同学」说 a classmate of yours，不说 a classmate of you。yours 后面也不再接名词：不说 Is this yours bag?","sense_id":"belonging-to-you"}
+{"lemma":"yours","kind":"learner_note","body":"正式邮件落款：知道对方姓名用 Yours sincerely，以 Dear Sir or Madam 开头的英式信件用 Yours faithfully；首字母大写，不要写成 Your sincerely。"}
+{"lemma":"yourself","kind":"collocation","body":"by yourself — 独自；靠你自己"}
+{"lemma":"yourself","kind":"collocation","body":"help yourself — 请自便；随便吃"}
+{"lemma":"yourself","kind":"collocation","body":"take care of yourself — 照顾好自己"}
+{"lemma":"yourself","kind":"collocation","body":"enjoy yourself — 玩得开心"}
+{"lemma":"yourself","kind":"collocation","body":"be yourself — 做你自己；别拘束"}
+{"lemma":"yourself","kind":"collocation","body":"look after yourself — 保重"}
+{"lemma":"yourself","kind":"confusable","body":"yourself vs yourselves：对一个人说 yourself；对两个以上的人说 yourselves：Help yourselves, everyone!"}
+{"lemma":"yourself","kind":"learner_note","body":"Help yourself. 是主人请客人自己动手拿吃的、别客气，不是「自己帮自己」。想让客人放松，还可以说 Make yourself at home。","sense_id":"reflexive-you"}
+{"lemma":"yourself","kind":"learner_note","body":"yourself 是一个词：by yourself，不写 by your self 或 by you self。by yourself 意思是「独自、没人帮忙」，和 on your own 意思接近。","sense_id":"emphasis-personally"}
+{"lemma":"yourselves","kind":"collocation","body":"help yourselves — 大家请自便"}
+{"lemma":"yourselves","kind":"collocation","body":"enjoy yourselves — 大家玩得开心"}
+{"lemma":"yourselves","kind":"collocation","body":"by yourselves — 你们自己（没人帮忙）"}
+{"lemma":"yourselves","kind":"collocation","body":"look after yourselves — 你们多保重"}
+{"lemma":"yourselves","kind":"confusable","body":"yourselves vs yourself：听话的人是两个以上才用 yourselves；只对一个人说话用 yourself。"}
+{"lemma":"yourselves","kind":"learner_note","body":"拼写是 yourselves，不写 yourselfs：self 变复数时 f 变 v 再加 es，和 shelf → shelves 一样。","sense_id":"plural-reflexive-you"}
+{"lemma":"himself","kind":"collocation","body":"by himself — 独自；靠他自己"}
+{"lemma":"himself","kind":"collocation","body":"hurt himself — 他伤到了自己"}
+{"lemma":"himself","kind":"collocation","body":"talk to himself — 他自言自语"}
+{"lemma":"himself","kind":"collocation","body":"see for himself — 他亲眼看看"}
+{"lemma":"himself","kind":"collocation","body":"keep something to himself — 他把某事藏在心里不说"}
+{"lemma":"himself","kind":"confusable","body":"himself vs him：主语宾语同一人用 himself（Tom looked at himself 照自己）；否则用 him（Tom looked at him 看另一个男人）。"}
+{"lemma":"himself","kind":"learner_note","body":"标准英语没有 hisself，只有 himself；同理没有 theirselves，只有 themselves。","sense_id":"reflexive-male"}
+{"lemma":"hers","kind":"collocation","body":"a friend of hers — 她的一个朋友"}
+{"lemma":"hers","kind":"collocation","body":"his or hers — 他的或她的"}
+{"lemma":"hers","kind":"collocation","body":"Hers is the blue one. — 她的是蓝色那个。"}
+{"lemma":"hers","kind":"confusable","body":"hers vs her：her 后面接名词（her bag）；hers 单独使用（The bag is hers），也不写成 her's。"}
+{"lemma":"hers","kind":"learner_note","body":"中文口语里「ta」不分男女，很多人开口时把 hers 说成 his、把 she 说成 he。说到女性时，主格、宾格、所有格都要换成 she、her、hers。","sense_id":"belonging-to-her"}
+{"lemma":"herself","kind":"collocation","body":"by herself — 独自；靠她自己"}
+{"lemma":"herself","kind":"collocation","body":"teach herself something — 她自学某事"}
+{"lemma":"herself","kind":"collocation","body":"enjoy herself — 她玩得很开心"}
+{"lemma":"herself","kind":"collocation","body":"look after herself — 她照顾好自己"}
+{"lemma":"herself","kind":"collocation","body":"the author herself — 作者本人（女）"}
+{"lemma":"herself","kind":"confusable","body":"herself vs her：主语宾语同一人用 herself（Amy blamed herself）；否则用 her（Amy blamed her 怪的是另一个人）。"}
+{"lemma":"herself","kind":"learner_note","body":"「她自学法语」说 She taught herself French，不说 She self-taught French；self-taught 是形容词，用作 a self-taught designer。","sense_id":"female-reflexive"}
+{"lemma":"itself","kind":"collocation","body":"by itself — 自动地；单独地"}
+{"lemma":"itself","kind":"collocation","body":"in itself — 本身；就其本身而言"}
+{"lemma":"itself","kind":"collocation","body":"turn itself off — 自动关闭"}
+{"lemma":"itself","kind":"collocation","body":"History repeats itself. — 历史会重演。"}
+{"lemma":"itself","kind":"collocation","body":"the city itself — 城市本身"}
+{"lemma":"itself","kind":"confusable","body":"its vs it's：its 是「它的」（The cat licked its paw）；it's 是 it is 或 it has 的缩写（It's raining）。"}
+{"lemma":"itself","kind":"learner_note","body":"itself 是一个词，不写 it self 或 its self。by itself 表示「自己就……、没人动它」：The door closed by itself。","sense_id":"reflexive-object"}
+{"lemma":"theirs","kind":"collocation","body":"a friend of theirs — 他们的一个朋友"}
+{"lemma":"theirs","kind":"collocation","body":"The choice is theirs. — 选择权在他们。"}
+{"lemma":"theirs","kind":"collocation","body":"ours or theirs — 我们的还是他们的"}
+{"lemma":"theirs","kind":"confusable","body":"theirs vs there's：读音相近：theirs 是「他们的」；there's 是 there is 的缩写（There's a bus at six）。"}
+{"lemma":"theirs","kind":"confusable","body":"theirs vs their：their 后面接名词（their car）；theirs 单独使用（The car is theirs）。"}
+{"lemma":"theirs","kind":"learner_note","body":"theirs 不加撇号，不写 their's；拼写注意是 e 在 i 前：theirs，不是 thiers。","sense_id":"belonging-to-them"}
+{"lemma":"themselves","kind":"collocation","body":"by themselves — 他们自己（没人帮忙）"}
+{"lemma":"themselves","kind":"collocation","body":"enjoy themselves — 他们玩得很开心"}
+{"lemma":"themselves","kind":"collocation","body":"help themselves to something — 他们自己取用某物"}
+{"lemma":"themselves","kind":"collocation","body":"look after themselves — 他们照顾好自己"}
+{"lemma":"themselves","kind":"collocation","body":"the students themselves — 学生们自己"}
+{"lemma":"themselves","kind":"confusable","body":"themselves vs each other：themselves 是各自对自己做（They introduced themselves）；each other 是互相做（They hugged each other）。"}
+{"lemma":"themselves","kind":"learner_note","body":"theirselves 不是标准英语，正确写法是 themselves。themself 偶尔用于不分性别的单数，考试和正式写作里一般用 themselves。","sense_id":"reflexive-plural"}
+{"lemma":"those","kind":"collocation","body":"those who ... — 那些……的人"}
+{"lemma":"those","kind":"collocation","body":"those of you who ... — 你们当中……的人"}
+{"lemma":"those","kind":"collocation","body":"in those days — 在那个年代；那时候"}
+{"lemma":"those","kind":"collocation","body":"one of those days — 诸事不顺的一天"}
+{"lemma":"those","kind":"collocation","body":"those + plural noun — 那些……（后接复数名词）"}
+{"lemma":"those","kind":"confusable","body":"those vs these：these 指离说话人近的（these shoes I'm wearing）；those 指远的或过去的（those hills, in those days）。"}
+{"lemma":"those","kind":"confusable","body":"those vs them：them 不能放在名词前：说 those books，不说 them books。"}
+{"lemma":"those","kind":"learner_note","body":"those 后面接复数名词：that book / those books，不说 those book。中文「那些」后面的名词没有复数变化，最容易漏掉 -s。","sense_id":"distant-plural-det"}
+{"lemma":"those","kind":"learner_note","body":"比较句里用 those 指代前面的复数名词，避免重复：Rents here are lower than those in London，不说 lower than London，也不说 than it。","sense_id":"distant-plural-pron"}
+{"lemma":"under","kind":"collocation","body":"under the table — 在桌子下面"}
+{"lemma":"under","kind":"collocation","body":"under 18 — 未满十八岁"}
+{"lemma":"under","kind":"collocation","body":"under pressure — 在压力下"}
+{"lemma":"under","kind":"collocation","body":"under control — 在控制之中"}
+{"lemma":"under","kind":"collocation","body":"under construction — 正在施工"}
+{"lemma":"under","kind":"collocation","body":"under the leadership of ... — 在……的领导下"}
+{"lemma":"under","kind":"confusable","body":"under vs below：under 多指正下方、被盖住（under the bed）；below 只表示位置更低，不一定正下方（below sea level）。"}
+{"lemma":"under","kind":"learner_note","body":"中文「在……的帮助下」不能照搬成 under：说 with the help of my tutor，不说 under the help of。只有 under the leadership of、under the guidance of 这类表示管辖、指导的才用 under。","sense_id":"less-than-limit"}
+{"lemma":"under","kind":"learner_note","body":"温度「零下」用 below：five degrees below zero，不说 under zero。under 更多用于物体被覆盖在下方，如 under the blanket。","sense_id":"below-position"}
+{"lemma":"over","kind":"collocation","body":"all over the world — 世界各地"}
+{"lemma":"over","kind":"collocation","body":"over the weekend — 周末期间"}
+{"lemma":"over","kind":"collocation","body":"over and over again — 一遍又一遍"}
+{"lemma":"over","kind":"collocation","body":"be over — 结束了"}
+{"lemma":"over","kind":"collocation","body":"over 100 people — 一百多人"}
+{"lemma":"over","kind":"collocation","body":"get over something — 从……中恢复；克服"}
+{"lemma":"over","kind":"confusable","body":"over vs above：over 常表正上方、覆盖或越过（a bridge over the river）；above 只表示位置更高（above the clouds）。"}
+{"lemma":"over","kind":"confusable","body":"over vs across：越过有高度的障碍用 over（jump over the fence）；在平面上从一边到另一边用 across（walk across the road）。"}
+{"lemma":"over","kind":"learner_note","body":"「书在桌上」接触表面要用 on：The book is on the desk。over 是悬在上方、不接触：a lamp over the desk。","sense_id":"above-across"}
+{"lemma":"over","kind":"learner_note","body":"「结束了」说 be over：The film is over，不说 The film is end。over 在这里是副词，前面要有 be 动词。","sense_id":"finished-ended"}
+{"lemma":"through","kind":"collocation","body":"go through something — 经历；仔细查看"}
+{"lemma":"through","kind":"collocation","body":"through the window — 透过窗户"}
+{"lemma":"through","kind":"collocation","body":"Monday through Friday — 周一到周五（含周五，美式）"}
+{"lemma":"through","kind":"collocation","body":"all through the night — 整夜"}
+{"lemma":"through","kind":"collocation","body":"get through something — 熬过；完成"}
+{"lemma":"through","kind":"collocation","body":"halfway through — 进行到一半"}
+{"lemma":"through","kind":"confusable","body":"through vs across：across 是在平面上从一边到另一边（across the street）；through 是从内部穿过（through the tunnel）。"}
+{"lemma":"through","kind":"confusable","body":"through vs though vs thorough：拼写形近：through 穿过；though 虽然；thorough 彻底的、仔细的。"}
+{"lemma":"through","kind":"learner_note","body":"through 是介词，不是动词。「通过考试」说 pass the exam，不说 through the exam；「通过面试」说 pass the interview 或 get through the interview。","sense_id":"by-means-of"}
+{"lemma":"through","kind":"learner_note","body":"through 读 /θruː/，和 threw 同音。th 要轻咬舌尖送气，不要读成 /sruː/ 或 /fruː/。"}
+{"lemma":"between","kind":"collocation","body":"between A and B — 在两者之间"}
+{"lemma":"between","kind":"collocation","body":"between you and me — 你我之间说说（别外传）"}
+{"lemma":"between","kind":"collocation","body":"the difference between ... — ……之间的区别"}
+{"lemma":"between","kind":"collocation","body":"choose between ... — 在……之间做选择"}
+{"lemma":"between","kind":"collocation","body":"in between — 在中间；介于两者之间"}
+{"lemma":"between","kind":"confusable","body":"between vs among：between 多用于两者，或几个界限清楚的个体；among 用于三者以上、混在一群之中（among the crowd）。"}
+{"lemma":"between","kind":"learner_note","body":"between 搭配 and，不搭配 to：between 9 and 10 a.m.，不说 between 9 to 10。from 才搭配 to：from 9 to 10。","sense_id":"in-middle-of"}
+{"lemma":"between","kind":"learner_note","body":"between 是介词，后面的代词用宾格：between you and me，不说 between you and I。这个错误连母语者也常犯，但考试会判错。"}
+{"lemma":"before","kind":"collocation","body":"before long — 不久以后"}
+{"lemma":"before","kind":"collocation","body":"the day before yesterday — 前天"}
+{"lemma":"before","kind":"collocation","body":"before leaving — 离开之前"}
+{"lemma":"before","kind":"collocation","body":"never before — 以前从未"}
+{"lemma":"before","kind":"collocation","body":"as before — 和以前一样"}
+{"lemma":"before","kind":"collocation","body":"long before — 早在……之前"}
+{"lemma":"before","kind":"confusable","body":"before vs ago：ago 放在时间段后、从现在往回算（two days ago）；before 单用可表示「以前」或从过去某点往前算（two days before）。"}
+{"lemma":"before","kind":"confusable","body":"before vs in front of：时间先后用 before；空间「在……前面」一般用 in front of（in front of the library）。"}
+{"lemma":"before","kind":"learner_note","body":"before 引导的时间从句用一般现在时表示将来：Text me before you leave，不说 before you will leave。","sense_id":"prior-to-conj"}
+{"lemma":"before","kind":"learner_note","body":"before 作介词时后面接动词要用 -ing：before going to bed，不说 before go to bed。","sense_id":"earlier-than-prep"}
+{"lemma":"during","kind":"collocation","body":"during the holidays — 假期里"}
+{"lemma":"during","kind":"collocation","body":"during the day — 在白天"}
+{"lemma":"during","kind":"collocation","body":"during class — 上课期间"}
+{"lemma":"during","kind":"collocation","body":"during my stay in ... — 我在……逗留期间"}
+{"lemma":"during","kind":"confusable","body":"during vs for：during 回答「什么时候」（during the summer）；for 回答「多长时间」（for three weeks）。"}
+{"lemma":"during","kind":"confusable","body":"during vs while：during 后接名词（during the meal）；while 后接从句（while we were eating）。"}
+{"lemma":"during","kind":"learner_note","body":"during 是介词，后面不能直接接句子：说 while I was studying 或 during my studies，不说 during I was studying。","sense_id":"throughout-period"}
+{"lemma":"without","kind":"collocation","body":"without + doing — 没有做……就"}
+{"lemma":"without","kind":"collocation","body":"without doubt — 毫无疑问"}
+{"lemma":"without","kind":"collocation","body":"without permission — 未经允许"}
+{"lemma":"without","kind":"collocation","body":"do without something — 没有……也行"}
+{"lemma":"without","kind":"collocation","body":"go without something — 将就着不用……"}
+{"lemma":"without","kind":"learner_note","body":"without 后接动词用 -ing：He left without saying goodbye，不说 without say。中文「没说再见就走了」别译成 He didn't say goodbye and left，用 without doing 更地道。","sense_id":"lacking-not-having"}
+{"lemma":"against","kind":"collocation","body":"be against something — 反对某事"}
+{"lemma":"against","kind":"collocation","body":"against the law — 违法"}
+{"lemma":"against","kind":"collocation","body":"against the rules — 违反规定"}
+{"lemma":"against","kind":"collocation","body":"lean against the wall — 靠在墙上"}
+{"lemma":"against","kind":"collocation","body":"fight against something — 与……作斗争"}
+{"lemma":"against","kind":"collocation","body":"play against someone — 与某人比赛"}
+{"lemma":"against","kind":"confusable","body":"against vs again：拼写形近：again 是「再一次」；against 是「反对、靠着」。"}
+{"lemma":"against","kind":"confusable","body":"against vs on：靠在墙边用 lean against the wall；贴在墙面上用 on：a poster on the wall。"}
+{"lemma":"against","kind":"learner_note","body":"「我反对这个计划」说 I'm against the plan 或 I oppose the plan，不说 I against the plan（缺 be 动词），也不说 oppose to the plan。","sense_id":"opposed-to"}
+{"lemma":"among","kind":"collocation","body":"popular among students — 在学生中很受欢迎"}
+{"lemma":"among","kind":"collocation","body":"among other things — 除了别的以外；其中包括"}
+{"lemma":"among","kind":"collocation","body":"among them — 其中"}
+{"lemma":"among","kind":"collocation","body":"be among the best — 属于最好的之列"}
+{"lemma":"among","kind":"confusable","body":"among vs between：三者及以上、分不出个体时用 among；两者或几个明确的对象用 between。"}
+{"lemma":"among","kind":"learner_note","body":"among 后面接复数名词或集体名词：among the trees，不说 among the tree。be among 可以表示「……之一」：She is among the top students = one of the top students。","sense_id":"surrounded-by"}
+{"lemma":"across","kind":"collocation","body":"across the street — 在街对面；穿过马路"}
+{"lemma":"across","kind":"collocation","body":"across the country — 全国各地"}
+{"lemma":"across","kind":"collocation","body":"walk across something — 走过……"}
+{"lemma":"across","kind":"collocation","body":"across from — 在……对面（美式）"}
+{"lemma":"across","kind":"collocation","body":"all across Europe — 整个欧洲各地"}
+{"lemma":"across","kind":"confusable","body":"across vs through：across 是在表面上横过（swim across the lake）；through 是从内部穿过（walk through the crowd）。"}
+{"lemma":"across","kind":"learner_note","body":"across 不是动词：「过马路」说 cross the road 或 go across the road，不说 I across the road。","sense_id":"from-side-to-side"}
+{"lemma":"behind","kind":"collocation","body":"behind the door — 在门后"}
+{"lemma":"behind","kind":"collocation","body":"fall behind — 落后；跟不上"}
+{"lemma":"behind","kind":"collocation","body":"leave something behind — 落下（东西）；留下"}
+{"lemma":"behind","kind":"collocation","body":"behind schedule — 进度落后"}
+{"lemma":"behind","kind":"collocation","body":"stay behind — 留下来；不走"}
+{"lemma":"behind","kind":"collocation","body":"the reason behind something — ……背后的原因"}
+{"lemma":"behind","kind":"confusable","body":"behind vs after：behind 指位置或进度在后（behind the library）；after 指时间在后（after class），不能说 behind class。"}
+{"lemma":"behind","kind":"confusable","body":"behind vs at the back of：behind 在某物外面的后方（behind the bus）；at the back of 在某物内部的后部（at the back of the bus）。"}
+{"lemma":"behind","kind":"learner_note","body":"中文「后面」既能说位置也能说时间，学生常写 behind lunch 表示「午饭后」，应为 after lunch。behind 只管位置和进度：sit behind me, fall behind in maths。","sense_id":"at-back-of"}
+{"lemma":"behind","kind":"learner_note","body":"「把手机落在出租车上」要说 I left my phone in the taxi（或 left it behind），不说 I forgot my phone in the taxi：带地点时用 leave，不用 forget。","sense_id":"remaining-back"}
+{"lemma":"toward","kind":"collocation","body":"walk toward something — 朝……走去"}
+{"lemma":"toward","kind":"collocation","body":"attitude toward someone — 对某人的态度"}
+{"lemma":"toward","kind":"collocation","body":"go toward something — （钱）用于……"}
+{"lemma":"toward","kind":"collocation","body":"toward the end of something — 临近……结束时"}
+{"lemma":"toward","kind":"collocation","body":"work toward a goal — 朝目标努力"}
+{"lemma":"toward","kind":"confusable","body":"toward vs towards：意思和用法完全相同；toward 多见于美式英语，towards 多见于英式，同一篇文章保持一致即可。"}
+{"lemma":"toward","kind":"confusable","body":"toward vs to：to 强调到达终点（go to the station）；toward 只说朝那个方向，不一定到达（walk toward the station）。"}
+{"lemma":"toward","kind":"learner_note","body":"toward 本身就是介词，后面直接接名词，不要再加 to：run toward the bus，不说 run toward to the bus。","sense_id":"in-direction-of"}
+{"lemma":"toward","kind":"learner_note","body":"「对……的态度」学生常写 attitude for 或 attitude on，正确搭配是 attitude toward 或 attitude to：his attitude toward group work。","sense_id":"attitude-contribution"}
+{"lemma":"towards","kind":"collocation","body":"head towards something — 朝……走去"}
+{"lemma":"towards","kind":"collocation","body":"feelings towards someone — 对某人的感情"}
+{"lemma":"towards","kind":"collocation","body":"towards the end of the term — 临近学期末"}
+{"lemma":"towards","kind":"collocation","body":"save towards something — 为……攒钱"}
+{"lemma":"towards","kind":"collocation","body":"a step towards something — 迈向……的一步"}
+{"lemma":"towards","kind":"confusable","body":"towards vs toward：两者没有意思上的区别，只是习惯不同：英式英语偏爱 towards，美式偏爱 toward。"}
+{"lemma":"towards","kind":"confusable","body":"towards vs for：说对人的态度用 towards（friendly towards newcomers）；for 表示目的或为了谁（a gift for you）。"}
+{"lemma":"towards","kind":"learner_note","body":"towards midnight 是「快到半夜时」，时间是模糊的；要说准确时刻用 at：The library closes at midnight。不要把 towards 当成「在……时」。","sense_id":"close-to-a-time"}
+{"lemma":"towards","kind":"learner_note","body":"中文「对他很友好」学生常写 friendly for him，应说 friendly towards him 或 friendly to him。拼写也别写成 towords。","sense_id":"attitude-or-feeling-for"}
+{"lemma":"until","kind":"collocation","body":"wait until something happens — 等到……发生"}
+{"lemma":"until","kind":"collocation","body":"not ... until ... — 直到……才……"}
+{"lemma":"until","kind":"collocation","body":"until now — 直到现在"}
+{"lemma":"until","kind":"collocation","body":"up until — 一直到"}
+{"lemma":"until","kind":"collocation","body":"until further notice — 在另行通知之前"}
+{"lemma":"until","kind":"confusable","body":"until vs by：until 表示动作一直持续到某时（stay until 5）；by 表示最迟在某时前完成（finish by 5）。"}
+{"lemma":"until","kind":"confusable","body":"until vs till：意思相同，till 更口语，书面多用 until；until 只有一个 l，别写成 untill。"}
+{"lemma":"until","kind":"learner_note","body":"until 引导的从句用一般现在时表示将来：Wait here until I come back，不说 until I will come back。","sense_id":"up-to-event"}
+{"lemma":"until","kind":"learner_note","body":"中文「直到两点才睡」学生常写 I slept until 2 a.m.，意思变成「一直睡到两点」。表示「才」要用否定：I didn't go to bed until 2 a.m.。","sense_id":"up-to-time"}
+{"lemma":"since","kind":"collocation","body":"since then — 从那以后"}
+{"lemma":"since","kind":"collocation","body":"ever since — 自从……一直"}
+{"lemma":"since","kind":"collocation","body":"since last year — 自去年以来"}
+{"lemma":"since","kind":"collocation","body":"It has been two years since ... — 自从……已经两年了"}
+{"lemma":"since","kind":"collocation","body":"long since — 早就；很久以前"}
+{"lemma":"since","kind":"confusable","body":"since vs for：since 接时间起点（since 2023）；for 接一段时长（for three years），两者都常配现在完成时。"}
+{"lemma":"since","kind":"confusable","body":"since vs because：since 多用于双方都知道的理由，常放句首；回答 why 或强调原因本身时用 because。"}
+{"lemma":"since","kind":"learner_note","body":"since 句的主句一般用现在完成时：I have lived here since 2022，不说 I live here since 2022。也不要写 since three years，时长要用 for three years。","sense_id":"from-past-point"}
+{"lemma":"since","kind":"learner_note","body":"中文说「既然……就……」，学生常写 Since it's late, so let's go home。英语里 since 和 so 不能同时用，删掉 so 即可。","sense_id":"because-reason"}
+{"lemma":"around","kind":"collocation","body":"around the world — 在世界各地；环游世界"}
+{"lemma":"around","kind":"collocation","body":"walk around — 四处走走"}
+{"lemma":"around","kind":"collocation","body":"show someone around — 带某人参观"}
+{"lemma":"around","kind":"collocation","body":"turn around — 转身；掉头"}
+{"lemma":"around","kind":"collocation","body":"around five o'clock — 五点左右"}
+{"lemma":"around","kind":"collocation","body":"just around the corner — 就在拐角处；即将到来"}
+{"lemma":"around","kind":"confusable","body":"around vs round：意思基本相同；美式英语多用 around，英式口语常用 round（come round for dinner）。"}
+{"lemma":"around","kind":"confusable","body":"around vs about：表示「大约」可以互换（around/about 20 people）；表示「关于」只能用 about：a talk about careers。"}
+{"lemma":"around","kind":"learner_note","body":"「环游世界」要说 travel around the world，the 不能省；around world 是常见漏冠词错误。","sense_id":"surrounding-circle"}
+{"lemma":"around","kind":"learner_note","body":"中文「三百元左右」把「左右」放在数字后，学生就写成 300 dollars around。英语 around 要放在数字前：around 300 dollars。","sense_id":"roughly-near"}
+{"lemma":"above","kind":"collocation","body":"above average — 高于平均水平"}
+{"lemma":"above","kind":"collocation","body":"above zero — 零度以上"}
+{"lemma":"above","kind":"collocation","body":"above sea level — 海拔……以上"}
+{"lemma":"above","kind":"collocation","body":"as mentioned above — 如上所述"}
+{"lemma":"above","kind":"collocation","body":"the flat above — 楼上那套公寓"}
+{"lemma":"above","kind":"confusable","body":"above vs over：above 只说位置更高，可以不在正上方；over 常指正上方或覆盖（a blanket over the bed），还可表示越过。"}
+{"lemma":"above","kind":"confusable","body":"above vs on：on 表示贴着表面（on the table）；above 表示在上方但不接触（a lamp above the table）。"}
+{"lemma":"above","kind":"learner_note","body":"说人数、年龄「超过」时，日常更常用 over 或 more than：over 200 students。above 更多用于刻度和标准：above 30 degrees, above average。","sense_id":"higher-position"}
+{"lemma":"above","kind":"learner_note","body":"「如上所述」学生常写 as above mentioned，词序不对，应写 as mentioned above 或 the points above。","sense_id":"overhead-earlier"}
+{"lemma":"below","kind":"collocation","body":"below zero — 零度以下"}
+{"lemma":"below","kind":"collocation","body":"below average — 低于平均水平"}
+{"lemma":"below","kind":"collocation","body":"see below — 见下文"}
+{"lemma":"below","kind":"collocation","body":"well below something — 远低于……"}
+{"lemma":"below","kind":"collocation","body":"the flat below — 楼下那套公寓"}
+{"lemma":"below","kind":"confusable","body":"below vs under：below 只说位置或数值更低；under 常指正下方或被盖住（under the bed），「未满 18 岁」习惯说 under 18。"}
+{"lemma":"below","kind":"learner_note","body":"「零下五度」学生常写 five below degrees 或 minus five degree，应说 five degrees below zero 或 minus five degrees，degree 要用复数。","sense_id":"lower-than-prep"}
+{"lemma":"beside","kind":"collocation","body":"sit beside someone — 坐在某人旁边"}
+{"lemma":"beside","kind":"collocation","body":"right beside something — 就在……旁边"}
+{"lemma":"beside","kind":"collocation","body":"beside the window — 在窗边"}
+{"lemma":"beside","kind":"collocation","body":"walk beside someone — 走在某人身边"}
+{"lemma":"beside","kind":"confusable","body":"beside vs besides：beside 是「在……旁边」（sit beside me）；besides 是「除……之外还」（Besides English, I speak French）。"}
+{"lemma":"beside","kind":"confusable","body":"beside vs next to：表示「紧挨着」时意思接近；next to 更口语，日常对话里更常用。"}
+{"lemma":"beside","kind":"learner_note","body":"多一个 s 意思就全变了。句首表示「此外」学生常写 Beside, I also joined a club，应为 Besides, ...；beside 只表示位置。","sense_id":"next-to"}
+{"lemma":"near","kind":"collocation","body":"near here — 这附近"}
+{"lemma":"near","kind":"collocation","body":"near the station — 在车站附近"}
+{"lemma":"near","kind":"collocation","body":"live near someone — 住得离某人近"}
+{"lemma":"near","kind":"collocation","body":"in the near future — 在不久的将来"}
+{"lemma":"near","kind":"collocation","body":"near the end of something — 接近……尾声"}
+{"lemma":"near","kind":"confusable","body":"near vs nearby：near 后面直接接地点（near the park）；nearby 多放在名词前或单独用（a nearby café / live nearby）。"}
+{"lemma":"near","kind":"confusable","body":"near vs close to：意思相近；close 后面必须加 to：close to school，不说 close school。"}
+{"lemma":"near","kind":"learner_note","body":"near 本身就是介词，后面不要加 of：near the station，不说 near of the station。","sense_id":"close-in-space"}
+{"lemma":"near","kind":"learner_note","body":"形容词 near 放在名词前很受限，主要用于 the near future 这类固定说法。「附近的超市」说 a nearby supermarket 或 the nearest supermarket，不说 a near supermarket。","sense_id":"not-far-away"}
+{"lemma":"off","kind":"collocation","body":"turn off something — 关掉（电器）"}
+{"lemma":"off","kind":"collocation","body":"get off the bus — 下公交车"}
+{"lemma":"off","kind":"collocation","body":"take off your shoes — 脱鞋"}
+{"lemma":"off","kind":"collocation","body":"a day off — 休息一天"}
+{"lemma":"off","kind":"collocation","body":"20% off — 打八折"}
+{"lemma":"off","kind":"collocation","body":"off campus — 在校外"}
+{"lemma":"off","kind":"confusable","body":"off vs of：off 表示离开、关掉（turn off），读音结尾是 f；of 表示所属（a cup of tea），读音结尾像 v。"}
+{"lemma":"off","kind":"confusable","body":"turn off vs turn down：turn off 是彻底关掉；turn down 是把音量、温度调低，也可表示拒绝。"}
+{"lemma":"off","kind":"learner_note","body":"「关灯、关空调」用 turn off 或 switch off：turn off the light，不说 close the light。close 只用于门、窗、书、商店等。","sense_id":"switched-stopped"}
+{"lemma":"off","kind":"learner_note","body":"「打八折」学生常直译成 80% off，其实 80% off 是「打二折」。英语说的是减掉的比例，八折应为 20% off。","sense_id":"away-from-surface"}
+{"lemma":"onto","kind":"collocation","body":"jump onto something — 跳到……上"}
+{"lemma":"onto","kind":"collocation","body":"climb onto the roof — 爬上屋顶"}
+{"lemma":"onto","kind":"collocation","body":"step onto the stage — 走上舞台"}
+{"lemma":"onto","kind":"collocation","body":"hold onto something — 紧紧抓住"}
+{"lemma":"onto","kind":"collocation","body":"load something onto a truck — 把……装上卡车"}
+{"lemma":"onto","kind":"confusable","body":"onto vs on：on 表示静止的位置（the cat is on the bed）；onto 强调移动到表面上的动作（the cat jumped onto the bed）。"}
+{"lemma":"onto","kind":"confusable","body":"onto vs on to：onto 是一个介词；on 作副词时与 to 分开写：Let's move on to the next question。"}
+{"lemma":"upon","kind":"collocation","body":"upon arrival — 一到达就"}
+{"lemma":"upon","kind":"collocation","body":"upon request — 应要求；一经要求"}
+{"lemma":"upon","kind":"collocation","body":"depend upon something — 依靠；取决于"}
+{"lemma":"upon","kind":"collocation","body":"based upon something — 基于……"}
+{"lemma":"upon","kind":"confusable","body":"upon vs on：多数情况意思相同；upon 更正式，常见于书面通知和固定说法，日常口语一般用 on。"}
+{"lemma":"upon","kind":"learner_note","body":"upon 后面接名词或动名词：Upon receiving the email, please reply。后面不能直接接句子（Upon I arrived 是错的），要接句子就用 as soon as。","sense_id":"formal-on-arrival"}
+{"lemma":"within","kind":"collocation","body":"within a week — 一周之内"}
+{"lemma":"within","kind":"collocation","body":"within walking distance — 步行可达范围内"}
+{"lemma":"within","kind":"collocation","body":"within budget — 在预算之内"}
+{"lemma":"within","kind":"collocation","body":"within reach — 伸手可及；力所能及"}
+{"lemma":"within","kind":"collocation","body":"within the team — 在团队内部"}
+{"lemma":"within","kind":"confusable","body":"within vs in：in two days 常指「两天以后」；within two days 指「两天之内，不超过两天」。"}
+{"lemma":"within","kind":"learner_note","body":"中文「三天内回复」写成 reply in three days，会被理解成「三天后回复」。表示期限要用 within：Please reply within three days。","sense_id":"inside-time-limit"}
+{"lemma":"along","kind":"collocation","body":"walk along the river — 沿着河边走"}
+{"lemma":"along","kind":"collocation","body":"bring someone along — 带上某人"}
+{"lemma":"along","kind":"collocation","body":"come along — 一起来；跟着来"}
+{"lemma":"along","kind":"collocation","body":"get along with someone — 与某人相处融洽"}
+{"lemma":"along","kind":"collocation","body":"along with something — 连同……；和……一起"}
+{"lemma":"along","kind":"confusable","body":"along vs across：along 是顺着长度方向走（along the street）；across 是从一边到另一边（across the street）。"}
+{"lemma":"along","kind":"confusable","body":"along vs alone：拼写只差一个字母：along 是「沿着、一起」，alone 是「独自」。"}
+{"lemma":"along","kind":"learner_note","body":"along with 不改变主语的单复数，谓语跟前面的主语走：My flatmate, along with her parents, is coming tonight，用 is 不用 are。","sense_id":"forward-with"}
+{"lemma":"beyond","kind":"collocation","body":"beyond repair — 无法修复"}
+{"lemma":"beyond","kind":"collocation","body":"beyond belief — 难以置信"}
+{"lemma":"beyond","kind":"collocation","body":"beyond someone's control — 超出某人控制"}
+{"lemma":"beyond","kind":"collocation","body":"go beyond something — 超出……；超越……"}
+{"lemma":"beyond","kind":"collocation","body":"beyond the hills — 在山的那一边"}
+{"lemma":"beyond","kind":"confusable","body":"beyond vs behind：beyond 指越过某物、在更远的那一边（beyond the river）；behind 指在某物背后（behind the door）。"}
+{"lemma":"beyond","kind":"learner_note","body":"beyond + 名词常带否定意味：beyond my ability 意思是「我做不到」，不是褒义的「超越」。受 more than 影响，学生还会写 beyond than my budget，beyond 后面直接接名词。","sense_id":"exceeding-limit"}
+{"lemma":"inside","kind":"collocation","body":"inside the building — 在大楼里"}
+{"lemma":"inside","kind":"collocation","body":"go inside — 进去"}
+{"lemma":"inside","kind":"collocation","body":"stay inside — 待在屋里"}
+{"lemma":"inside","kind":"collocation","body":"the inside of something — ……的内部"}
+{"lemma":"inside","kind":"collocation","body":"deep inside — 在内心深处"}
+{"lemma":"inside","kind":"confusable","body":"inside vs in：in 用途最广（in the room）；inside 更强调在封闭空间内部，也能单独作副词（go inside）。"}
+{"lemma":"inside","kind":"learner_note","body":"inside of 在美式口语里常听到，正式写作直接用 inside：inside the box。","sense_id":"within-space"}
+{"lemma":"inside","kind":"learner_note","body":"inside 作副词时本身就表示「到里面」，不要再加 to：Let's go inside，不说 go to inside。","sense_id":"indoors-within"}
+{"lemma":"outside","kind":"collocation","body":"wait outside — 在外面等"}
+{"lemma":"outside","kind":"collocation","body":"go outside — 到外面去"}
+{"lemma":"outside","kind":"collocation","body":"outside the door — 在门外"}
+{"lemma":"outside","kind":"collocation","body":"outside class — 课外"}
+{"lemma":"outside","kind":"collocation","body":"outside working hours — 工作时间以外"}
+{"lemma":"outside","kind":"collocation","body":"the outside world — 外面的世界"}
+{"lemma":"outside","kind":"confusable","body":"outside vs abroad：「出国」要说 go abroad；go outside 只是「到屋外去」，学生常把两者混用。"}
+{"lemma":"outside","kind":"confusable","body":"outside vs out：go out 是「出门、出去玩」；go outside 强调从室内到户外，比如出去透透气。"}
+{"lemma":"outside","kind":"learner_note","body":"中文「外面很冷」学生常写 Outside is very cold，英语习惯用 it 作主语：It's very cold outside。","sense_id":"in-open-air"}
+{"lemma":"outside","kind":"learner_note","body":"outside of 多见于美式口语，正式写作直接用 outside：outside the library。","sense_id":"beyond-doors"}
+{"lemma":"past","kind":"collocation","body":"in the past — 在过去；以前"}
+{"lemma":"past","kind":"collocation","body":"over the past few weeks — 在过去几周里"}
+{"lemma":"past","kind":"collocation","body":"walk past something — 从……旁边走过"}
+{"lemma":"past","kind":"collocation","body":"half past six — 六点半"}
+{"lemma":"past","kind":"collocation","body":"past midnight — 过了午夜"}
+{"lemma":"past","kind":"collocation","body":"the past tense — 过去时"}
+{"lemma":"past","kind":"confusable","body":"past vs passed：读音相同；passed 是动词 pass 的过去式（I passed the test），past 是介词、形容词或名词（walk past the shop）。"}
+{"lemma":"past","kind":"confusable","body":"past vs last：the past three months 指到现在为止的三个月；last month 指上个月这一整月。"}
+{"lemma":"past","kind":"learner_note","body":"「过去三个月」要加 the：over the past three months，主句常用现在完成时：Prices have gone up over the past year。","sense_id":"gone-by-recent"}
+{"lemma":"past","kind":"learner_note","body":"报时 past 只用于半点以内：ten past seven 是七点十分；过了半点改用 to：ten to eight 是七点五十。学生常说 forty past seven，不自然。","sense_id":"beyond-in-space-time"}
+{"lemma":"per","kind":"collocation","body":"per hour — 每小时"}
+{"lemma":"per","kind":"collocation","body":"per person — 每人"}
+{"lemma":"per","kind":"collocation","body":"per week — 每周"}
+{"lemma":"per","kind":"collocation","body":"kilometres per hour — 公里每小时"}
+{"lemma":"per","kind":"collocation","body":"as per something — 按照……（正式）"}
+{"lemma":"per","kind":"confusable","body":"per vs a：日常口语多用 a / an（twice a week, ten pounds an hour）；per 更正式，常见于价格和数据。"}
+{"lemma":"per","kind":"confusable","body":"per vs every：every 修饰名词作句子成分（every student）；per 只放在数量后表示单位（two tickets per student）。"}
+{"lemma":"per","kind":"learner_note","body":"per 后面的名词用单数且不加冠词：per hour、per person，不说 per an hour 或 per hours。","sense_id":"for-each-unit"}
+{"lemma":"via","kind":"collocation","body":"via email — 通过电子邮件"}
+{"lemma":"via","kind":"collocation","body":"fly via Dubai — 经迪拜转机"}
+{"lemma":"via","kind":"collocation","body":"via the app — 通过应用程序"}
+{"lemma":"via","kind":"collocation","body":"via video call — 通过视频通话"}
+{"lemma":"via","kind":"confusable","body":"via vs through：都可表「经过、通过」；via 多指中转地或传送渠道（via Dubai, via email），through 还表示穿过空间（through the tunnel）。"}
+{"lemma":"via","kind":"learner_note","body":"机票上的 via 表示中转地，不是目的地：a flight to Zurich via Frankfurt 终点是苏黎世，只是在法兰克福转机。","sense_id":"passing-through"}
+{"lemma":"thing","kind":"collocation","body":"the same thing — 同一回事"}
+{"lemma":"thing","kind":"collocation","body":"a good thing — 好事"}
+{"lemma":"thing","kind":"collocation","body":"the main thing is ... — 最重要的是……"}
+{"lemma":"thing","kind":"collocation","body":"first thing in the morning — 一大早"}
+{"lemma":"thing","kind":"collocation","body":"things like that — 诸如此类的东西"}
+{"lemma":"thing","kind":"confusable","body":"thing vs stuff：thing 可数（three things）；stuff 不可数，泛指一堆东西（a lot of stuff），不说 stuffs。"}
+{"lemma":"thing","kind":"learner_note","body":"中文「东西」用得很宽，学生写作文常满篇 many things、some things，显得空泛。能说出具体名称就换掉：many problems, several skills。","sense_id":"object"}
+{"lemma":"many","kind":"collocation","body":"how many — 多少（可数）"}
+{"lemma":"many","kind":"collocation","body":"too many — 太多"}
+{"lemma":"many","kind":"collocation","body":"so many — 这么多"}
+{"lemma":"many","kind":"collocation","body":"a great many — 非常多"}
+{"lemma":"many","kind":"collocation","body":"many of them — 他们中的许多"}
+{"lemma":"many","kind":"confusable","body":"many vs much：many 修饰可数名词复数（many books）；much 修饰不可数名词（much time），肯定句里两者常换成 a lot of。"}
+{"lemma":"many","kind":"learner_note","body":"many 后接复数可数名词：many students，不说 many student。「很多信息、建议」是不可数的，要说 a lot of information，不说 many informations。","sense_id":"large-number-det"}
+{"lemma":"many","kind":"learner_note","body":"many of 后面要有限定词：many of my classmates、many of them，不说 many of classmates。","sense_id":"large-group-pron"}
+{"lemma":"down","kind":"collocation","body":"sit down — 坐下"}
+{"lemma":"down","kind":"collocation","body":"calm down — 冷静下来"}
+{"lemma":"down","kind":"collocation","body":"write something down — 写下；记下"}
+{"lemma":"down","kind":"collocation","body":"turn something down — 调低；拒绝"}
+{"lemma":"down","kind":"collocation","body":"go down — 下降；下去"}
+{"lemma":"down","kind":"collocation","body":"down the road — 沿着这条路往前"}
+{"lemma":"down","kind":"confusable","body":"down vs under：down 表示向下的动作或方向（fall down）；under 表示在某物下面的位置（under the desk）。"}
+{"lemma":"down","kind":"confusable","body":"fall down vs go down：fall down 是摔倒或倒塌；go down 是下去或数值下降（prices went down）。"}
+{"lemma":"down","kind":"learner_note","body":"down the street 不一定是往下坡走，日常常只是「沿着这条街往前」：The café is just down the road，意思是「往前走一点就到」。","sense_id":"along-lower"}
+{"lemma":"tell","kind":"collocation","body":"tell someone something — 告诉某人某事"}
+{"lemma":"tell","kind":"collocation","body":"tell someone to do something — 叫某人做某事"}
+{"lemma":"tell","kind":"collocation","body":"tell the truth — 说实话"}
+{"lemma":"tell","kind":"collocation","body":"tell a lie — 说谎"}
+{"lemma":"tell","kind":"collocation","body":"tell a story — 讲故事"}
+{"lemma":"tell","kind":"collocation","body":"tell the difference — 分辨出差别"}
+{"lemma":"tell","kind":"confusable","body":"tell vs say：tell 后面通常先接听话人（tell me the news）；say 直接接说的内容（say sorry），要带人得说 say to me。"}
+{"lemma":"tell","kind":"confusable","body":"tell vs talk：tell 侧重把信息、故事传达给人；talk 侧重双方交谈（talk to someone about something）。"}
+{"lemma":"tell","kind":"learner_note","body":"学生常写 He said me that...，say 不能直接接人；改成 He told me that... 或 He said to me that...。「叫某人做」用 tell someone to do：She told me to wait。","sense_id":"inform-narrate"}
+{"lemma":"tell","kind":"learner_note","body":"这个意思常和 can / can't 连用：I can't tell which one is mine。「区分 A 和 B」说 tell A from B，不说 tell A and B。","sense_id":"distinguish-recognize"}
+{"lemma":"three","kind":"collocation","body":"three times a day — 一天三次"}
+{"lemma":"three","kind":"collocation","body":"the three of us — 我们三个人"}
+{"lemma":"three","kind":"collocation","body":"at three o'clock — 在三点钟"}
+{"lemma":"three","kind":"collocation","body":"three hundred / three thousand — 三百／三千"}
+{"lemma":"three","kind":"collocation","body":"a three-year-old child — 一个三岁的孩子"}
+{"lemma":"three","kind":"confusable","body":"three vs third：three 是基数词「三」，表示数量；third 是序数词「第三」，前面通常加 the：the third floor。"}
+{"lemma":"three","kind":"confusable","body":"thirteen vs thirty：thirteen（十三）重音在后，尾音拖长 /iːn/；thirty（三十）重音在前，尾音短促，听报价时最容易听错。"}
+{"lemma":"three","kind":"learner_note","body":"three 开头是咬舌音 /θ/，舌尖放在上下齿之间送气，不要读成 /s/（sree）或 /f/（free），也别和 tree 混。three hundred 里 hundred 不加 s：three hundred students，不说 three hundreds students。","sense_id":"number-three"}
+{"lemma":"back","kind":"collocation","body":"come back / go back — 回来／回去"}
+{"lemma":"back","kind":"collocation","body":"be back in ten minutes — 十分钟后回来"}
+{"lemma":"back","kind":"collocation","body":"call someone back — 给某人回电话"}
+{"lemma":"back","kind":"collocation","body":"give something back to someone — 把某物还给某人"}
+{"lemma":"back","kind":"collocation","body":"at the back of something — 在某物的后部"}
+{"lemma":"back","kind":"collocation","body":"lie on your back — 仰面躺着"}
+{"lemma":"back","kind":"confusable","body":"at the back of vs behind：at the back of 指在某物内部的后部（教室后排）；behind 指在某物外面的后方（楼后面）。"}
+{"lemma":"back","kind":"confusable","body":"come back vs come again：come back 是回到原处；come again 是下次再来，回答「欢迎再来」用 come again。"}
+{"lemma":"back","kind":"learner_note","body":"return 本身就是「回」，不要再加 back：说 return to Beijing 或 go back to Beijing，不说 return back。回家是 go back home，home 前不加 to；还书说 bring the book back 或 return the book。","sense_id":"return-previous"}
+{"lemma":"back","kind":"learner_note","body":"「背疼」说 My back hurts 或 I have back pain，不说 My back is painful。「在公交车后面」要分清：at the back of the bus 是车厢后排，behind the bus 是车外后方。","sense_id":"rear-part"}
+{"lemma":"even","kind":"collocation","body":"even if ... — 即使……（假设）"}
+{"lemma":"even","kind":"collocation","body":"even though ... — 尽管……（事实）"}
+{"lemma":"even","kind":"collocation","body":"even better / even more — 更好／更多"}
+{"lemma":"even","kind":"collocation","body":"not even — 连……都不"}
+{"lemma":"even","kind":"collocation","body":"an even number — 偶数"}
+{"lemma":"even","kind":"collocation","body":"break even — 不赔不赚；收支相抵"}
+{"lemma":"even","kind":"confusable","body":"even if vs even though：even if 引出假设，事情不一定发生；even though 引出已经存在的事实，相当于「虽然」。"}
+{"lemma":"even","kind":"confusable","body":"even vs also：also 只是「也」，平平地补充；even 是「甚至、连」，强调出乎意料。"}
+{"lemma":"even","kind":"learner_note","body":"even 要紧贴在被强调的词前面：Even my professor was late（连教授都迟到了）。比较级前加强语气用 even 或 much，不用 very：even better，不说 very better。even though 后面不要再接 but。","sense_id":"surprising-degree"}
+{"lemma":"even","kind":"learner_note","body":"「偶数」是 even number，「奇数」是 odd number。说比分打平用 The score is even 或 It's a draw，不说 The score is same。","sense_id":"flat-equal"}
+{"lemma":"such","kind":"collocation","body":"such a good idea — 这么好的主意"}
+{"lemma":"such","kind":"collocation","body":"such as ... — 例如……；像……这样的"}
+{"lemma":"such","kind":"collocation","body":"such ... that ... — 如此……以至于……"}
+{"lemma":"such","kind":"collocation","body":"no such thing — 没有这回事"}
+{"lemma":"such","kind":"collocation","body":"in such a way that ... — 以这样的方式……"}
+{"lemma":"such","kind":"confusable","body":"such vs so：such 修饰名词：such a hot day；so 修饰形容词或副词：so hot。两者都能接 that 从句表结果。"}
+{"lemma":"such","kind":"confusable","body":"such as vs for example：such as 后直接跟名词列举；for example 更灵活，可以单独放句首，后接完整句子。"}
+{"lemma":"such","kind":"learner_note","body":"单数可数名词前 such 后必须有 a/an，且顺序是 such a，不是 a such：such a nice teacher。复数或不可数名词不加 a：such good weather，不说 such a good weather。such as 列举时，句末不要再加 etc.。","sense_id":"of-that-kind"}
+{"lemma":"must","kind":"collocation","body":"must do something — 必须做某事"}
+{"lemma":"must","kind":"collocation","body":"must not do something — 禁止做某事"}
+{"lemma":"must","kind":"collocation","body":"must be ... — 一定是……（推测）"}
+{"lemma":"must","kind":"collocation","body":"must have done something — 一定已经做了某事（推测过去）"}
+{"lemma":"must","kind":"collocation","body":"You must try ... — 你一定要尝尝……（推荐）"}
+{"lemma":"must","kind":"confusable","body":"must vs have to：must 多表达说话人自己认为必须；have to 多指外部规定或客观需要，过去式只能用 had to。"}
+{"lemma":"must","kind":"confusable","body":"mustn't vs don't have to：mustn't 是「禁止、不许」；don't have to 是「不必」，可做可不做，意思完全不同。"}
+{"lemma":"must","kind":"learner_note","body":"must 后接动词原形，不加 to：You must leave，不说 must to leave。它没有过去式，过去的「必须」用 had to。回答 Must I...? 的否定说 No, you don't have to 或 No, you needn't，说 No, you mustn't 就成了「不许」。","sense_id":"necessary-rule"}
+{"lemma":"must","kind":"learner_note","body":"推测过去用 must have done：He must have missed the bus。否定推测不用 mustn't，要用 can't：That can't be true。","sense_id":"strong-certainty"}
+{"lemma":"woman","kind":"collocation","body":"a young woman — 一位年轻女子"}
+{"lemma":"woman","kind":"collocation","body":"an elderly woman — 一位老年妇女"}
+{"lemma":"woman","kind":"collocation","body":"women's rights — 妇女权益"}
+{"lemma":"woman","kind":"collocation","body":"the women's team — 女子队"}
+{"lemma":"woman","kind":"collocation","body":"a working woman — 职业女性"}
+{"lemma":"woman","kind":"confusable","body":"woman vs women：单数 woman 读 /ˈwʊmən/，复数 women 读 /ˈwɪmɪn/，拼写只差一个字母，读音却是第一个音节变了。"}
+{"lemma":"woman","kind":"confusable","body":"woman vs female：woman 是名词「女人」；female 主要作形容词或用于表格、科学语境，口语里称呼人用 female 显得生硬。"}
+{"lemma":"woman","kind":"learner_note","body":"做定语表示职业时，复数两个词都要变：women doctors，不说 woman doctors。woman 指成年女性，称呼面前的人更礼貌的说法是 lady 或 madam，直接叫 Woman! 很不客气。","sense_id":"adult-female"}
+{"lemma":"still","kind":"collocation","body":"still have time — 还有时间"}
+{"lemma":"still","kind":"collocation","body":"still not / still haven't — 仍然没有"}
+{"lemma":"still","kind":"collocation","body":"keep still / stand still — 保持不动／站着别动"}
+{"lemma":"still","kind":"collocation","body":"sit still — 坐着不动"}
+{"lemma":"still","kind":"collocation","body":"still water — 平静的水；不含气的水"}
+{"lemma":"still","kind":"confusable","body":"still vs yet：still 表示动作还在持续，多用于肯定句；yet 用于否定和疑问，放句末：I haven't finished yet。"}
+{"lemma":"still","kind":"confusable","body":"still vs already：still 是「还在、仍然」，强调没变；already 是「已经」，强调比预期早。"}
+{"lemma":"still","kind":"learner_note","body":"still 放在实义动词前、be 动词和助动词后：I still live there；She is still asleep。否定句中 still 放在助动词前：I still haven't heard back，表示有点着急，和 I haven't heard back yet 语气不同。","sense_id":"continuing-now"}
+{"lemma":"still","kind":"learner_note","body":"餐厅问 still or sparkling? 是问要「无气的水」还是「气泡水」，still water 不是「静止的水」那么字面。","sense_id":"not-moving"}
+{"lemma":"child","kind":"collocation","body":"as a child — 小时候"}
+{"lemma":"child","kind":"collocation","body":"an only child — 独生子女"}
+{"lemma":"child","kind":"collocation","body":"have a child — 生孩子"}
+{"lemma":"child","kind":"collocation","body":"children's books — 儿童读物"}
+{"lemma":"child","kind":"collocation","body":"bring up a child — 抚养孩子"}
+{"lemma":"child","kind":"confusable","body":"childish vs childlike：childish 是贬义「幼稚」，批评成年人不成熟；childlike 是褒义「童真」，夸人保有孩子般的纯真。"}
+{"lemma":"child","kind":"confusable","body":"child vs kid：两者都指孩子；kid 更口语随意，child 用于正式场合和书面语。"}
+{"lemma":"child","kind":"learner_note","body":"复数是 children，不是 childs；所有格是 children's，不是 childrens'。「独生子女」说 an only child，不说 a single child。「我小时候」可以说 as a child 或 when I was little，不要直译成 when I was small child。","sense_id":"young-person"}
+{"lemma":"life","kind":"collocation","body":"save someone's life — 救某人的命"}
+{"lemma":"life","kind":"collocation","body":"all my life — 我这辈子；一直以来"}
+{"lemma":"life","kind":"collocation","body":"daily life — 日常生活"}
+{"lemma":"life","kind":"collocation","body":"real life — 现实生活"}
+{"lemma":"life","kind":"collocation","body":"a way of life — 生活方式"}
+{"lemma":"life","kind":"collocation","body":"life expectancy — 预期寿命"}
+{"lemma":"life","kind":"confusable","body":"life vs live：life /laɪf/ 是名词「生命、生活」；live /lɪv/ 是动词「生活、居住」。复数 lives 读 /laɪvz/，动词 lives 读 /lɪvz/。"}
+{"lemma":"life","kind":"confusable","body":"life vs living：life 是生活本身；make a living 指谋生、挣钱糊口，说「谋生」不用 life。"}
+{"lemma":"life","kind":"learner_note","body":"复数是 lives，不是 lifes：The firefighters saved three lives。电池寿命说 battery life，不说 battery age。","sense_id":"being-alive"}
+{"lemma":"life","kind":"learner_note","body":"泛指人生时不加冠词：Life is hard sometimes。具体某段生活用所有格：my university life，不说 the my life。「过上好日子」常说 live a good life，动词和名词搭配，不说 do a good life。","sense_id":"daily-living"}
+{"lemma":"too","kind":"collocation","body":"too + adjective + to do something — 太……而不能做某事"}
+{"lemma":"too","kind":"collocation","body":"far too / much too — 实在太……"}
+{"lemma":"too","kind":"collocation","body":"too much money — 太多钱（修饰不可数名词）"}
+{"lemma":"too","kind":"collocation","body":"too many people — 太多人（修饰可数名词）"}
+{"lemma":"too","kind":"collocation","body":"Me too. — 我也是。"}
+{"lemma":"too","kind":"confusable","body":"too vs very：very 只是「很」，中性；too 是「太、过头」，含有「超出、不好」的意思：too expensive 就是买不起。"}
+{"lemma":"too","kind":"confusable","body":"too vs either：肯定句的「也」用 too：I like it too；否定句的「也」用 either：I don't like it either。"}
+{"lemma":"too","kind":"confusable","body":"too vs to vs two：三个词读音相同：too 是「太、也」，to 是介词或不定式符号，two 是数字二。"}
+{"lemma":"too","kind":"learner_note","body":"too...to do 本身已含否定：I'm too tired to walk（累得走不动），不要再加 not。夸东西好别用 too：「太好吃了」说 It's so good 或 It's really delicious，说 too delicious 反而像在抱怨。much too 修饰形容词（much too hot），too much 修饰名词（too much homework），顺序别颠倒。","sense_id":"excessive-degree"}
+{"lemma":"too","kind":"learner_note","body":"too 表「也」一般放句末，前面常加逗号：I'm a student, too。否定句不用 too，改用 either：She can't swim either。","sense_id":"as-well"}
+{"lemma":"put","kind":"collocation","body":"put something on the table — 把某物放在桌上"}
+{"lemma":"put","kind":"collocation","body":"put something away — 把某物收起来"}
+{"lemma":"put","kind":"collocation","body":"put pressure on someone — 给某人施压"}
+{"lemma":"put","kind":"collocation","body":"put an end to something — 结束某事；制止某事"}
+{"lemma":"put","kind":"collocation","body":"to put it simply — 简单地说"}
+{"lemma":"put","kind":"collocation","body":"put your name on the list — 把你的名字写在名单上"}
+{"lemma":"put","kind":"confusable","body":"put vs place：put 是最普通的「放」；place 更正式，常带有「小心、准确地放」的意思。"}
+{"lemma":"put","kind":"confusable","body":"put on vs wear：put on 是「穿上」这个动作；wear 是「穿着」这个状态：Put on your coat; she is wearing a red coat。"}
+{"lemma":"put","kind":"learner_note","body":"put 的过去式和过去分词都是 put，不说 putted；现在分词双写 t：putting。put 后面一定要说清放到哪里：Put it on the desk，不能只说 Put it 就结束。","sense_id":"place-object"}
+{"lemma":"put","kind":"learner_note","body":"「换句话说、这么说吧」地道说法是 Let me put it this way，比直译的 Let me say it like this 自然。「把……翻译成中文」也能用 put：put this sentence into Chinese。","sense_id":"express-words"}
+{"lemma":"work","kind":"collocation","body":"work hard — 努力工作；用功"}
+{"lemma":"work","kind":"collocation","body":"work on something — 致力于某事；做某项工作"}
+{"lemma":"work","kind":"collocation","body":"work for a company — 为一家公司工作"}
+{"lemma":"work","kind":"collocation","body":"work as a waiter — 当服务员"}
+{"lemma":"work","kind":"collocation","body":"go to work / at work — 去上班／在上班"}
+{"lemma":"work","kind":"collocation","body":"look for work — 找工作"}
+{"lemma":"work","kind":"confusable","body":"work vs job：work 指「工作」时不可数，泛指劳动和事务；job 可数，指一份具体职位：a part-time job，不说 a part-time work。"}
+{"lemma":"work","kind":"confusable","body":"work vs works：works 作名词复数可指文学艺术「作品」（the works of Lu Xun），也可指工厂，不是「很多工作」。"}
+{"lemma":"work","kind":"learner_note","body":"表示职业用 work as：She works as a nurse，不说 works a nurse。说在哪家公司用 work for 或 work at：work for Google。「我在做这个项目」说 I'm working on the project，不说 working the project。","sense_id":"do-job-effort"}
+{"lemma":"work","kind":"learner_note","body":"说东西坏了、不好使，英语常说 It doesn't work：The printer doesn't work。说方法有效也用主动：This method works，不说 This method is worked。","sense_id":"function-properly"}
+{"lemma":"work","kind":"learner_note","body":"work 表「工作、活儿」不可数：a lot of work, too much work，不说 many works 或 a work。去上班 go to work、下班 leave work、在上班 at work，都不加冠词。","sense_id":"job-or-task"}
+{"lemma":"own","kind":"collocation","body":"my own room — 我自己的房间"}
+{"lemma":"own","kind":"collocation","body":"a room of my own — 一个属于我自己的房间"}
+{"lemma":"own","kind":"collocation","body":"on my own — 独自；靠我自己"}
+{"lemma":"own","kind":"collocation","body":"with my own eyes — 亲眼"}
+{"lemma":"own","kind":"collocation","body":"make your own decisions — 自己做决定"}
+{"lemma":"own","kind":"collocation","body":"own a car — 拥有一辆车"}
+{"lemma":"own","kind":"confusable","body":"own vs owe：own /əʊn/ 是「拥有、自己的」；owe /əʊ/ 是「欠」：I owe you ten pounds。拼写和读音都很近。"}
+{"lemma":"own","kind":"confusable","body":"on my own vs by myself：两者都能表示「独自」；on my own 更强调「靠自己、没人帮忙」，by myself 更强调「一个人」。"}
+{"lemma":"own","kind":"learner_note","body":"own 前面必须有所有格：my own laptop，不说 an own laptop 或 the own laptop。想说「一个属于自己的……」要用 a ... of my own：I want a flat of my own。","sense_id":"belonging-to-self"}
+{"lemma":"own","kind":"learner_note","body":"own 是状态动词，一般不用进行时：My uncle owns two shops，不说 is owning。日常说「有」多用 have，own 强调法律上的所有权。","sense_id":"legally-possess"}
+{"lemma":"last","kind":"collocation","body":"last week / last night — 上周／昨晚"}
+{"lemma":"last","kind":"collocation","body":"the last time — 上一次；最后一次"}
+{"lemma":"last","kind":"collocation","body":"the last one to leave — 最后一个离开的人"}
+{"lemma":"last","kind":"collocation","body":"at last — 终于"}
+{"lemma":"last","kind":"collocation","body":"last for two hours — 持续两小时"}
+{"lemma":"last","kind":"collocation","body":"for the last few years — 在过去几年里"}
+{"lemma":"last","kind":"confusable","body":"last vs latest：last 是「最后的、上一个」；latest 是「最新的」：the latest iPhone 是最新款，the last iPhone 听起来像再也不出了。"}
+{"lemma":"last","kind":"confusable","body":"at last vs finally：at last 带有等了很久终于如愿的感叹；finally 也可单纯用于列举的最后一点。"}
+{"lemma":"last","kind":"confusable","body":"last vs continue：last 只说持续多长时间（lasted three hours）；continue 侧重继续做下去，可接 to do 或 doing。"}
+{"lemma":"last","kind":"learner_note","body":"last week、last Monday 前不加介词和冠词：I arrived last Monday，不说 on last Monday。the last week 意思是「过去这七天」，和 last week（上周）不同。","sense_id":"most-recent-past"}
+{"lemma":"last","kind":"learner_note","body":"last 是不及物动词，不用被动：The concert lasted three hours，不说 was lasted。说「够用」也能用 last：This bag of rice will last a month。","sense_id":"continue-over-time"}
+{"lemma":"oh","kind":"collocation","body":"Oh, I see. — 哦，我明白了。"}
+{"lemma":"oh","kind":"collocation","body":"Oh no! — 哎呀，糟了！"}
+{"lemma":"oh","kind":"collocation","body":"Oh, really? — 哦，真的吗？"}
+{"lemma":"oh","kind":"collocation","body":"Oh, thank you! — 哎呀，谢谢你！"}
+{"lemma":"oh","kind":"confusable","body":"oh vs owe：oh 是感叹词「哦」，owe 是动词「欠」，两者读音相同，听力里要靠上下文区分。"}
+{"lemma":"oh","kind":"learner_note","body":"中文聊天常回一个「哦」，英语单独一个 Oh. 可能显得冷淡或失望。回应别人的信息时最好加半句：Oh, I see / Oh, OK / Oh, that's great。书面上 oh 后面通常加逗号或感叹号。","sense_id":"surprise-realization-cry"}
+{"lemma":"mean","kind":"collocation","body":"What do you mean? — 你是什么意思？"}
+{"lemma":"mean","kind":"collocation","body":"I mean ... — 我的意思是……"}
+{"lemma":"mean","kind":"collocation","body":"mean to do something — 打算做某事"}
+{"lemma":"mean","kind":"collocation","body":"mean doing something — 意味着要做某事"}
+{"lemma":"mean","kind":"collocation","body":"mean a lot to someone — 对某人很重要"}
+{"lemma":"mean","kind":"collocation","body":"be mean to someone — 对某人刻薄"}
+{"lemma":"mean","kind":"confusable","body":"mean to do vs mean doing：mean to do 是「打算做」：I meant to call；mean doing 是「意味着要做」：It means waiting。"}
+{"lemma":"mean","kind":"confusable","body":"meaning vs means：meaning 是「意思、意义」；means 是「方法、手段」，单复数同形：a means of transport。"}
+{"lemma":"mean","kind":"learner_note","body":"问词义说 What does this word mean? 或 What's the meaning of this word?，不要混成 What is this word mean?。过去式 meant 读 /ment/，不读 /miːnt/。","sense_id":"express-sense"}
+{"lemma":"mean","kind":"learner_note","body":"道歉时说 I didn't mean it（我不是故意的）或 I didn't mean to hurt you。别说 I didn't mean that 来表示「我不是故意」，那是「我说那话不是那个意思」。","sense_id":"intend-plan"}
+{"lemma":"mean","kind":"learner_note","body":"mean 作形容词和「平均」没关系：美式英语里主要是「刻薄、不友善」，英式英语里常指「小气、抠门」。说人小气也可以用 stingy。","sense_id":"unkind-stingy"}
+{"lemma":"become","kind":"collocation","body":"become a doctor — 成为医生"}
+{"lemma":"become","kind":"collocation","body":"become friends — 成为朋友"}
+{"lemma":"become","kind":"collocation","body":"become popular — 变得流行"}
+{"lemma":"become","kind":"collocation","body":"become clear that ... — 渐渐清楚……"}
+{"lemma":"become","kind":"collocation","body":"become aware of something — 意识到某事"}
+{"lemma":"become","kind":"collocation","body":"What has become of someone? — 某人后来怎么样了？"}
+{"lemma":"become","kind":"confusable","body":"become vs get：两者都可表示「变得」；get 更口语，多接形容词（get tired）；become 更正式，还能接名词（become a teacher）。"}
+{"lemma":"become","kind":"confusable","body":"become vs turn：turn 多用于颜色或突然的变化：The leaves turned red；turn 接名词时通常不加冠词：turn professional。"}
+{"lemma":"become","kind":"learner_note","body":"become 后面接名词或形容词，不能接 to do：「逐渐了解」说 get to know 或 come to know，不说 become to know。三种形式是 become, became, become，现在完成时说 has become，不说 has became。","sense_id":"grow-into-state"}
+{"lemma":"call","kind":"collocation","body":"call someone back — 给某人回电话"}
+{"lemma":"call","kind":"collocation","body":"give someone a call — 给某人打个电话"}
+{"lemma":"call","kind":"collocation","body":"make a phone call — 打电话"}
+{"lemma":"call","kind":"collocation","body":"a missed call — 未接来电"}
+{"lemma":"call","kind":"collocation","body":"answer a call — 接电话"}
+{"lemma":"call","kind":"collocation","body":"call a taxi — 叫出租车"}
+{"lemma":"call","kind":"confusable","body":"call vs phone vs ring：都能表示「打电话」；call 最通用，phone 稍正式，ring 是英式口语：I'll ring you later。"}
+{"lemma":"call","kind":"confusable","body":"call vs shout：call 叫人名字或大声招呼，可以是友好的；shout 是大喊，常带情绪。call to someone 是隔远喊人，不是打电话。"}
+{"lemma":"call","kind":"learner_note","body":"call 是及物动词，「给某人打电话」直接说 call my mum，不说 call to my mum 或 call phone to her。说号码用 call me on 07... （英）或 call me at ...（美）。","sense_id":"phone-someone"}
+{"lemma":"call","kind":"learner_note","body":"「打电话」说 make a call，「接电话」说 answer the call 或 pick up，不说 do a call 或 receive the phone。","sense_id":"phone-conversation"}
+{"lemma":"world","kind":"collocation","body":"all over the world — 全世界；世界各地"}
+{"lemma":"world","kind":"collocation","body":"around the world — 环球；世界各地"}
+{"lemma":"world","kind":"collocation","body":"the best ... in the world — 世界上最好的……"}
+{"lemma":"world","kind":"collocation","body":"a world record — 世界纪录"}
+{"lemma":"world","kind":"collocation","body":"the business world — 商界"}
+{"lemma":"world","kind":"collocation","body":"the outside world — 外面的世界"}
+{"lemma":"world","kind":"confusable","body":"world vs word：world /wɜːld/ 是「世界」，多一个 l 音；word /wɜːd/ 是「单词」。读 world 时舌尖要抬起发出 l。"}
+{"lemma":"world","kind":"confusable","body":"world vs earth：world 偏指人类社会和各国；the earth 偏指作为星球的地球：the earth goes round the sun。"}
+{"lemma":"world","kind":"learner_note","body":"「世界上最……」用 in the world：the tallest building in the world，不说 of the world 或 in world，world 前的 the 不能省。「全世界」说 all over the world 或 the whole world，不说 all the world 当副词用。","sense_id":"earth-humanity"}
+{"lemma":"world","kind":"learner_note","body":"表示某个圈子时 world 前加 the 并接 of 或直接用名词修饰：the world of fashion, the art world。中文「××界」不要都译成 circle，the business world 比 business circle 自然。","sense_id":"specific-field"}
+{"lemma":"government","kind":"collocation","body":"the central government — 中央政府"}
+{"lemma":"government","kind":"collocation","body":"local government — 地方政府"}
+{"lemma":"government","kind":"collocation","body":"government policy — 政府政策"}
+{"lemma":"government","kind":"collocation","body":"government funding — 政府拨款"}
+{"lemma":"government","kind":"collocation","body":"form a government — 组建政府"}
+{"lemma":"government","kind":"confusable","body":"government vs govern：government 是名词「政府」；govern 是动词「治理、管理」：govern a country，不说 government a country。"}
+{"lemma":"government","kind":"learner_note","body":"最常见的拼写错误是漏掉中间的 n：写成 goverment。记住它是 govern + -ment。英式英语里 the government 可以看作一群人，后面动词用复数也对：The government have decided...，美式一律用单数。","sense_id":"ruling-authority"}
+{"lemma":"school","kind":"collocation","body":"go to school — 上学"}
+{"lemma":"school","kind":"collocation","body":"at school — 在上学；在学校"}
+{"lemma":"school","kind":"collocation","body":"after school — 放学后"}
+{"lemma":"school","kind":"collocation","body":"high school — 高中"}
+{"lemma":"school","kind":"collocation","body":"leave school — 毕业离校；辍学"}
+{"lemma":"school","kind":"collocation","body":"a school uniform — 校服"}
+{"lemma":"school","kind":"confusable","body":"school vs university：英式英语 school 一般指中小学；美式英语 school 也可指大学：Where did you go to school? 可能是在问大学。"}
+{"lemma":"school","kind":"learner_note","body":"go to school、at school、after school 表示上学这件事，不加 the。go to the school 指去学校那个地方办事，比如去开家长会。在英国说 I'm at university 指上大学，不说 I'm at school。","sense_id":"learning-institution"}
+{"lemma":"old","kind":"collocation","body":"... years old — ……岁"}
+{"lemma":"old","kind":"collocation","body":"How old are you? — 你多大了？"}
+{"lemma":"old","kind":"collocation","body":"an old friend — 老朋友"}
+{"lemma":"old","kind":"collocation","body":"grow old — 变老"}
+{"lemma":"old","kind":"collocation","body":"the old days — 过去的日子"}
+{"lemma":"old","kind":"collocation","body":"care for the old — 照顾老人"}
+{"lemma":"old","kind":"confusable","body":"older vs elder：older 用途最广，可比较任何人或物；elder 只用于家人之间，放在名词前：my elder sister，不能说 elder than。"}
+{"lemma":"old","kind":"confusable","body":"old vs ancient：old 是一般的「老、旧」；ancient 指非常古老、几百上千年的：an ancient temple。"}
+{"lemma":"old","kind":"learner_note","body":"「我二十岁」说 I'm twenty 或 I'm twenty years old，不说 I'm twenty years。放名词前要用连字符且 year 不加 s：a twenty-year-old student。称呼老人用 old 不太礼貌，elderly 或 older people 更得体。","sense_id":"aged-years"}
+{"lemma":"old","kind":"learner_note","body":"an old friend 是「认识很久的朋友」，不一定年纪大；my old school 是「我以前的学校」，不是「旧校舍」。","sense_id":"used-former"}
+{"lemma":"leave","kind":"collocation","body":"leave for somewhere — 动身去某地"}
+{"lemma":"leave","kind":"collocation","body":"leave home — 离家"}
+{"lemma":"leave","kind":"collocation","body":"leave a message — 留言"}
+{"lemma":"leave","kind":"collocation","body":"leave someone alone — 别打扰某人"}
+{"lemma":"leave","kind":"collocation","body":"leave something behind — 把某物落下"}
+{"lemma":"leave","kind":"collocation","body":"leave the door open — 让门开着"}
+{"lemma":"leave","kind":"confusable","body":"leave vs forget：说把东西忘在某地要用 leave：I left my phone at home；forget 后面不接地点，只说 I forgot my phone。"}
+{"lemma":"leave","kind":"confusable","body":"leave for vs leave：leave London 是离开伦敦；leave for London 是动身前往伦敦，方向正好相反。"}
+{"lemma":"leave","kind":"learner_note","body":"离开某地直接接宾语：leave the room，一般不用 leave from the room。要去的目的地用 for：We leave for Paris tomorrow。过去式是 left，不是 leaved。","sense_id":"depart"}
+{"lemma":"leave","kind":"learner_note","body":"中文「把伞忘在车上」不要译成 I forgot my umbrella on the bus，要说 I left my umbrella on the bus。leave 还能表示「留给」：Leave some cake for me。","sense_id":"leave-behind"}
+{"lemma":"try","kind":"collocation","body":"try to do something — 努力做某事"}
+{"lemma":"try","kind":"collocation","body":"try doing something — 试着做某事（看效果）"}
+{"lemma":"try","kind":"collocation","body":"try your best — 尽力"}
+{"lemma":"try","kind":"collocation","body":"try hard — 努力尝试"}
+{"lemma":"try","kind":"collocation","body":"give it a try — 试一试"}
+{"lemma":"try","kind":"collocation","body":"try something on — 试穿某物"}
+{"lemma":"try","kind":"confusable","body":"try to do vs try doing：try to do 是努力想做成某事，难度在于做到；try doing 是试一种办法看有没有效果。"}
+{"lemma":"try","kind":"confusable","body":"try vs taste：try 表「尝尝看」是主动去试；taste 还可以表示「尝起来」：It tastes sweet，这时不能换成 try。"}
+{"lemma":"try","kind":"learner_note","body":"「我会尽力」说 I'll try my best 或 I'll do my best，不说 I'll try my most。三单是 tries，过去式 tried，y 变 i 再加 -es/-ed。口语里 try and do 等同于 try to do，但只用于原形 try。","sense_id":"make-effort"}
+{"lemma":"try","kind":"learner_note","body":"「试一试」最自然的说法是 give it a try 或 have a go，不说 make a try。试穿衣服用 try on：Can I try this on?，代词要放在 try 和 on 中间。","sense_id":"test-sample"}
+{"lemma":"great","kind":"collocation","body":"a great idea — 好主意"}
+{"lemma":"great","kind":"collocation","body":"have a great time — 玩得很开心"}
+{"lemma":"great","kind":"collocation","body":"great job — 干得好"}
+{"lemma":"great","kind":"collocation","body":"a great deal of something — 大量的某物（接不可数名词）"}
+{"lemma":"great","kind":"collocation","body":"of great importance — 非常重要"}
+{"lemma":"great","kind":"collocation","body":"great-grandmother — 曾祖母；曾外祖母"}
+{"lemma":"great","kind":"confusable","body":"great vs big：big 说具体的大小：a big house；great 多修饰抽象名词：great success, great pain，形容房子很大一般不用 great。"}
+{"lemma":"great","kind":"confusable","body":"great vs grateful：great 是「好、大」；grateful 是「感激的」：I'm grateful for your help，拼写前半段相似，意思无关。"}
+{"lemma":"great","kind":"learner_note","body":"great 读 /ɡreɪt/，和 eat、seat 的读法不同，不要读成 /ɡriːt/（那是 greet）。别人说 I passed the test! 回一句 That's great! 比 Very good 自然得多。","sense_id":"very-good"}
+{"lemma":"great","kind":"learner_note","body":"a great deal of 只接不可数名词：a great deal of time，不说 a great deal of friends；可数名词用 a great number of 或 a lot of。great man 是「伟人」，不是「大个子」。","sense_id":"large-degree"}
+{"lemma":"ask","kind":"collocation","body":"ask someone a question — 问某人一个问题"}
+{"lemma":"ask","kind":"collocation","body":"ask someone about something — 向某人询问某事"}
+{"lemma":"ask","kind":"collocation","body":"ask for something — 要求得到；索要"}
+{"lemma":"ask","kind":"collocation","body":"ask someone to do something — 请某人做某事"}
+{"lemma":"ask","kind":"collocation","body":"ask for help — 求助"}
+{"lemma":"ask","kind":"collocation","body":"ask someone out — 约某人出去（约会）"}
+{"lemma":"ask","kind":"confusable","body":"ask vs ask for：ask the teacher 是「问老师」；ask for the teacher 是「找老师、要见老师」。ask for money 是要钱，不是问钱的事。"}
+{"lemma":"ask","kind":"learner_note","body":"ask 直接跟人作宾语，不加 to：ask him，不说 ask to him。间接问句要用陈述语序：I asked him where he lived，不说 I asked him where did he live，也不要在 where 前加 that。","sense_id":"pose-question"}
+{"lemma":"ask","kind":"learner_note","body":"「请某人做事」是 ask someone to do：ask him to wait，不说 ask him wait 或 ask him waiting。否定把 not 放在 to 前：She asked me not to be late。","sense_id":"make-request"}
+{"lemma":"where","kind":"collocation","body":"Where are you from? — 你是哪里人？"}
+{"lemma":"where","kind":"collocation","body":"where to do something — 去哪里做某事"}
+{"lemma":"where","kind":"collocation","body":"where else — 别的什么地方"}
+{"lemma":"where","kind":"collocation","body":"the place where ... — ……的地方"}
+{"lemma":"where","kind":"collocation","body":"from where I stand — 在我看来；从我的角度"}
+{"lemma":"where","kind":"confusable","body":"where vs which：从句里缺地点状语用 where（the town where I live）；缺主语或宾语用 which（the town which I visited）。"}
+{"lemma":"where","kind":"learner_note","body":"「你是哪里人」说 Where are you from? 或 Where do you come from?，不能混成 Where are you come from?。放进间接问句要改回陈述语序：Do you know where the bank is?，不说 where is the bank。","sense_id":"ask-location"}
+{"lemma":"where","kind":"learner_note","body":"where 本身已经包含「在那里」的意思，从句里不要再加 there 或介词：Stay where you are，不说 Stay where you are there；the city where I live，不说 the city where I live in。","sense_id":"place-that"}
+{"lemma":"need","kind":"collocation","body":"need to do something — 需要做某事"}
+{"lemma":"need","kind":"collocation","body":"need help with something — 在某事上需要帮助"}
+{"lemma":"need","kind":"collocation","body":"be in need of something — 需要某物"}
+{"lemma":"need","kind":"collocation","body":"there is no need to do something — 没必要做某事"}
+{"lemma":"need","kind":"collocation","body":"meet someone's needs — 满足某人的需要"}
+{"lemma":"need","kind":"collocation","body":"special needs — 特殊需求"}
+{"lemma":"need","kind":"confusable","body":"needn't vs don't need to：needn't 是情态动词，后接原形，多见于英式口语；don't need to 是实义动词用法，更常用：You don't need to come。"}
+{"lemma":"need","kind":"confusable","body":"need vs want：need 是客观上必需（I need sleep）；want 是主观上想要（I want a new phone）。"}
+{"lemma":"need","kind":"learner_note","body":"否定说 I don't need to go，不说 I need not to go。物作主语时 need doing 有被动意思：The room needs cleaning = needs to be cleaned，不说 needs clean。","sense_id":"require-verb"}
+{"lemma":"need","kind":"learner_note","body":"「没必要」是 There's no need to worry，不说 There's no need worry 或 no need worrying。表示「需要某物」名词用法是 a need for something：a need for more seats。","sense_id":"essential-want"}
+{"lemma":"feel","kind":"collocation","body":"feel tired — 感到累"}
+{"lemma":"feel","kind":"collocation","body":"feel like doing something — 想做某事"}
+{"lemma":"feel","kind":"collocation","body":"feel sorry for someone — 同情某人"}
+{"lemma":"feel","kind":"collocation","body":"feel at home — 感觉自在；像在家一样"}
+{"lemma":"feel","kind":"collocation","body":"feel that ... — 认为……；觉得……"}
+{"lemma":"feel","kind":"collocation","body":"feel better — 感觉好些"}
+{"lemma":"feel","kind":"confusable","body":"feel vs feel like：feel 后接形容词表示感受：I feel tired；feel like 后接名词或 -ing 表示「想要」：I feel like a coffee。"}
+{"lemma":"feel","kind":"confusable","body":"feel vs touch：touch 只是碰一下这个动作；feel 是用手去感知，或指东西摸起来怎样：It feels soft。"}
+{"lemma":"feel","kind":"learner_note","body":"feel 是系动词，后面用形容词，不用副词：I feel happy，不说 I feel happily。「想做」是 feel like doing，不说 feel like to do。中文「我感觉他是对的」用 I feel that he's right，比 I feel he is right 更清楚。","sense_id":"experience-emotion"}
+{"lemma":"feel","kind":"learner_note","body":"物作主语时用主动形式表示「摸起来」：The coat feels soft，不说 The coat is felt soft，也不用进行时 is feeling soft。","sense_id":"touch-texture"}
+{"lemma":"seem","kind":"collocation","body":"seem to do something — 似乎做某事"}
+{"lemma":"seem","kind":"collocation","body":"seem to be something — 似乎是……"}
+{"lemma":"seem","kind":"collocation","body":"it seems that ... — 看来……；似乎……"}
+{"lemma":"seem","kind":"collocation","body":"seem like something — 好像是……"}
+{"lemma":"seem","kind":"collocation","body":"there seems to be something — 似乎有……"}
+{"lemma":"seem","kind":"confusable","body":"seem vs look：look 多指外表看上去（She looks tired）；seem 更多是综合判断出的印象（She seems upset about something）。"}
+{"lemma":"seem","kind":"learner_note","body":"两种句型别混：It seems that he is ill 或 He seems to be ill，不能说 He seems that he is ill。seem 表状态，一般不用进行时：不说 It is seeming difficult。","sense_id":"give-impression"}
+{"lemma":"system","kind":"collocation","body":"the education system — 教育体系"}
+{"lemma":"system","kind":"collocation","body":"operating system — 操作系统"}
+{"lemma":"system","kind":"collocation","body":"immune system — 免疫系统"}
+{"lemma":"system","kind":"collocation","body":"public transport system — 公共交通系统"}
+{"lemma":"system","kind":"collocation","body":"the healthcare system — 医疗体系"}
+{"lemma":"system","kind":"collocation","body":"a system for doing something — 做某事的一套方法"}
+{"lemma":"system","kind":"confusable","body":"systematic vs systemic：systematic 是做事有条理（a systematic review）；systemic 是影响整个体系或全身（systemic racism）。"}
+{"lemma":"system","kind":"learner_note","body":"说某国的制度时别漏 the：the Chinese education system，不说 Chinese education system is...。system 是可数名词，泛指时用 a system 或复数 systems。","sense_id":"organized-rule-method"}
+{"lemma":"same","kind":"collocation","body":"the same as something — 和……一样"}
+{"lemma":"same","kind":"collocation","body":"at the same time — 同时"}
+{"lemma":"same","kind":"collocation","body":"the same age — 同龄"}
+{"lemma":"same","kind":"collocation","body":"look the same — 看起来一样"}
+{"lemma":"same","kind":"collocation","body":"the same thing — 同一件事；同样的东西"}
+{"lemma":"same","kind":"confusable","body":"same vs similar：the same 是完全相同或同一个；similar 只是相似：similar to mine 和我的差不多。"}
+{"lemma":"same","kind":"learner_note","body":"same 前几乎总要加 the：the same class，不说 a same class 或 same class。比较对象用 as：the same as yours，不说 the same with yours 或 the same like yours。","sense_id":"exact-identical"}
+{"lemma":"same","kind":"learner_note","body":"Same to you 用来回敬对方的祝福（Have a nice weekend! Same to you!）；Same here 是「我也是」（I'm starving. Same here.）。两者别用反。","sense_id":"identical-thing"}
+{"lemma":"state","kind":"collocation","body":"in a good state — 状态良好"}
+{"lemma":"state","kind":"collocation","body":"a state of emergency — 紧急状态"}
+{"lemma":"state","kind":"collocation","body":"state school — 公立学校"}
+{"lemma":"state","kind":"collocation","body":"state that ... — 声明……；指出……"}
+{"lemma":"state","kind":"collocation","body":"state your name — 说明你的姓名"}
+{"lemma":"state","kind":"collocation","body":"the state government — 州政府"}
+{"lemma":"state","kind":"confusable","body":"state vs status：state 指当下的状态、状况（the state of the kitchen）；status 指地位、身份或进展（visa status）。"}
+{"lemma":"state","kind":"confusable","body":"state vs country：country 是日常说的「国家」；state 偏指政治实体或政府，在美国、澳大利亚指「州」。"}
+{"lemma":"state","kind":"learner_note","body":"中文「我今天状态不好」不要直译成 My state is not good，英语说 I'm not at my best today 或 I'm a bit off today。state 常用于 in a state of shock、the state of the room 这类结构。","sense_id":"condition-status"}
+{"lemma":"state","kind":"learner_note","body":"state 语气正式，多用于合同、说明、论文：The rules state that...。日常口语说「说」用 say 就够了，别说 He stated he was hungry。","sense_id":"declare-clearly"}
+{"lemma":"might","kind":"collocation","body":"might be something — 可能是……"}
+{"lemma":"might","kind":"collocation","body":"might have done something — 当时可能已经做了"}
+{"lemma":"might","kind":"collocation","body":"might not do something — 可能不会做"}
+{"lemma":"might","kind":"collocation","body":"might want to do something — 或许应该做（委婉建议）"}
+{"lemma":"might","kind":"collocation","body":"I thought you might ... — 我想你可能会……"}
+{"lemma":"might","kind":"confusable","body":"might vs may：两者都表「可能」，might 可能性略小、语气更委婉；在间接引语里 might 还是 may 的过去式。"}
+{"lemma":"might","kind":"confusable","body":"might vs must：must 表示很有把握的推测（He must be home）；might 只是有可能（He might be home）。"}
+{"lemma":"might","kind":"learner_note","body":"might 是情态动词，后面直接跟动词原形：It might rain，不说 might to rain、might rains，也不能叠用 might can。说过去的可能用 might have done：He might have missed the bus，不说 He might missed。","sense_id":"possible-chance"}
+{"lemma":"never","kind":"collocation","body":"have never done something — 从来没有做过某事"}
+{"lemma":"never","kind":"collocation","body":"never again — 再也不"}
+{"lemma":"never","kind":"collocation","body":"never before — 以前从未"}
+{"lemma":"never","kind":"collocation","body":"never ever — 永远不；绝对不"}
+{"lemma":"never","kind":"collocation","body":"never forget something — 永远不会忘记"}
+{"lemma":"never","kind":"confusable","body":"never vs ever：never 本身就是否定；ever 用在疑问、否定和比较句里：Have you ever...? I don't ever...。"}
+{"lemma":"never","kind":"confusable","body":"never vs not：not 只否定这一次（I didn't go）；never 表示任何时候都不（I never go）。"}
+{"lemma":"never","kind":"learner_note","body":"never 已经是否定，不能再加 not：I never eat meat，不说 I don't never eat。位置在实义动词前、be 和助动词后：I am never late，I have never been there，不说 I never am late。","sense_id":"at-no-time"}
+{"lemma":"case","kind":"collocation","body":"in that case — 那样的话"}
+{"lemma":"case","kind":"collocation","body":"in most cases — 在大多数情况下"}
+{"lemma":"case","kind":"collocation","body":"in case of something — 如遇……；万一发生……"}
+{"lemma":"case","kind":"collocation","body":"a court case — 诉讼案件"}
+{"lemma":"case","kind":"collocation","body":"a phone case — 手机壳"}
+{"lemma":"case","kind":"collocation","body":"a pencil case — 笔袋；文具盒"}
+{"lemma":"case","kind":"confusable","body":"in case vs if：in case 是「以防万一」，事先准备：Take a coat in case it gets cold；if 是「如果」，条件成立才做。"}
+{"lemma":"case","kind":"confusable","body":"in case vs in case of：in case 后接从句（in case it rains）；in case of 后接名词，多见于告示（In case of fire, use the stairs）。"}
+{"lemma":"case","kind":"learner_note","body":"in case 后的从句用一般现在时，不用 will：in case it rains，不说 in case it will rain。另外 in case 不等于 if：Bring an umbrella in case it rains 是不管下不下雨都先带上。","sense_id":"specific-situation-example"}
+{"lemma":"case","kind":"learner_note","body":"case 也指「病例」，新闻里 new cases 常是新增病例，不是新案件。「刑事案件」是 a criminal case，「破案」用 solve a case。","sense_id":"legal-dispute-matter"}
+{"lemma":"part","kind":"collocation","body":"take part in something — 参加某活动"}
+{"lemma":"part","kind":"collocation","body":"part of something — ……的一部分"}
+{"lemma":"part","kind":"collocation","body":"play a part in something — 在……中起作用"}
+{"lemma":"part","kind":"collocation","body":"spare parts — 备用零件"}
+{"lemma":"part","kind":"collocation","body":"a part-time job — 兼职工作"}
+{"lemma":"part","kind":"collocation","body":"the best part — 最好的部分；最精彩的地方"}
+{"lemma":"part","kind":"confusable","body":"take part in vs join：join 是加入组织、团体或某人（join a club）；take part in 是参加活动（take part in a debate）。"}
+{"lemma":"part","kind":"confusable","body":"partly vs partially：partly 常说明原因或程度（partly because...）；partially 偏指物理上或程度上不完全（partially blind）。"}
+{"lemma":"part","kind":"learner_note","body":"part of 前常不加冠词：Part of the problem is the noise，加 a 也可以但更强调「其中一块」。不要说 the most part of，「大部分」是 most of 或 the greater part of。","sense_id":"piece-section"}
+{"lemma":"part","kind":"learner_note","body":"「参加」take part in 一定要带 in：take part in the fair，不说 take part the fair。「在……中起作用」是 play a part in，也可以说 play a role in。","sense_id":"role-involvement"}
+{"lemma":"high","kind":"collocation","body":"high school — 高中"}
+{"lemma":"high","kind":"collocation","body":"high prices — 高价"}
+{"lemma":"high","kind":"collocation","body":"high quality — 高质量"}
+{"lemma":"high","kind":"collocation","body":"a high level of something — 高水平的……"}
+{"lemma":"high","kind":"collocation","body":"at high speed — 高速地"}
+{"lemma":"high","kind":"collocation","body":"high temperature — 高温"}
+{"lemma":"high","kind":"confusable","body":"high vs tall：说人、树和细高的楼用 tall；说离地的高度、山、墙、天花板和抽象程度用 high。"}
+{"lemma":"high","kind":"confusable","body":"high vs highly：high 作副词指实际的高（jump high）；highly 表示程度「非常」（highly recommended）。"}
+{"lemma":"high","kind":"learner_note","body":"说人个子高只能用 tall：He is very tall，不说 He is very high（会被理解成嗨了）。height 拼写是 -eight，别写成 hight。","sense_id":"tall-elevated"}
+{"lemma":"high","kind":"learner_note","body":"价格本身是 high，不是 expensive：The rent is high，不说 The rent is expensive；东西才说 expensive：an expensive coat。工资同理：a high salary。","sense_id":"large-level"}
+{"lemma":"group","kind":"collocation","body":"a group of something — 一群；一组"}
+{"lemma":"group","kind":"collocation","body":"in groups — 分组；成群地"}
+{"lemma":"group","kind":"collocation","body":"group work — 小组合作"}
+{"lemma":"group","kind":"collocation","body":"a study group — 学习小组"}
+{"lemma":"group","kind":"collocation","body":"age group — 年龄段"}
+{"lemma":"group","kind":"collocation","body":"group something by something — 按……把某物分类"}
+{"lemma":"group","kind":"confusable","body":"group vs team：group 泛指一群人或一组东西；team 强调为共同目标分工合作，比如球队、项目团队。"}
+{"lemma":"group","kind":"learner_note","body":"a group of 后面跟复数名词：a group of friends，不说 a group of friend。谓语单复数都可以，英式英语强调成员时常用复数：The group are arguing。","sense_id":"set-of-people-things"}
+{"lemma":"group","kind":"learner_note","body":"「把……分成几组」用 group something into：group the words into three sets；「按……分类」用 by：group bills by month。","sense_id":"arrange-together"}
+{"lemma":"something","kind":"collocation","body":"something else — 别的东西；别的事"}
+{"lemma":"something","kind":"collocation","body":"something to eat — 吃的东西"}
+{"lemma":"something","kind":"collocation","body":"something important — 重要的事"}
+{"lemma":"something","kind":"collocation","body":"something like that — 诸如此类"}
+{"lemma":"something","kind":"collocation","body":"something is wrong with something — ……出毛病了"}
+{"lemma":"something","kind":"confusable","body":"something vs anything：something 用于肯定句，以及期待肯定回答的请求（Would you like something to drink?）；anything 多用于否定句和一般疑问句。"}
+{"lemma":"something","kind":"learner_note","body":"形容词要放在 something 后面：something warm，不说 warm something。它当单数用：Something is wrong，不说 Something are wrong。「想吃点东西」是 something to eat，不说 something eat。","sense_id":"unspecified-thing"}
+{"lemma":"number","kind":"collocation","body":"a number of something — 一些；许多"}
+{"lemma":"number","kind":"collocation","body":"the number of something — ……的数量"}
+{"lemma":"number","kind":"collocation","body":"a large number of something — 大量的……"}
+{"lemma":"number","kind":"collocation","body":"phone number — 电话号码"}
+{"lemma":"number","kind":"collocation","body":"in large numbers — 大批地"}
+{"lemma":"number","kind":"collocation","body":"even and odd numbers — 偶数和奇数"}
+{"lemma":"number","kind":"confusable","body":"a number of vs the number of：a number of + 复数名词，谓语用复数，意为「许多」；the number of + 复数名词，谓语用单数，意为「……的数量」。"}
+{"lemma":"number","kind":"confusable","body":"number vs amount：number 修饰可数名词（the number of people）；amount 修饰不可数名词（the amount of money）。"}
+{"lemma":"number","kind":"learner_note","body":"The number of students is rising，谓语跟 number 走用单数；A number of students are absent，谓语用复数。不可数名词不能用 number：a large amount of money，不说 a large number of money。","sense_id":"count-quantity"}
+{"lemma":"number","kind":"learner_note","body":"中文「你的电话号码是多少」别直译成 How much is your phone number?，英语说 What's your phone number?。房间号、航班号常省略 number：Room 302、Flight BA38。","sense_id":"code-identifier"}
+{"lemma":"really","kind":"collocation","body":"really like something — 真的很喜欢"}
+{"lemma":"really","kind":"collocation","body":"not really — 不太；并不是"}
+{"lemma":"really","kind":"collocation","body":"Really? — 真的吗？"}
+{"lemma":"really","kind":"collocation","body":"I really appreciate it — 真的很感谢"}
+{"lemma":"really","kind":"collocation","body":"really good — 非常好"}
+{"lemma":"really","kind":"confusable","body":"really vs very：very 只修饰形容词和副词，不能修饰动词：I very like it 是错的；really 可以：I really like it。"}
+{"lemma":"really","kind":"learner_note","body":"位置不同意思不同：I don't really like it 是「不太喜欢」，语气委婉；I really don't like it 是「真的很不喜欢」。别人问 Do you like it? 不想直说不喜欢，可以答 Not really。","sense_id":"truly-actually"}
+{"lemma":"really","kind":"learner_note","body":"中文「我很喜欢」最常被写成 I very like it，这是错的，要说 I really like it 或 I like it very much。really 拼写是两个 l：real + ly。","sense_id":"very-much"}
+{"lemma":"most","kind":"collocation","body":"most of something — ……中的大部分"}
+{"lemma":"most","kind":"collocation","body":"most people — 大多数人"}
+{"lemma":"most","kind":"collocation","body":"the most + adjective — 最……"}
+{"lemma":"most","kind":"collocation","body":"most importantly — 最重要的是"}
+{"lemma":"most","kind":"collocation","body":"most of the time — 大多数时候"}
+{"lemma":"most","kind":"confusable","body":"most vs most of：泛指直接用 most + 名词（most students）；特指要用 most of + the/my 等（most of the students）。"}
+{"lemma":"most","kind":"confusable","body":"most vs mostly：most 表示「大多数、最」；mostly 表示「主要、大部分时候」：The guests were mostly students。"}
+{"lemma":"most","kind":"learner_note","body":"most of 后面必须有 the、my、these 等限定词或代词：most of the students、most of them，不说 most of students。前面不要加 the：Most people agree，不说 The most people agree。","sense_id":"majority-det"}
+{"lemma":"most","kind":"learner_note","body":"单音节形容词用 -est，不用 most：the biggest，不说 the most big。多音节词才用 the most：the most convenient。","sense_id":"highest-degree"}
+{"lemma":"yes","kind":"collocation","body":"say yes to something — 答应某事"}
+{"lemma":"yes","kind":"collocation","body":"Yes, please. — 好的，谢谢。"}
+{"lemma":"yes","kind":"collocation","body":"yes or no — 是或否"}
+{"lemma":"yes","kind":"collocation","body":"Oh yes, of course. — 哦，当然。"}
+{"lemma":"yes","kind":"confusable","body":"yes vs no：回答否定疑问句时按事实选：Don't you like it? 喜欢答 Yes, I do，不喜欢答 No, I don't，和中文「是/不是」相反。"}
+{"lemma":"yes","kind":"learner_note","body":"中文习惯顺着对方的话答「是的，我不去」，英语只看事实：Aren't you coming? 不去要说 No, I'm not，去才说 Yes, I am。别人请你喝东西时，接受说 Yes, please，比只说 Yes 礼貌。","sense_id":"affirmative-reply"}
+{"lemma":"another","kind":"collocation","body":"another one — 再一个；另一个"}
+{"lemma":"another","kind":"collocation","body":"another day — 改天"}
+{"lemma":"another","kind":"collocation","body":"another two weeks — 再两周"}
+{"lemma":"another","kind":"collocation","body":"another time — 下次吧"}
+{"lemma":"another","kind":"collocation","body":"in another way — 换一种方式"}
+{"lemma":"another","kind":"confusable","body":"another vs the other：another 是不确定的「又一个、另一个」；the other 是两个中的另一个：one hand ... the other hand。"}
+{"lemma":"another","kind":"confusable","body":"another vs other：another 后接单数可数名词（another book）；other 后接复数或不可数名词（other books）。"}
+{"lemma":"another","kind":"learner_note","body":"another 本身含 an，后面接单数名词：another book，不说 another books。唯一例外是接数字：another three days 再三天。","sense_id":"one-more-extra"}
+{"lemma":"another","kind":"learner_note","body":"只有两个时，「一个……另一个」用 one ... the other；三个以上随便再挑一个才用 another。another 写成一个词，不要拆成 an other。","sense_id":"different-single"}
+{"lemma":"however","kind":"collocation","body":"However, ... — 然而，……"}
+{"lemma":"however","kind":"collocation","body":"however + adjective — 无论多么……"}
+{"lemma":"however","kind":"collocation","body":"however much — 无论多少"}
+{"lemma":"however","kind":"collocation","body":"however hard you try — 无论你多努力"}
+{"lemma":"however","kind":"collocation","body":"however long it takes — 不管要花多久"}
+{"lemma":"however","kind":"confusable","body":"however vs but：but 是连词，可以直接连两个分句；however 是副词，前面要用句号或分号，后面通常加逗号。"}
+{"lemma":"however","kind":"learner_note","body":"写作中最常见的错误是用逗号连接：It is cheap, however it is far。要改成 It is cheap; however, it is far 或拆成两句。however 也可插在句中：The flat, however, has no lift。","sense_id":"nevertheless-contrast"}
+{"lemma":"however","kind":"learner_note","body":"表示「无论多么」时，形容词或副词要紧跟 however：However tired you are, call home，不说 However you are tired。","sense_id":"no-matter-how"}
+{"lemma":"much","kind":"collocation","body":"how much — 多少；多少钱"}
+{"lemma":"much","kind":"collocation","body":"too much — 太多"}
+{"lemma":"much","kind":"collocation","body":"much better — 好得多"}
+{"lemma":"much","kind":"collocation","body":"very much — 非常"}
+{"lemma":"much","kind":"collocation","body":"not much — 不多；没什么"}
+{"lemma":"much","kind":"collocation","body":"so much — 那么多；非常"}
+{"lemma":"much","kind":"confusable","body":"much vs many：much 修饰不可数名词（much time）；many 修饰可数名词复数（many friends）。"}
+{"lemma":"much","kind":"confusable","body":"much vs very：very 修饰形容词原级（very good）；much 修饰比较级（much better），不说 very better。"}
+{"lemma":"much","kind":"learner_note","body":"much 多用于否定句和疑问句：How much time do we have? 肯定句里说 much 显得生硬，一般用 a lot of：I have a lot of homework，少说 I have much homework。","sense_id":"large-amount"}
+{"lemma":"much","kind":"learner_note","body":"比较级前用 much 加强：much cheaper，不说 very cheaper。「我很喜欢」说 I like it very much 或 I really like it，不说 I very like it。","sense_id":"great-extent"}
+{"lemma":"family","kind":"collocation","body":"family members — 家庭成员"}
+{"lemma":"family","kind":"collocation","body":"host family — 寄宿家庭"}
+{"lemma":"family","kind":"collocation","body":"start a family — 成家；生孩子"}
+{"lemma":"family","kind":"collocation","body":"family name — 姓"}
+{"lemma":"family","kind":"collocation","body":"a family of four — 四口之家"}
+{"lemma":"family","kind":"collocation","body":"family background — 家庭背景"}
+{"lemma":"family","kind":"confusable","body":"family vs home：family 指家人这群人；home 指你住的家这个地方：go home，不说 go back to my family 表示回家。"}
+{"lemma":"family","kind":"learner_note","body":"「我家有五口人」自然说法是 There are five people in my family。family 指整体时谓语用单数，强调成员时可用复数：My family are all tall。family name 是姓，填表时别和 first name 搞反。","sense_id":"parents-relatives"}
+{"lemma":"show","kind":"collocation","body":"show someone something — 给某人看某物"}
+{"lemma":"show","kind":"collocation","body":"show something to someone — 把某物给某人看"}
+{"lemma":"show","kind":"collocation","body":"show someone how to do something — 教某人怎么做"}
+{"lemma":"show","kind":"collocation","body":"show that ... — 表明……"}
+{"lemma":"show","kind":"collocation","body":"show someone around — 带某人参观"}
+{"lemma":"show","kind":"collocation","body":"a TV show — 电视节目"}
+{"lemma":"show","kind":"confusable","body":"show vs teach：show 是当面演示一次（show me how to log in）；teach 是系统地教一门知识或技能（teach maths）。"}
+{"lemma":"show","kind":"learner_note","body":"show 可以带双宾语：show me your ticket 或 show your ticket to me。宾语是代词 it 时用 show it to me，少说 show me it。完成时过去分词用 shown 更常见：Have you shown him the photos?","sense_id":"display-present"}
+{"lemma":"show","kind":"learner_note","body":"「带我去」用 show me the way to the library 或 show me to my room，不说 show me go there。「带某人参观」是 show someone around，around 不能省。","sense_id":"guide-explain"}
+{"lemma":"house","kind":"collocation","body":"share a house — 合租一栋房子"}
+{"lemma":"house","kind":"collocation","body":"at someone's house — 在某人家里"}
+{"lemma":"house","kind":"collocation","body":"house prices — 房价"}
+{"lemma":"house","kind":"collocation","body":"move house — 搬家"}
+{"lemma":"house","kind":"collocation","body":"a house party — 家庭派对"}
+{"lemma":"house","kind":"collocation","body":"a two-bedroom house — 两居室的房子"}
+{"lemma":"house","kind":"confusable","body":"house vs home：house 是房子这栋建筑；home 是住的家，有归属感：go home 不加 to，不说 go to home。"}
+{"lemma":"house","kind":"confusable","body":"house vs flat：house 通常是独栋或联排的整栋房子；楼里的一套房是 flat（英）或 apartment（美）。"}
+{"lemma":"house","kind":"learner_note","body":"中文「房子」也包括楼房里的一套，但英语里住在公寓就说 my flat 或 my apartment，不说 my house。复数 houses 读作 /ˈhaʊzɪz/，s 浊化；作动词「给……住处」时读 /haʊz/。","sense_id":"home-building"}

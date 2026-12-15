@@ -1,0 +1,783 @@
+{"lemma":"guest","kind":"collocation","body":"special guest — 特邀嘉宾"}
+{"lemma":"guest","kind":"collocation","body":"hotel guest — 酒店住客"}
+{"lemma":"guest","kind":"collocation","body":"guest speaker — 特邀演讲嘉宾"}
+{"lemma":"guest","kind":"collocation","body":"invite someone as a guest — 邀请某人做客"}
+{"lemma":"guest","kind":"collocation","body":"welcome a guest — 欢迎客人"}
+{"lemma":"guest","kind":"confusable","body":"guest vs customer：guest 指受邀做客的人、酒店住客或节目嘉宾；customer 指商店、餐厅等处的付费顾客。"}
+{"lemma":"guest","kind":"confusable","body":"guest vs host：guest 是客人或受邀嘉宾；host 是接待客人的主人或活动主持人。"}
+{"lemma":"guest","kind":"learner_note","body":"guest 不仅指到家做客的“客人”，在国外还常指酒店住客（hotel guest）或讲座嘉宾（guest speaker）；但去超市或餐厅消费的“顾客”通常用 customer，不说 shop guests。","sense_id":"invited-visitor"}
+{"lemma":"dad","kind":"collocation","body":"my dad — 我爸爸"}
+{"lemma":"dad","kind":"collocation","body":"call dad — 给爸爸打电话"}
+{"lemma":"dad","kind":"collocation","body":"dad jokes — 冷笑话；老爸式笑话"}
+{"lemma":"dad","kind":"collocation","body":"ask dad for advice — 向爸爸请教建议"}
+{"lemma":"dad","kind":"collocation","body":"just like my dad — 就像我爸爸一样"}
+{"lemma":"dad","kind":"confusable","body":"dad vs father：dad 用于家人和朋友间的日常口语；father 更正式，常用于表格、书面语或庄重场合。"}
+{"lemma":"dad","kind":"learner_note","body":"直接称呼自己爸爸且前面不加 my 时通常大写：Thanks, Dad!；前面有所有格时小写：my dad。填写签证或入学注册等正式表格时应写 father，不用 dad。","sense_id":"informal-father"}
+{"lemma":"sample","kind":"collocation","body":"free sample — 免费试用装"}
+{"lemma":"sample","kind":"collocation","body":"blood sample — 血样"}
+{"lemma":"sample","kind":"collocation","body":"sample size — 样本量"}
+{"lemma":"sample","kind":"collocation","body":"random sample — 随机样本"}
+{"lemma":"sample","kind":"collocation","body":"take a sample — 取样；抽样"}
+{"lemma":"sample","kind":"collocation","body":"sample the local food — 品尝当地美食"}
+{"lemma":"sample","kind":"confusable","body":"sample vs example：sample 指从整体中抽取的一小份样品或样本；example 指用来说明规则或观点的例子、范例。"}
+{"lemma":"sample","kind":"learner_note","body":"写实验或调研报告时容易把 sample 和 example 混用：统计里的“样本量”必须说 sample size，而“举例子”要说 for example，不要说 for sample。","sense_id":"small-representative-part"}
+{"lemma":"contribute","kind":"collocation","body":"contribute to something — 促成某事；为某事做贡献"}
+{"lemma":"contribute","kind":"collocation","body":"contribute money to — 向……捐款"}
+{"lemma":"contribute","kind":"collocation","body":"contribute time and effort — 投入时间和精力"}
+{"lemma":"contribute","kind":"collocation","body":"contribute ideas — 贡献想法；出主意"}
+{"lemma":"contribute","kind":"collocation","body":"contribute to the discussion — 在讨论中积极发言"}
+{"lemma":"contribute","kind":"confusable","body":"contribute vs attribute：contribute to 表示“促成、贡献”；attribute A to B 表示“把 A 归因于 B”，因果方向相反。"}
+{"lemma":"contribute","kind":"learner_note","body":"contribute to 中的 to 是介词，后面要接名词或动名词 -ing，不要接动词原形：说 Reading contributes to improving vocabulary，不说 contributes to improve。","sense_id":"add-to"}
+{"lemma":"possibly","kind":"collocation","body":"could you possibly — 您能否帮忙（极礼貌）"}
+{"lemma":"possibly","kind":"collocation","body":"cannot possibly — 无论如何也不可能"}
+{"lemma":"possibly","kind":"collocation","body":"possibly true — 可能是真的"}
+{"lemma":"possibly","kind":"collocation","body":"possibly happen — 有可能发生"}
+{"lemma":"possibly","kind":"collocation","body":"possibly the best — 很可能是最好的"}
+{"lemma":"possibly","kind":"confusable","body":"possibly vs probably：possibly 表示“也许、有可能”，把握较小；probably 表示“很可能”，把握较大。"}
+{"lemma":"possibly","kind":"learner_note","body":"possibly 与 can't / couldn't 连用时用来加强否定，意思是“无论如何也不可能”：I can't possibly finish this tonight，别按字面理解成“我可能完不成”。","sense_id":"in-polite-or-emphatic-use"}
+{"lemma":"tiny","kind":"collocation","body":"a tiny bit — 一点点；稍微"}
+{"lemma":"tiny","kind":"collocation","body":"tiny amount — 极少量"}
+{"lemma":"tiny","kind":"collocation","body":"tiny room — 极小的房间"}
+{"lemma":"tiny","kind":"collocation","body":"tiny detail — 极微小的细节"}
+{"lemma":"tiny","kind":"collocation","body":"tiny fraction — 微乎其微的一小部分"}
+{"lemma":"tiny","kind":"confusable","body":"tiny vs small：small 只表示尺寸或规模不大；tiny 程度更强，指“极小、微乎其微”。"}
+{"lemma":"tiny","kind":"learner_note","body":"tiny 本身已经带有“极小”的强调含义，通常不用 very 修饰；想进一步强调可以说 really tiny 或 absolutely tiny，一般不说 very tiny。","sense_id":"extremely-small"}
+{"lemma":"block","kind":"collocation","body":"two blocks away — 相隔两个街区"}
+{"lemma":"block","kind":"collocation","body":"around the block — 在街区附近；绕街区一圈"}
+{"lemma":"block","kind":"collocation","body":"block the road — 堵住道路"}
+{"lemma":"block","kind":"collocation","body":"block the view — 挡住视线"}
+{"lemma":"block","kind":"collocation","body":"a block of ice — 一块冰"}
+{"lemma":"block","kind":"collocation","body":"apartment block — 公寓大楼"}
+{"lemma":"block","kind":"confusable","body":"block vs lock：block 指堵住通道、视线或拦截；lock 指用钥匙或密码把门或设备锁上。"}
+{"lemma":"block","kind":"learner_note","body":"在北美指路时 one block 指两条相邻街道之间的一段街区距离，常说 walk two blocks north；在英国日常表达中 a block of flats 则常指一整栋公寓楼。","sense_id":"city-section"}
+{"lemma":"clothes","kind":"collocation","body":"wear clothes — 穿衣服"}
+{"lemma":"clothes","kind":"collocation","body":"wash clothes — 洗衣服"}
+{"lemma":"clothes","kind":"collocation","body":"change clothes — 换衣服"}
+{"lemma":"clothes","kind":"collocation","body":"warm clothes — 保暖衣物"}
+{"lemma":"clothes","kind":"collocation","body":"casual clothes — 休闲装"}
+{"lemma":"clothes","kind":"collocation","body":"put on clothes — 穿上衣服"}
+{"lemma":"clothes","kind":"confusable","body":"clothes vs cloth：clothes 总是复数，指穿在身上的成衣；cloth 指未做成衣服的布料或一块抹布。"}
+{"lemma":"clothes","kind":"confusable","body":"clothes vs clothing：clothes 是复数名词，配复数动词；clothing 是不可数集合名词，配单数动词。"}
+{"lemma":"clothes","kind":"learner_note","body":"clothes 只有复数形式，不能说 a clothes、three clothes 或单数 a clothe；要说“一件衣服”用 a piece of clothing 或具体衣物名如 a jacket。它只有一个音节，通常读 /kloʊðz/ 或 /kloʊz/。","sense_id":"garments-worn"}
+{"lemma":"active","kind":"collocation","body":"stay active — 保持活跃；坚持运动"}
+{"lemma":"active","kind":"collocation","body":"active role — 积极作用；主动角色"}
+{"lemma":"active","kind":"collocation","body":"active member — 活跃成员"}
+{"lemma":"active","kind":"collocation","body":"active lifestyle — 积极健康的生活方式"}
+{"lemma":"active","kind":"collocation","body":"be active in — 在……中活跃"}
+{"lemma":"active","kind":"collocation","body":"take an active part in — 积极参与"}
+{"lemma":"active","kind":"confusable","body":"active vs positive：active 强调“活跃的、主动参与的”；positive 强调“乐观的、肯定的、正面的”。"}
+{"lemma":"active","kind":"learner_note","body":"中文里的“积极”常对应两个不同英文词：行动上踊跃参与用 active（an active participant），心态乐观或结果正面用 positive（a positive attitude），别混淆。","sense_id":"engaged"}
+{"lemma":"feed","kind":"collocation","body":"feed the dog — 喂狗"}
+{"lemma":"feed","kind":"collocation","body":"feed a baby — 给婴儿喂食"}
+{"lemma":"feed","kind":"collocation","body":"feed the family — 养家糊口"}
+{"lemma":"feed","kind":"collocation","body":"feed on something — 以某物为食"}
+{"lemma":"feed","kind":"collocation","body":"feed into something — 汇入；助长某事"}
+{"lemma":"feed","kind":"confusable","body":"feed vs eat：eat 是自己吃东西；feed 是给别人或动物喂食，也可用 feed on 表示动物以某物为食。"}
+{"lemma":"feed","kind":"learner_note","body":"feed 表示“喂食”时直接接被喂的对象：feed the cat，不说 feed food for the cat；想同时写出食物和对象时，用 feed someone something 或 feed something to someone。过去式和过去分词都是 fed。","sense_id":"give-food-to"}
+{"lemma":"employer","kind":"collocation","body":"former employer — 前雇主"}
+{"lemma":"employer","kind":"collocation","body":"potential employer — 潜在雇主"}
+{"lemma":"employer","kind":"collocation","body":"large employer — 大型用人单位"}
+{"lemma":"employer","kind":"collocation","body":"work for an employer — 为雇主工作"}
+{"lemma":"employer","kind":"collocation","body":"employer reference — 雇主推荐信"}
+{"lemma":"employer","kind":"confusable","body":"employer vs employee：employer 是发工资的雇主或公司；employee 是领工资的员工，注意 -er 和 -ee 的施受方向。"}
+{"lemma":"employer","kind":"learner_note","body":"后缀 -er 表动作发出者，-ee 表动作承受者：employer 是雇人的老板或单位，employee 是受雇员工。写求职邮件或简历时切忌把 prospective employer 误写成 prospective employee。","sense_id":"person-or-firm-hiring"}
+{"lemma":"debt","kind":"collocation","body":"student debt — 学生贷款债务"}
+{"lemma":"debt","kind":"collocation","body":"in debt — 负债；欠债"}
+{"lemma":"debt","kind":"collocation","body":"pay off a debt — 还清债务"}
+{"lemma":"debt","kind":"collocation","body":"owe a debt — 欠债；欠人情"}
+{"lemma":"debt","kind":"collocation","body":"fall into debt — 陷入债务"}
+{"lemma":"debt","kind":"collocation","body":"deep in debt — 债台高筑"}
+{"lemma":"debt","kind":"confusable","body":"debt vs doubt：debt /det/ 指债务，字母 b 不发音；doubt /daʊt/ 指怀疑，b 同样不发音，但读音和词义不同。"}
+{"lemma":"debt","kind":"learner_note","body":"debt 里的字母 b 不发音，读作 /det/，和 bet 押韵。表达“还清债务”通常用 pay off a debt 或 clear a debt，不说 return a debt。","sense_id":"money-owed"}
+{"lemma":"identity","kind":"collocation","body":"identity card — 身份证"}
+{"lemma":"identity","kind":"collocation","body":"cultural identity — 文化认同"}
+{"lemma":"identity","kind":"collocation","body":"national identity — 民族认同；国家认同"}
+{"lemma":"identity","kind":"collocation","body":"protect someone's identity — 保护某人的身份"}
+{"lemma":"identity","kind":"collocation","body":"verify an identity — 核验身份"}
+{"lemma":"identity","kind":"collocation","body":"sense of identity — 身份认同感"}
+{"lemma":"identity","kind":"confusable","body":"identity vs identification：identity 指“身份、认同感”；identification 常指“身份验证”或具体的身份证件（简称 ID）。"}
+{"lemma":"identity","kind":"learner_note","body":"身份证可以说 identity card 或缩写 ID card，不要重复说 ID identity card。发音重音在第二音节 /aɪˈdentəti/，不要把重音放在开头。","sense_id":"who-someone-is"}
+{"lemma":"objective","kind":"collocation","body":"main objective — 主要目标"}
+{"lemma":"objective","kind":"collocation","body":"achieve an objective — 实现目标"}
+{"lemma":"objective","kind":"collocation","body":"clear objective — 明确的目标"}
+{"lemma":"objective","kind":"collocation","body":"objective view — 客观的观点"}
+{"lemma":"objective","kind":"collocation","body":"stay objective — 保持客观"}
+{"lemma":"objective","kind":"collocation","body":"objective evidence — 客观证据"}
+{"lemma":"objective","kind":"confusable","body":"objective vs subjective：objective 是“客观的、基于事实的”；subjective 是“主观的、带个人看法的”，两者正好反义。"}
+{"lemma":"objective","kind":"learner_note","body":"objective 既可作名词指“目标”，也可作形容词指“客观的”。写议论文时说“保持客观”要用 remain objective，不要误写成名词形式 remain object。","sense_id":"unbiased-and-factual"}
+{"lemma":"largely","kind":"collocation","body":"largely due to — 很大程度上由于"}
+{"lemma":"largely","kind":"collocation","body":"largely because — 主要是因为"}
+{"lemma":"largely","kind":"collocation","body":"largely depend on — 主要取决于"}
+{"lemma":"largely","kind":"collocation","body":"largely ignored — 在很大程度上被忽视"}
+{"lemma":"largely","kind":"collocation","body":"remain largely unchanged — 基本保持不变"}
+{"lemma":"largely","kind":"confusable","body":"largely vs mostly：largely 偏正式书面，强调“在很大程度上”，常配原因或抽象动词；mostly 更口语，侧重数量或时间上的“多半”。"}
+{"lemma":"largely","kind":"learner_note","body":"largely 不是指“体积很大地”，而是“主要地、很大程度上”，在学术写作中极常与 due to、because of 或 depend on 连用：Success depends largely on daily practice。","sense_id":"mostly-to-a-great-extent"}
+{"lemma":"arrange","kind":"collocation","body":"arrange a meeting — 安排会议"}
+{"lemma":"arrange","kind":"collocation","body":"arrange a trip — 安排旅行"}
+{"lemma":"arrange","kind":"collocation","body":"arrange to meet — 约好见面"}
+{"lemma":"arrange","kind":"collocation","body":"arrange for someone to do — 安排某人做某事"}
+{"lemma":"arrange","kind":"collocation","body":"neatly arranged — 摆放整齐的"}
+{"lemma":"arrange","kind":"confusable","body":"arrange vs organize：arrange 侧重提前商定时间地点或把物品排整齐；organize 侧重统筹策划较大型的活动或团队。"}
+{"lemma":"arrange","kind":"learner_note","body":"表达“安排某人做某事”通常要加介词 for：arrange for a tutor to help me，一般不说 arrange someone to do something；自己约好做某事则直接用 arrange to do something。","sense_id":"organize"}
+{"lemma":"mostly","kind":"collocation","body":"mostly because — 主要是因为"}
+{"lemma":"mostly","kind":"collocation","body":"mostly students — 大多数是学生"}
+{"lemma":"mostly","kind":"collocation","body":"mostly used for — 主要用于"}
+{"lemma":"mostly","kind":"collocation","body":"mostly sunny — 大部分时间晴朗"}
+{"lemma":"mostly","kind":"collocation","body":"be mostly made of — 主要由……制成"}
+{"lemma":"mostly","kind":"confusable","body":"mostly vs almost：mostly 指“大部分、主要是”（比例占多数）；almost 指“几乎、差点儿”（接近极限但未达到）。"}
+{"lemma":"mostly","kind":"learner_note","body":"中国学习者容易混淆 mostly 和 almost：almost 表示“几乎、差一点”（I almost missed the bus），mostly 表示“大部分、主要是”（The class is mostly international students），不能互换。","sense_id":"for-the-most-part"}
+{"lemma":"lesson","kind":"collocation","body":"take a lesson — 上一节课"}
+{"lemma":"lesson","kind":"collocation","body":"give a lesson — 授课；讲课"}
+{"lemma":"lesson","kind":"collocation","body":"driving lesson — 驾校课；驾驶课"}
+{"lemma":"lesson","kind":"collocation","body":"learn a lesson — 吸取教训"}
+{"lemma":"lesson","kind":"collocation","body":"a valuable lesson — 宝贵的教训"}
+{"lemma":"lesson","kind":"collocation","body":"lesson plan — 教案"}
+{"lemma":"lesson","kind":"confusable","body":"lesson vs lessen：lesson 是名词“课、教训”；lessen 是动词“减少、减轻”，读音相同 /ˈlesn/ 但拼写和词性不同。"}
+{"lemma":"lesson","kind":"confusable","body":"lesson vs class：lesson 侧重单节教学内容或技能课（piano lesson）；class 可指整个班级、课程或同班同学。"}
+{"lemma":"lesson","kind":"learner_note","body":"说“上钢琴课或驾驶课”常用 take a piano lesson 或 have a driving lesson；表达“吸取教训”用 learn a lesson，不要按中文直译成 absorb a lesson。","sense_id":"experience-learned"}
+{"lemma":"survive","kind":"collocation","body":"survive an accident — 在事故中幸存"}
+{"lemma":"survive","kind":"collocation","body":"survive the winter — 熬过冬天"}
+{"lemma":"survive","kind":"collocation","body":"survive on a budget — 靠有限预算过活"}
+{"lemma":"survive","kind":"collocation","body":"barely survive — 勉强维持生存"}
+{"lemma":"survive","kind":"collocation","body":"survive a crisis — 挺过危机"}
+{"lemma":"survive","kind":"confusable","body":"survive vs live：live 只表示活着或居住；survive 强调经历灾难、病痛或困境后“幸存下来、挺过去”。"}
+{"lemma":"survive","kind":"learner_note","body":"表示“从灾难或事故中幸存”时，survive 通常直接接名词作及物动词，不加 from：说 survive the earthquake，不说 survive from the earthquake；表示“靠某物维生”才加 on（survive on noodles）。","sense_id":"stay-alive"}
+{"lemma":"faith","kind":"collocation","body":"have faith in — 信任；对……有信心"}
+{"lemma":"faith","kind":"collocation","body":"lose faith in — 对……失去信心"}
+{"lemma":"faith","kind":"collocation","body":"keep the faith — 保持信念"}
+{"lemma":"faith","kind":"collocation","body":"in good faith — 真诚地；本着诚信"}
+{"lemma":"faith","kind":"collocation","body":"religious faith — 宗教信仰"}
+{"lemma":"faith","kind":"collocation","body":"restore faith — 重拾信心"}
+{"lemma":"faith","kind":"confusable","body":"faith vs belief：belief 泛指任何观点或相信某事属实；faith 语气更深，常指充分信赖或宗教信仰。"}
+{"lemma":"faith","kind":"learner_note","body":"表示“信任某人或对某事有信心”时，介词用 in：have faith in someone，不用 to 或 on。作“信任”讲时通常是不可数名词；只有在指“不同的宗教信仰”时才常用复数 different faiths。","sense_id":"strong-trust"}
+{"lemma":"telephone","kind":"collocation","body":"telephone number — 电话号码"}
+{"lemma":"telephone","kind":"collocation","body":"telephone call — 电话通话"}
+{"lemma":"telephone","kind":"collocation","body":"on the telephone — 在通电话"}
+{"lemma":"telephone","kind":"collocation","body":"answer the telephone — 接电话"}
+{"lemma":"telephone","kind":"collocation","body":"by telephone — 通过电话"}
+{"lemma":"telephone","kind":"collocation","body":"telephone line — 电话线路"}
+{"lemma":"telephone","kind":"confusable","body":"telephone vs phone：日常口语和手机时代大多直接说 phone；telephone 偏正式，常见于表格、书面说明和固定搭配 telephone number。"}
+{"lemma":"telephone","kind":"learner_note","body":"表示“正在通电话”用介词 on：She is on the telephone，不用 in；表示“通过电话联系”用 by telephone（不加 the）。日常对话里用 call 或 phone 通常比动词 telephone 更自然。","sense_id":"voice-call-device"}
+{"lemma":"photo","kind":"collocation","body":"take a photo — 拍照"}
+{"lemma":"photo","kind":"collocation","body":"group photo — 合影；集体照"}
+{"lemma":"photo","kind":"collocation","body":"profile photo — 头像照片"}
+{"lemma":"photo","kind":"collocation","body":"passport photo — 护照证件照"}
+{"lemma":"photo","kind":"collocation","body":"share a photo — 分享照片"}
+{"lemma":"photo","kind":"collocation","body":"edit a photo — 修图；编辑照片"}
+{"lemma":"photo","kind":"confusable","body":"photo vs picture：photo 特指相机或手机拍出的照片；picture 范围更广，还可指绘画、插图或脑海画面。"}
+{"lemma":"photo","kind":"learner_note","body":"photo 的复数直接加 -s 写作 photos，不要像 tomatoes 或 potatoes 那样加 -es。说“拍照”最常用 take a photo，不说 make a photo。","sense_id":"camera-picture"}
+{"lemma":"promote","kind":"collocation","body":"promote growth — 促进增长"}
+{"lemma":"promote","kind":"collocation","body":"promote health — 增进健康"}
+{"lemma":"promote","kind":"collocation","body":"promote a product — 推广产品"}
+{"lemma":"promote","kind":"collocation","body":"be promoted to — 晋升为"}
+{"lemma":"promote","kind":"collocation","body":"promote equality — 促进平等"}
+{"lemma":"promote","kind":"collocation","body":"promote teamwork — 促进团队合作"}
+{"lemma":"promote","kind":"confusable","body":"promote vs improve：improve 指让事物本身的质量或水平变好；promote 指推动发展、宣传推广，或把人提拔到更高职位。"}
+{"lemma":"promote","kind":"learner_note","body":"表示“升职为某职位”常用被动语态加介词 to：She was promoted to team leader（职位头衔前常不加冠词 a）。想说“提高英语水平”应用 improve my English，不用 promote my English。","sense_id":"raise-job-rank"}
+{"lemma":"living","kind":"collocation","body":"make a living — 谋生；挣钱过活"}
+{"lemma":"living","kind":"collocation","body":"cost of living — 生活成本"}
+{"lemma":"living","kind":"collocation","body":"living expenses — 生活费"}
+{"lemma":"living","kind":"collocation","body":"standard of living — 生活水平"}
+{"lemma":"living","kind":"collocation","body":"living room — 客厅"}
+{"lemma":"living","kind":"collocation","body":"living things — 生物"}
+{"lemma":"living","kind":"confusable","body":"living vs alive：living 常放在名词前作定语（living creatures）；alive 通常放在动词后作表语（stay alive），一般不直接放名词前。"}
+{"lemma":"living","kind":"learner_note","body":"living 表示“活着的”常放在名词前（a living language），alive 多放在系动词后（keep the plant alive）。此外，留学常说的“生活费”是 living expenses，不要说 life expenses。","sense_id":"alive-now"}
+{"lemma":"count","kind":"collocation","body":"count from one to ten — 从一数到十"}
+{"lemma":"count","kind":"collocation","body":"count the votes — 清点选票"}
+{"lemma":"count","kind":"collocation","body":"count on someone — 指望某人；依靠某人"}
+{"lemma":"count","kind":"collocation","body":"count down — 倒计时"}
+{"lemma":"count","kind":"collocation","body":"every minute counts — 分秒必争"}
+{"lemma":"count","kind":"collocation","body":"lose count — 数不清；忘了数到几"}
+{"lemma":"count","kind":"confusable","body":"count vs calculate：count 指逐一点数或报数；calculate 指用数学公式或计算器做较复杂的运算。"}
+{"lemma":"count","kind":"learner_note","body":"count 作“重要、算数”讲时是不及物动词，直接说 Your opinion counts，不要加宾语或说 be counted important。表达“指望、依靠某人”用固定搭配 count on someone。","sense_id":"matter-be-important"}
+{"lemma":"injury","kind":"collocation","body":"serious injury — 重伤"}
+{"lemma":"injury","kind":"collocation","body":"sports injury — 运动损伤"}
+{"lemma":"injury","kind":"collocation","body":"head injury — 头部受伤"}
+{"lemma":"injury","kind":"collocation","body":"suffer an injury — 受伤；遭受损伤"}
+{"lemma":"injury","kind":"collocation","body":"recover from an injury — 从伤势中恢复"}
+{"lemma":"injury","kind":"collocation","body":"prevent injury — 预防受伤"}
+{"lemma":"injury","kind":"confusable","body":"injury vs wound：injury 泛指跌打、运动或事故造成的身体损伤；wound 通常指刀枪等锐器刺穿皮肤留下的开放性伤口。"}
+{"lemma":"injury","kind":"confusable","body":"injury vs hurt：injury 是正式名词，常用于运动、车祸或医疗语境；hurt 多作动词或形容词，作名词时常指心理创伤。"}
+{"lemma":"injury","kind":"learner_note","body":"表示“受重伤”常说 suffer a serious injury 或 get a serious injury，不说 make an injury。指具体某次伤情时可数（two knee injuries），泛指“受伤风险”时可不可数（risk of injury）。","sense_id":"physical-harm"}
+{"lemma":"package","kind":"collocation","body":"deliver a package — 派送包裹"}
+{"lemma":"package","kind":"collocation","body":"pick up a package — 取包裹；领快递"}
+{"lemma":"package","kind":"collocation","body":"send a package — 寄包裹"}
+{"lemma":"package","kind":"collocation","body":"holiday package — 度假套餐"}
+{"lemma":"package","kind":"collocation","body":"salary package — 薪酬福利方案"}
+{"lemma":"package","kind":"collocation","body":"package deal — 一揽子交易；打包优惠"}
+{"lemma":"package","kind":"confusable","body":"package vs parcel：两词都指邮寄包裹；美式英语日常多用 package，英式英语邮寄时更常用 parcel。"}
+{"lemma":"package","kind":"learner_note","body":"在美国留学收网购快递常说 pick up a package，在英国则更常听到 parcel。另外，package 还常指一整套打包提供的服务或待遇，如求职里的薪酬福利包 compensation package。","sense_id":"wrapped-parcel"}
+{"lemma":"ear","kind":"collocation","body":"have a good ear for — 对……有鉴赏力；有天赋"}
+{"lemma":"ear","kind":"collocation","body":"play it by ear — 见机行事；随机应变"}
+{"lemma":"ear","kind":"collocation","body":"ear infection — 耳部感染"}
+{"lemma":"ear","kind":"collocation","body":"whisper in someone's ear — 在某人耳边低语"}
+{"lemma":"ear","kind":"collocation","body":"all ears — 洗耳恭听"}
+{"lemma":"ear","kind":"confusable","body":"ear vs hear：ear 是名词“耳朵”；hear 是动词“听见”，记住 hear 里面就藏着一个 ear。"}
+{"lemma":"ear","kind":"learner_note","body":"表示“凑在某人耳边低声说话”用介词 in：whisper in my ear，不用 at。英语里夸人“很有音乐天赋或语感好”常说 have a good ear for music / languages。","sense_id":"hearing-organ"}
+{"lemma":"nevertheless","kind":"collocation","body":"...; nevertheless, ... — ……；尽管如此，……"}
+{"lemma":"nevertheless","kind":"collocation","body":"but nevertheless — 但尽管如此"}
+{"lemma":"nevertheless","kind":"collocation","body":"Nevertheless, ... — 然而，……（放句首）"}
+{"lemma":"nevertheless","kind":"confusable","body":"nevertheless vs however：however 泛指各种转折；nevertheless 语气更强更正式，强调“尽管有前文的不利条件，依然如此”。"}
+{"lemma":"nevertheless","kind":"learner_note","body":"nevertheless 是副词不是连词，不能只用逗号连接两个完整句子：不要写 It rained, nevertheless we went，应改用分号或句号断开：It rained; nevertheless, we went。","sense_id":"in-spite-of-that"}
+{"lemma":"colleague","kind":"collocation","body":"close colleague — 关系密切的同事"}
+{"lemma":"colleague","kind":"collocation","body":"senior colleague — 资深同事"}
+{"lemma":"colleague","kind":"collocation","body":"former colleague — 前同事"}
+{"lemma":"colleague","kind":"collocation","body":"work with colleagues — 与同事合作"}
+{"lemma":"colleague","kind":"collocation","body":"ask a colleague — 向同事请教"}
+{"lemma":"colleague","kind":"confusable","body":"colleague vs college：colleague /ˈkɒliːɡ/ 指同事；college /ˈkɒlɪdʒ/ 指大学或学院，拼写和读音极易混淆。"}
+{"lemma":"colleague","kind":"confusable","body":"colleague vs classmate：colleague 指职场或科研工作中的同事；classmate 指学校里的同班同学。"}
+{"lemma":"colleague","kind":"learner_note","body":"很多学习者容易把 colleague（同事）和 college（学院）拼混或读混：colleague 结尾的 -gue 读 /ɡ/，重音在首音节 /ˈkɑːliːɡ/，记住末尾含 league（联盟）表示共事伙伴。","sense_id":"coworker"}
+{"lemma":"complex","kind":"collocation","body":"complex problem — 复杂的问题"}
+{"lemma":"complex","kind":"collocation","body":"complex system — 复杂的系统"}
+{"lemma":"complex","kind":"collocation","body":"complex structure — 复杂的结构"}
+{"lemma":"complex","kind":"collocation","body":"complex relationship — 错综复杂的关系"}
+{"lemma":"complex","kind":"collocation","body":"highly complex — 高度复杂的"}
+{"lemma":"complex","kind":"collocation","body":"complex process — 复杂的过程"}
+{"lemma":"complex","kind":"confusable","body":"complex vs complicated：complex 常指由多个相互关联的部分组成，偏客观中性；complicated 往往带“让人头疼、难懂难办”的意味。"}
+{"lemma":"complex","kind":"learner_note","body":"作形容词“复杂的”时，读音常见 /kəmˈpleks/ 或 /ˈkɑːmpleks/；作名词指“综合建筑群”（如 sports complex 体育中心）或“心理情结”时，重音通常落在第一音节。","sense_id":"intricate"}
+{"lemma":"folk","kind":"collocation","body":"folk music — 民谣；民间音乐"}
+{"lemma":"folk","kind":"collocation","body":"folk song — 民歌"}
+{"lemma":"folk","kind":"collocation","body":"folk tale — 民间故事"}
+{"lemma":"folk","kind":"collocation","body":"folk art — 民间艺术"}
+{"lemma":"folk","kind":"collocation","body":"ordinary folk — 普通老百姓"}
+{"lemma":"folk","kind":"collocation","body":"my folks — 我父母；我家人"}
+{"lemma":"folk","kind":"confusable","body":"folk vs people：people 是最通用的“人们”；folk 作名词偏口语或带乡土亲切感，复数 folks 常用来亲切称呼家人或朋友。"}
+{"lemma":"folk","kind":"learner_note","body":"folk 里的字母 l 不发音，读作 /foʊk/，与 joke 押韵。美式口语里说 my folks 常指“我爸妈/家人”，而向一群人打招呼说 Hey, folks! 意思是“嗨，各位！”。","sense_id":"ordinary-people"}
+{"lemma":"impossible","kind":"collocation","body":"almost impossible — 几乎不可能"}
+{"lemma":"impossible","kind":"collocation","body":"virtually impossible — 实际上不可能"}
+{"lemma":"impossible","kind":"collocation","body":"nearly impossible — 几乎不可能"}
+{"lemma":"impossible","kind":"collocation","body":"find it impossible to — 觉得根本无法……"}
+{"lemma":"impossible","kind":"collocation","body":"make it impossible — 使……成为不可能"}
+{"lemma":"impossible","kind":"collocation","body":"impossible task — 不可能完成的任务"}
+{"lemma":"impossible","kind":"confusable","body":"impossible vs unlikely：impossible 表示完全不可能发生；unlikely 表示不太可能，但仍有一丝机会。"}
+{"lemma":"impossible","kind":"learner_note","body":"impossible 不能按中文语序用人作主语说 I am impossible to finish it，通常用形式主语 it：It is impossible for me to finish it，或说 I find it impossible to finish it。","sense_id":"cannot-happen"}
+{"lemma":"concentrate","kind":"collocation","body":"concentrate on something — 专注于某事"}
+{"lemma":"concentrate","kind":"collocation","body":"hard to concentrate — 很难集中注意力"}
+{"lemma":"concentrate","kind":"collocation","body":"concentrate fully — 全神贯注"}
+{"lemma":"concentrate","kind":"collocation","body":"concentrate efforts on — 把精力集中在……上"}
+{"lemma":"concentrate","kind":"collocation","body":"concentrate in an area — 集中在某一区域"}
+{"lemma":"concentrate","kind":"confusable","body":"concentrate vs focus：两词都常接 on；focus 还可直接作及物动词 focus attention on，而 concentrate 表“专心”时更常作不及物动词 concentrate on。"}
+{"lemma":"concentrate","kind":"learner_note","body":"表示“专心做某事”时介词用 on：concentrate on studying，不要说 concentrate in 或直接接动名词 concentrate studying。表示“集中在某区域”时常用被动结构 be concentrated in。","sense_id":"focus-attention"}
+{"lemma":"confidence","kind":"collocation","body":"build confidence — 建立自信"}
+{"lemma":"confidence","kind":"collocation","body":"gain confidence — 获得信心"}
+{"lemma":"confidence","kind":"collocation","body":"lose confidence — 失去信心"}
+{"lemma":"confidence","kind":"collocation","body":"have confidence in — 对……有信心"}
+{"lemma":"confidence","kind":"collocation","body":"lack confidence — 缺乏自信"}
+{"lemma":"confidence","kind":"collocation","body":"speak with confidence — 自信地发言"}
+{"lemma":"confidence","kind":"confusable","body":"confidence vs confident：confidence 是名词“信心”，常配 have/build/gain；confident 是形容词“自信的”，常配 be/feel。"}
+{"lemma":"confidence","kind":"learner_note","body":"表示“对某人或某事有信心”时介词用 in：have confidence in your skills，不要误用 to 或 for。作“信心、自信”讲时通常不可数，不说 a great confidence，而说 great confidence 或 a sense of confidence。","sense_id":"belief-in-ability-or-trust"}
+{"lemma":"lift","kind":"collocation","body":"lift heavy weights — 举重物"}
+{"lemma":"lift","kind":"collocation","body":"lift a box — 搬起箱子"}
+{"lemma":"lift","kind":"collocation","body":"take the lift — 乘电梯"}
+{"lemma":"lift","kind":"collocation","body":"give someone a lift — 顺路载某人一程"}
+{"lemma":"lift","kind":"collocation","body":"lift a ban — 解除禁令"}
+{"lemma":"lift","kind":"collocation","body":"lift someone's spirits — 振奋某人的精神"}
+{"lemma":"lift","kind":"confusable","body":"lift vs elevator：指电梯时，英式英语常用 lift，美式英语常用 elevator，两者意思相同。"}
+{"lemma":"lift","kind":"confusable","body":"lift vs rise：lift 是及物动词，指“把某物举起来”；rise 是不及物动词，指物体自己“上升、升起”。"}
+{"lemma":"lift","kind":"learner_note","body":"在英国看到 Lift 标志就是“电梯”，到美国则多写 Elevator。另外，口语中 give someone a lift 指“顺路开车载某人一程”（美式常说 give someone a ride），不是“把人举起来”。","sense_id":"elevator-cabin"}
+{"lemma":"mainly","kind":"collocation","body":"mainly because — 主要是因为"}
+{"lemma":"mainly","kind":"collocation","body":"mainly due to — 主要由于"}
+{"lemma":"mainly","kind":"collocation","body":"mainly used for — 主要用于"}
+{"lemma":"mainly","kind":"collocation","body":"mainly consist of — 主要由……组成"}
+{"lemma":"mainly","kind":"collocation","body":"focus mainly on — 主要集中在……上"}
+{"lemma":"mainly","kind":"confusable","body":"mainly vs mostly：两词常可互换；mainly 偏重指出“首要原因或核心用途”，mostly 更偏重“数量或时间上的大部分”。"}
+{"lemma":"mainly","kind":"learner_note","body":"mainly 是副词，用来修饰动词、介词短语或从句（mainly because...），不能直接修饰名词；说“主要原因”要用形容词 main：the main reason，不要说 the mainly reason。","sense_id":"chiefly-for-primary-reason"}
+{"lemma":"border","kind":"collocation","body":"cross the border — 越过国境；过境"}
+{"lemma":"border","kind":"collocation","body":"border control — 边境检查；边检"}
+{"lemma":"border","kind":"collocation","body":"national border — 国界线"}
+{"lemma":"border","kind":"collocation","body":"border on something — 与某地接壤；近乎某状态"}
+{"lemma":"border","kind":"collocation","body":"along the border — 沿着边境"}
+{"lemma":"border","kind":"collocation","body":"across the border — 在国境另一侧；跨境"}
+{"lemma":"border","kind":"confusable","body":"border vs boundary：border 多指国家、省州间的边境线或边框；boundary 含义更广，还可指学科界限、心理底线或土地边界。"}
+{"lemma":"border","kind":"confusable","body":"border vs boarder：border 指边界、国界；boarder 指寄宿生或搭伙房客，拼写只差一个字母 a。"}
+{"lemma":"border","kind":"learner_note","body":"出入境过海关边检常看到 Border Control。动词“与某地接壤”可直接及物（Canada borders the United States）或接 on，而表示抽象含义“近乎、几乎变成”通常固定用 border on（border on rude）。","sense_id":"country-boundary"}
+{"lemma":"jump","kind":"collocation","body":"jump over — 跳过；越过"}
+{"lemma":"jump","kind":"collocation","body":"jump up — 跳起来"}
+{"lemma":"jump","kind":"collocation","body":"jump into — 跳进；迅速投入"}
+{"lemma":"jump","kind":"collocation","body":"jump at the chance — 欣然抓住机会"}
+{"lemma":"jump","kind":"collocation","body":"a sharp jump in — ……的急剧上涨"}
+{"lemma":"jump","kind":"collocation","body":"jump the queue — 插队"}
+{"lemma":"jump","kind":"confusable","body":"jump vs leap：jump 是日常最通用的“跳”；leap 画面感更强，多指大幅度纵身一跃或飞跃式进步。"}
+{"lemma":"jump","kind":"learner_note","body":"在英国排队常听到 jump the queue（插队），美式英语常说 cut in line。此外，“迫不及待抓住机会”要用介词 at：jump at the chance，不要用 on。","sense_id":"leap-off-ground"}
+{"lemma":"gather","kind":"collocation","body":"gather around — 围拢过来"}
+{"lemma":"gather","kind":"collocation","body":"gather together — 聚集在一起"}
+{"lemma":"gather","kind":"collocation","body":"gather information — 收集信息"}
+{"lemma":"gather","kind":"collocation","body":"gather data — 采集数据"}
+{"lemma":"gather","kind":"collocation","body":"gather evidence — 搜集证据"}
+{"lemma":"gather","kind":"collocation","body":"gather speed — 逐渐加速"}
+{"lemma":"gather","kind":"confusable","body":"gather vs collect：gather 可指人群自动聚拢或归拢资料、情绪；collect 更侧重有计划地收集收藏或上门收取包裹、费用。"}
+{"lemma":"gather","kind":"learner_note","body":"gather 既可作不及物动词表示人群“聚集”（Students gathered in the hall），也可作及物动词表示“收集信息、证据”（gather data）。但“去邮局取快递”一般用 collect 或 pick up，不用 gather。","sense_id":"collect-items"}
+{"lemma":"limit","kind":"collocation","body":"speed limit — 限速"}
+{"lemma":"limit","kind":"collocation","body":"time limit — 时间限制"}
+{"lemma":"limit","kind":"collocation","body":"word limit — 字数上限"}
+{"lemma":"limit","kind":"collocation","body":"set a limit — 设定上限"}
+{"lemma":"limit","kind":"collocation","body":"within limits — 在合理限度内"}
+{"lemma":"limit","kind":"collocation","body":"reach the limit — 达到极限"}
+{"lemma":"limit","kind":"confusable","body":"limit vs limitation：limit 多指具体可量化的上限（speed limit、word limit）；limitation 多指能力、条件或方法上的局限与短板。"}
+{"lemma":"limit","kind":"learner_note","body":"表示“对某事设限”时介词常用 on 或 to：set a limit on screen time / there is a limit to my patience。limit 也可直接作动词表示“限制”，常用结构 limit A to B（把 A 限制在 B 以内）。","sense_id":"boundary"}
+{"lemma":"forty","kind":"collocation","body":"forty minutes — 四十分钟"}
+{"lemma":"forty","kind":"collocation","body":"forty percent — 百分之四十"}
+{"lemma":"forty","kind":"collocation","body":"in one's forties — 某人四十多岁时"}
+{"lemma":"forty","kind":"collocation","body":"forty dollars — 四十美元"}
+{"lemma":"forty","kind":"collocation","body":"around forty — 大约四十"}
+{"lemma":"forty","kind":"confusable","body":"forty vs four：four（4）和 fourteen（14）都带字母 u，唯独 forty（40）去掉了 u，切忌拼成 fourty。"}
+{"lemma":"forty","kind":"learner_note","body":"forty 是英语里最常拼错的数字之一：一定要去掉字母 u，拼作 forty，不是 fourty。表达“某人四十多岁”用复数形式 in her forties（也可写作 in her 40s）。","sense_id":"number-40"}
+{"lemma":"cry","kind":"collocation","body":"cry for help — 呼救"}
+{"lemma":"cry","kind":"collocation","body":"burst out crying — 突然大哭起来"}
+{"lemma":"cry","kind":"collocation","body":"cry over something — 为某事哭泣"}
+{"lemma":"cry","kind":"collocation","body":"make someone cry — 把某人弄哭"}
+{"lemma":"cry","kind":"collocation","body":"a cry of pain — 痛苦的叫喊"}
+{"lemma":"cry","kind":"collocation","body":"cry out — 大声呼喊"}
+{"lemma":"cry","kind":"confusable","body":"cry vs weep：cry 是最常用的“哭”或“大喊”；weep 偏书面文学，强调默默流泪、啜泣。"}
+{"lemma":"cry","kind":"learner_note","body":"cry 除了“流泪哭泣”，还常指“大声呼喊”（cry for help 呼救、cry out 叫出声）。在阅读中遇到 a far cry from 不要按字面翻译，它的意思是“与……相去甚远”。","sense_id":"loud-call"}
+{"lemma":"cross","kind":"collocation","body":"cross the street — 过马路"}
+{"lemma":"cross","kind":"collocation","body":"cross the border — 越过国境"}
+{"lemma":"cross","kind":"collocation","body":"cross one's mind — 闪过脑海"}
+{"lemma":"cross","kind":"collocation","body":"cross out — 划掉；删去"}
+{"lemma":"cross","kind":"collocation","body":"be cross with someone — 生某人的气"}
+{"lemma":"cross","kind":"collocation","body":"cross the finish line — 冲过终点线"}
+{"lemma":"cross","kind":"confusable","body":"cross vs across：cross 是动词，直接接宾语 cross the road；across 是介词或副词，要配动词用 walk across the road。"}
+{"lemma":"cross","kind":"learner_note","body":"不要把动词 cross 和介词 across 混用：表达“过马路”要么直接用 cross the road，要么用 walk across the road，不能把 across 当谓语用。作形容词指“生气的”（be cross with someone）常见于英式英语。","sense_id":"go-across-side"}
+{"lemma":"warm","kind":"collocation","body":"warm weather — 暖和的天气"}
+{"lemma":"warm","kind":"collocation","body":"warm welcome — 热情欢迎"}
+{"lemma":"warm","kind":"collocation","body":"keep warm — 保暖"}
+{"lemma":"warm","kind":"collocation","body":"warm up — 热身；加热"}
+{"lemma":"warm","kind":"collocation","body":"warm clothes — 保暖衣物"}
+{"lemma":"warm","kind":"collocation","body":"a warm smile — 亲切的微笑"}
+{"lemma":"warm","kind":"confusable","body":"warm vs hot：warm 指令人舒适的“暖和、温和”；hot 指高温的“炎热、滚烫”，有时带不适感。"}
+{"lemma":"warm","kind":"learner_note","body":"表示运动前“热身”或把饭菜“热一下”，口语里常加 up 用短语动词 warm up（warm up before jogging / warm up the soup）。英文邮件结尾也常用 Warm regards, 表达亲切问候。","sense_id":"heat-up-gently"}
+{"lemma":"visitor","kind":"collocation","body":"foreign visitor — 外国游客；外宾"}
+{"lemma":"visitor","kind":"collocation","body":"regular visitor — 常客"}
+{"lemma":"visitor","kind":"collocation","body":"visitor center — 游客中心"}
+{"lemma":"visitor","kind":"collocation","body":"welcome visitors — 欢迎访客"}
+{"lemma":"visitor","kind":"collocation","body":"visitor visa — 访客签证"}
+{"lemma":"visitor","kind":"collocation","body":"receive a visitor — 接待访客"}
+{"lemma":"visitor","kind":"confusable","body":"visitor vs tourist：visitor 范围更广，包括来访亲友、商务访客、博物馆参观者和游客；tourist 特指外出观光旅游的人。"}
+{"lemma":"visitor","kind":"learner_note","body":"拼写结尾是 -or（visitor），不是 -er！在海外租房或住校宿舍，带朋友来访通常要遵守 visitor policy（访客规定），短期探亲或旅游签也常称作 visitor visa。","sense_id":"person-coming-to-see"}
+{"lemma":"commitment","kind":"collocation","body":"make a commitment — 作出承诺"}
+{"lemma":"commitment","kind":"collocation","body":"keep a commitment — 信守承诺"}
+{"lemma":"commitment","kind":"collocation","body":"long-term commitment — 长期承诺；长期投入"}
+{"lemma":"commitment","kind":"collocation","body":"show commitment to — 表现出对……的投入"}
+{"lemma":"commitment","kind":"collocation","body":"time commitment — 时间投入"}
+{"lemma":"commitment","kind":"collocation","body":"family commitments — 家庭事务；家庭责任"}
+{"lemma":"commitment","kind":"confusable","body":"commitment vs promise：promise 侧重口头答应某事；commitment 分量更重，强调长期投入时间、精力或承担责任的承诺。"}
+{"lemma":"commitment","kind":"learner_note","body":"表示“对某事的承诺或投入”时后接介词 to，且 to 后跟名词或动名词 -ing：her commitment to learning，不要接动词原形。表达日程里“脱不开身的安排”常用复数 prior commitments。","sense_id":"steady-dedication"}
+{"lemma":"critic","kind":"collocation","body":"film critic — 影评人"}
+{"lemma":"critic","kind":"collocation","body":"art critic — 艺术评论家"}
+{"lemma":"critic","kind":"collocation","body":"food critic — 美食评论家"}
+{"lemma":"critic","kind":"collocation","body":"harsh critic — 严厉的批评者"}
+{"lemma":"critic","kind":"collocation","body":"outspoken critic — 直言不讳的反对者"}
+{"lemma":"critic","kind":"collocation","body":"critics argue that — 批评者认为"}
+{"lemma":"critic","kind":"confusable","body":"critic vs criticism：critic 指“人”，即评论家或批评者；criticism 指“批评的言论或评论文章”，两者极易写混。"}
+{"lemma":"critic","kind":"learner_note","body":"critic 指的是“人”（评论家或反对者），不是“批评”本身！写议论文说“面对批评”应用 face criticism，不要写成 face critic；指“反对这项政策的人”才用复数 critics of the policy。","sense_id":"person-who-disapproves"}
+{"lemma":"plus","kind":"collocation","body":"a big plus — 一大优势"}
+{"lemma":"plus","kind":"collocation","body":"plus tax — 另加税费"}
+{"lemma":"plus","kind":"collocation","body":"plus sign — 加号"}
+{"lemma":"plus","kind":"collocation","body":"a major plus — 主要加分项"}
+{"lemma":"plus","kind":"collocation","body":"two plus two — 二加二"}
+{"lemma":"plus","kind":"collocation","body":"plus shipping — 另加运费"}
+{"lemma":"plus","kind":"confusable","body":"plus vs and：and 是普通并列连词；plus 更突出“额外附带的好处或附加项目”，口语中还可引出补充理由。"}
+{"lemma":"plus","kind":"learner_note","body":"在北美购物结账常见 price plus tax（标价另加消费税），结账金额会高于标签价。口语里 plus 常放在句首补充理由：It's cheap; plus, it's near campus，但正式学术写作里应尽量少用。","sense_id":"added-to"}
+{"lemma":"volume","kind":"collocation","body":"turn up the volume — 调高音量"}
+{"lemma":"volume","kind":"collocation","body":"turn down the volume — 调低音量"}
+{"lemma":"volume","kind":"collocation","body":"high volume — 大音量；大批量"}
+{"lemma":"volume","kind":"collocation","body":"volume of traffic — 交通流量"}
+{"lemma":"volume","kind":"collocation","body":"a three-volume set — 三卷本套装"}
+{"lemma":"volume","kind":"collocation","body":"speak volumes — 充分说明；意味深长"}
+{"lemma":"volume","kind":"confusable","body":"volume vs voice：voice 指人的嗓音或说话声；volume 指音响、手机等的音量大小，或物理体积与业务总量。"}
+{"lemma":"volume","kind":"learner_note","body":"调高或调低音量通常说 turn up / turn down the volume，不说 open / close the volume 或 make the volume big / small。阅读时注意 volume 还可指“体积、交易量”或套书中的“卷”。","sense_id":"sound-loudness"}
+{"lemma":"insist","kind":"collocation","body":"insist on doing — 坚持做某事"}
+{"lemma":"insist","kind":"collocation","body":"insist that — 坚持认为；坚决要求"}
+{"lemma":"insist","kind":"collocation","body":"strongly insist — 强烈坚持"}
+{"lemma":"insist","kind":"collocation","body":"insist on paying — 坚持付账"}
+{"lemma":"insist","kind":"collocation","body":"insist on seeing — 坚持要见"}
+{"lemma":"insist","kind":"confusable","body":"insist vs persist：insist 多指在语言或态度上坚决主张、坚持要求；persist 侧重在行动或现象上顽强持续下去（persist in）。"}
+{"lemma":"insist","kind":"learner_note","body":"insist 不能直接接 to do，表示“坚持做某事”要用 insist on doing：He insisted on carrying my bag。接 that 从句表示“坚决要求某事发生”时，从句动词常用原形：She insisted that we arrive early。","sense_id":"demand-firmly"}
+{"lemma":"somewhere","kind":"collocation","body":"somewhere else — 别的地方"}
+{"lemma":"somewhere","kind":"collocation","body":"somewhere quiet — 某个安静的地方"}
+{"lemma":"somewhere","kind":"collocation","body":"somewhere nearby — 附近的某个地方"}
+{"lemma":"somewhere","kind":"collocation","body":"get somewhere — 取得进展"}
+{"lemma":"somewhere","kind":"collocation","body":"somewhere around — 大约在……左右"}
+{"lemma":"somewhere","kind":"confusable","body":"somewhere vs anywhere：somewhere 多用于肯定句和希望得到肯定回答的请求；anywhere 多用于疑问句、否定句，或在肯定句中表“任何地方”。"}
+{"lemma":"somewhere","kind":"learner_note","body":"somewhere 是副词，前面通常不再加 in、at 或 to：说 Let's go somewhere quiet，不说 go to somewhere quiet；且修饰它的形容词要放在后面（somewhere warm，不是 warm somewhere）。","sense_id":"unspecified-place"}
+{"lemma":"currently","kind":"collocation","body":"currently available — 目前可用的；现货供应"}
+{"lemma":"currently","kind":"collocation","body":"currently studying — 目前正在就读"}
+{"lemma":"currently","kind":"collocation","body":"currently working on — 目前正在做"}
+{"lemma":"currently","kind":"collocation","body":"currently live in — 目前居住在"}
+{"lemma":"currently","kind":"collocation","body":"currently under review — 目前正在审核中"}
+{"lemma":"currently","kind":"confusable","body":"currently vs actually：currently 指“目前、现阶段”，与时间相关；actually 指“实际上、事实上”，用来澄清或补充真相。"}
+{"lemma":"currently","kind":"learner_note","body":"currently 是时间副词，意为“目前、当前”，写简历和自我介绍时极常用（I am currently studying economics）；不要和 actually（实际上）或美式里常表“不久”的 presently 混用。","sense_id":"at-the-present-time"}
+{"lemma":"french","kind":"collocation","body":"speak French — 说法语"}
+{"lemma":"french","kind":"collocation","body":"French fries — 炸薯条"}
+{"lemma":"french","kind":"collocation","body":"French cuisine — 法国菜；法餐"}
+{"lemma":"french","kind":"collocation","body":"learn French — 学法语"}
+{"lemma":"french","kind":"collocation","body":"French literature — 法国文学"}
+{"lemma":"french","kind":"collocation","body":"in French — 用法语"}
+{"lemma":"french","kind":"confusable","body":"French vs France：France 是国家名“法国”；French 是形容词“法国的、法语的”或名词“法语”。"}
+{"lemma":"french","kind":"learner_note","body":"无论出现在句中什么位置，French 的首字母都要大写（I study French）。表示“说法语”直接说 speak French，通常不加 the；但接 language 时要说 the French language。","sense_id":"of-france"}
+{"lemma":"legislation","kind":"collocation","body":"pass legislation — 通过法案；颁布法规"}
+{"lemma":"legislation","kind":"collocation","body":"new legislation — 新法规"}
+{"lemma":"legislation","kind":"collocation","body":"introduce legislation — 提出法案"}
+{"lemma":"legislation","kind":"collocation","body":"environmental legislation — 环保法规"}
+{"lemma":"legislation","kind":"collocation","body":"under current legislation — 根据现行法规"}
+{"lemma":"legislation","kind":"collocation","body":"strict legislation — 严格的法规"}
+{"lemma":"legislation","kind":"confusable","body":"legislation vs law：law 可指某一条具体法律或整个法律体系；legislation 偏正式，作不可数名词，特指议会或政府通过的一整套法规或立法活动。"}
+{"lemma":"legislation","kind":"learner_note","body":"legislation 是不可数名词，不能说 a legislation 或 legislations；想表达“一项法规或法案”，应说 a piece of legislation 或 a new law。","sense_id":"laws-passed-by-government"}
+{"lemma":"manner","kind":"collocation","body":"in a polite manner — 以礼貌的方式"}
+{"lemma":"manner","kind":"collocation","body":"in this manner — 以这种方式"}
+{"lemma":"manner","kind":"collocation","body":"table manners — 餐桌礼仪"}
+{"lemma":"manner","kind":"collocation","body":"good manners — 有礼貌；良好教养"}
+{"lemma":"manner","kind":"collocation","body":"bad manners — 没礼貌"}
+{"lemma":"manner","kind":"collocation","body":"calm manner — 沉着的举止"}
+{"lemma":"manner","kind":"confusable","body":"manner vs manners：单数 manner 指做事的方式或个人举止（in a calm manner）；复数 manners 指社交礼貌、餐桌礼仪（good manners）。"}
+{"lemma":"manner","kind":"learner_note","body":"表示“礼貌、礼仪”时通常用复数 manners 并配复数动词：Good manners matter everywhere。而表示“以某种方式”则用单数加介词 in：in a friendly manner，不说 by a friendly manner。","sense_id":"polite-behavior"}
+{"lemma":"background","kind":"collocation","body":"cultural background — 文化背景"}
+{"lemma":"background","kind":"collocation","body":"academic background — 学术背景"}
+{"lemma":"background","kind":"collocation","body":"family background — 家庭背景"}
+{"lemma":"background","kind":"collocation","body":"in the background — 在背景中；在幕后"}
+{"lemma":"background","kind":"collocation","body":"background check — 背景调查"}
+{"lemma":"background","kind":"collocation","body":"background noise — 背景噪音"}
+{"lemma":"background","kind":"confusable","body":"background vs experience：experience 侧重亲自做过的具体工作或生活经历；background 范围更广，涵盖家庭、教育、文化等整体成长背景。"}
+{"lemma":"background","kind":"learner_note","body":"表示“来自某种文化或学科背景”常用介词 from：students from diverse backgrounds。表示“在背景里、在幕后”用 in the background，记得带上定冠词 the。","sense_id":"context-history"}
+{"lemma":"spread","kind":"collocation","body":"spread quickly — 迅速传播"}
+{"lemma":"spread","kind":"collocation","body":"spread the word — 传开消息；广而告之"}
+{"lemma":"spread","kind":"collocation","body":"spread out — 散开；铺开"}
+{"lemma":"spread","kind":"collocation","body":"spread butter on — 在……上涂黄油"}
+{"lemma":"spread","kind":"collocation","body":"spread across — 蔓延至；传遍"}
+{"lemma":"spread","kind":"collocation","body":"spread a rumor — 散布谣言"}
+{"lemma":"spread","kind":"confusable","body":"spread vs stretch：spread 指散开、传播或把酱料涂抹铺平；stretch 指把有弹性的东西拉长、伸展身体或延伸距离。"}
+{"lemma":"spread","kind":"learner_note","body":"spread 的过去式和过去分词与原形完全相同，都是 spread，千万不要写成 spreaded！例如：The news spread fast across campus。","sense_id":"extend-or-distribute"}
+{"lemma":"baseball","kind":"collocation","body":"play baseball — 打棒球"}
+{"lemma":"baseball","kind":"collocation","body":"baseball game — 棒球比赛"}
+{"lemma":"baseball","kind":"collocation","body":"baseball cap — 棒球帽；鸭舌帽"}
+{"lemma":"baseball","kind":"collocation","body":"baseball team — 棒球队"}
+{"lemma":"baseball","kind":"collocation","body":"baseball bat — 棒球棍"}
+{"lemma":"baseball","kind":"collocation","body":"watch baseball — 看棒球赛"}
+{"lemma":"baseball","kind":"confusable","body":"baseball vs softball：baseball 是硬式棒球；softball 是垒球，球体更大且投球采用下手抛投。"}
+{"lemma":"baseball","kind":"learner_note","body":"指“打棒球”这项运动时，baseball 是不可数名词且不加冠词 the：play baseball；只有指一颗具体的棒球时才可数（catch a baseball）。日常戴的鸭舌帽常叫 baseball cap。","sense_id":"bat-and-ball-sport"}
+{"lemma":"entry","kind":"collocation","body":"free entry — 免费入场"}
+{"lemma":"entry","kind":"collocation","body":"no entry — 禁止入内"}
+{"lemma":"entry","kind":"collocation","body":"entry fee — 入场费；报名费"}
+{"lemma":"entry","kind":"collocation","body":"entry level — 入门级的；初级的"}
+{"lemma":"entry","kind":"collocation","body":"diary entry — 一篇日记"}
+{"lemma":"entry","kind":"collocation","body":"dictionary entry — 词典词条"}
+{"lemma":"entry","kind":"confusable","body":"entry vs entrance：entrance 多指建筑物具体的物理大门或入口处；entry 既可指“进入动作或资格”（entry visa），也可指词典或日记里的“条目”。"}
+{"lemma":"entry","kind":"learner_note","body":"名词 entry 表示“进入某地”时常接介词 to 或 into（entry to the museum / entry into the country）；而动词 enter 直接接地点名词，不加 into（enter the hall）。","sense_id":"going-inside"}
+{"lemma":"engine","kind":"collocation","body":"car engine — 汽车发动机"}
+{"lemma":"engine","kind":"collocation","body":"jet engine — 喷气发动机"}
+{"lemma":"engine","kind":"collocation","body":"search engine — 搜索引擎"}
+{"lemma":"engine","kind":"collocation","body":"start the engine — 发动引擎"}
+{"lemma":"engine","kind":"collocation","body":"turn off the engine — 熄火；关闭发动机"}
+{"lemma":"engine","kind":"collocation","body":"engine failure — 发动机故障"}
+{"lemma":"engine","kind":"confusable","body":"engine vs machine：machine 泛指各类机械设备；engine 特指把燃料或电能转化为动力的“发动机、引擎”，也常指核心软件模块如 search engine。"}
+{"lemma":"engine","kind":"learner_note","body":"除了汽车或飞机“发动机”，在科技与留学日常中 engine 还极常指软件核心程序，如 search engine（搜索引擎）、game engine（游戏引擎）。重音在第一音节 /ˈendʒɪn/，别把重音放后面。","sense_id":"power-machine"}
+{"lemma":"soft","kind":"collocation","body":"soft voice — 轻柔的声音"}
+{"lemma":"soft","kind":"collocation","body":"soft music — 轻音乐"}
+{"lemma":"soft","kind":"collocation","body":"soft drink — 软饮料；无酒精饮品"}
+{"lemma":"soft","kind":"collocation","body":"soft pillow — 柔软的枕头"}
+{"lemma":"soft","kind":"collocation","body":"soft light — 柔和的灯光"}
+{"lemma":"soft","kind":"collocation","body":"soft skills — 软技能"}
+{"lemma":"soft","kind":"confusable","body":"soft vs gentle：soft 既可形容物体摸起来软，也可形容声音、光线柔和；gentle 主要形容人、动作或风力“温和、轻柔”。"}
+{"lemma":"soft","kind":"learner_note","body":"在国外餐厅点单看到 soft drink 指的是“无酒精饮料”（如汽水、果汁、冰茶），不是指“软绵绵的饮料”；求职时常说的 soft skills 指沟通、团队协作等“软技能”。","sense_id":"easy-to-press"}
+{"lemma":"egg","kind":"collocation","body":"boiled egg — 水煮蛋"}
+{"lemma":"egg","kind":"collocation","body":"fried egg — 煎蛋；荷包蛋"}
+{"lemma":"egg","kind":"collocation","body":"scrambled eggs — 炒鸡蛋"}
+{"lemma":"egg","kind":"collocation","body":"lay an egg — 下蛋"}
+{"lemma":"egg","kind":"collocation","body":"a dozen eggs — 一打鸡蛋"}
+{"lemma":"egg","kind":"collocation","body":"beat the eggs — 打匀鸡蛋"}
+{"lemma":"egg","kind":"confusable","body":"egg vs yolk：egg 指整颗蛋；yolk /joʊk/ 特指蛋黄，蛋白则叫 egg white。"}
+{"lemma":"egg","kind":"learner_note","body":"国外吃早午餐点鸡蛋时常要选做法：水煮蛋 boiled egg、煎蛋 fried egg、炒蛋 scrambled eggs、水波蛋 poached egg。按颗数时可数（two eggs），沾在盘子或衣服上的蛋液则不可数（egg on your shirt）。","sense_id":"oval-food"}
+{"lemma":"cabinet","kind":"collocation","body":"kitchen cabinet — 厨房橱柜"}
+{"lemma":"cabinet","kind":"collocation","body":"filing cabinet — 文件柜"}
+{"lemma":"cabinet","kind":"collocation","body":"medicine cabinet — 药箱；医药柜"}
+{"lemma":"cabinet","kind":"collocation","body":"cabinet minister — 内阁大臣"}
+{"lemma":"cabinet","kind":"collocation","body":"cabinet meeting — 内阁会议"}
+{"lemma":"cabinet","kind":"collocation","body":"cabinet member — 内阁成员"}
+{"lemma":"cabinet","kind":"confusable","body":"cabinet vs cupboard：美式英语常用 cabinet 指厨房橱柜或带抽屉的文件柜；英式英语厨房储物柜多用 cupboard，cabinet 则更常指展示柜或政府内阁。"}
+{"lemma":"cabinet","kind":"learner_note","body":"cabinet 有两个跨度很大的义项：居家生活里指“橱柜、文件柜”，新闻政治阅读里指“政府内阁”（常大写为 the Cabinet）。看到 Cabinet reshuffle 是“内阁改组”，别误解成挪柜子。","sense_id":"senior-government-council"}
+{"lemma":"demonstrate","kind":"collocation","body":"demonstrate a skill — 展示一项技能"}
+{"lemma":"demonstrate","kind":"collocation","body":"clearly demonstrate — 清楚地表明"}
+{"lemma":"demonstrate","kind":"collocation","body":"demonstrate how to — 演示如何……"}
+{"lemma":"demonstrate","kind":"collocation","body":"demonstrate that — 证明……"}
+{"lemma":"demonstrate","kind":"collocation","body":"demonstrate against — 游行示威反对"}
+{"lemma":"demonstrate","kind":"collocation","body":"demonstrate the effectiveness of — 证明……的有效性"}
+{"lemma":"demonstrate","kind":"confusable","body":"demonstrate vs show：show 最通用口语；demonstrate 更正式，强调通过实验、数据或现场操作把原理演示清楚或证明无误。"}
+{"lemma":"demonstrate","kind":"learner_note","body":"demonstrate 不能接双宾语说 demonstrate someone something，要说 demonstrate something to someone（The TA demonstrated the method to us）。在新闻语境里，demonstrate against 则意为“游行抗议”。","sense_id":"show-clearly"}
+{"lemma":"introduction","kind":"collocation","body":"brief introduction — 简短介绍"}
+{"lemma":"introduction","kind":"collocation","body":"introduction to something — ……导论；……入门"}
+{"lemma":"introduction","kind":"collocation","body":"letter of introduction — 介绍信"}
+{"lemma":"introduction","kind":"collocation","body":"make an introduction — 作介绍；引见"}
+{"lemma":"introduction","kind":"collocation","body":"write an introduction — 写引言"}
+{"lemma":"introduction","kind":"collocation","body":"need no introduction — 无需多作介绍"}
+{"lemma":"introduction","kind":"confusable","body":"introduction vs preface：introduction 通常是书或论文正文开篇的引言、导论，由作者交代背景和论点；preface 多指正文之前的序言，交代写作缘起或致谢。"}
+{"lemma":"introduction","kind":"learner_note","body":"表示“某门学科的入门或导论”时介词用 to，不用 of：An Introduction to Psychology（心理学导论）。英文论文开篇的引言段常直接称作 the introduction，且可数（write a clear introduction）。","sense_id":"opening-section"}
+{"lemma":"anybody","kind":"collocation","body":"does anybody know — 有人知道吗"}
+{"lemma":"anybody","kind":"collocation","body":"hardly anybody — 几乎没有人"}
+{"lemma":"anybody","kind":"collocation","body":"anybody else — 还有别人吗；其他任何人"}
+{"lemma":"anybody","kind":"collocation","body":"not tell anybody — 不告诉任何人"}
+{"lemma":"anybody","kind":"collocation","body":"can anybody help — 有人能帮个忙吗"}
+{"lemma":"anybody","kind":"confusable","body":"anybody vs anyone：anybody 和 anyone 意思和语法基本相同，anyone 略微更书面；两者作主语时都按单数处理。"}
+{"lemma":"anybody","kind":"confusable","body":"anybody vs everybody：anybody 在疑问否定句中表“任何人、谁”，肯定句中表“随便谁”；everybody 指“所有人、大家”。"}
+{"lemma":"anybody","kind":"learner_note","body":"anybody 作主语时按第三人称单数处理，谓语动词用单数：Does anybody know the room number?（不说 Do anybody know）。在后面的代词指代中，现代英语常搭配 they / their：If anybody calls, tell them I am in class。","sense_id":"any-person"}
+{"lemma":"previously","kind":"collocation","body":"as previously mentioned — 如前所述"}
+{"lemma":"previously","kind":"collocation","body":"previously worked as — 此前曾担任"}
+{"lemma":"previously","kind":"collocation","body":"previously unknown — 先前未知的"}
+{"lemma":"previously","kind":"collocation","body":"previously lived in — 此前曾居住在"}
+{"lemma":"previously","kind":"collocation","body":"previously thought — 先前认为的"}
+{"lemma":"previously","kind":"confusable","body":"previously vs formerly：两词都表“从前、先前”；previously 侧重“在某时间点之前（哪怕几天前）”，formerly 常指“昔日曾长期担任某种身份”。"}
+{"lemma":"previously","kind":"learner_note","body":"学术写作或正式邮件里引用前文内容常用 as previously mentioned 或 as noted previously。注意 previously 是副词，修饰动词或分词；修饰名词必须用形容词 previous（my previous advisor）。","sense_id":"at-an-earlier-time"}
+{"lemma":"domestic","kind":"collocation","body":"domestic flight — 国内航班"}
+{"lemma":"domestic","kind":"collocation","body":"domestic student — 本国学生"}
+{"lemma":"domestic","kind":"collocation","body":"domestic market — 国内市场"}
+{"lemma":"domestic","kind":"collocation","body":"domestic chores — 家务活"}
+{"lemma":"domestic","kind":"collocation","body":"domestic animals — 家养动物；家畜"}
+{"lemma":"domestic","kind":"collocation","body":"domestic violence — 家庭暴力"}
+{"lemma":"domestic","kind":"confusable","body":"domestic vs local：local 指“当地的、本市/本社区的”；domestic 指“本国国内的”（相对 international）或“家庭内部的”。"}
+{"lemma":"domestic","kind":"learner_note","body":"在北美和澳洲高校，本国学生常称作 domestic students，与 international students（国际学生）相对；坐飞机时 domestic flights 指国内航班，值机航站楼通常与国际航班分开。","sense_id":"within-one-country"}
+{"lemma":"murder","kind":"collocation","body":"commit murder — 犯谋杀罪"}
+{"lemma":"murder","kind":"collocation","body":"murder case — 凶杀案"}
+{"lemma":"murder","kind":"collocation","body":"murder mystery — 谋杀悬疑小说"}
+{"lemma":"murder","kind":"collocation","body":"attempted murder — 谋杀未遂"}
+{"lemma":"murder","kind":"collocation","body":"charged with murder — 被控犯有谋杀罪"}
+{"lemma":"murder","kind":"collocation","body":"get away with murder — 为所欲为却不受惩罚"}
+{"lemma":"murder","kind":"confusable","body":"murder vs kill：kill 泛指任何致死行为，包括意外、战争或杀虫；murder 特指蓄意、非法的“谋杀”罪行。"}
+{"lemma":"murder","kind":"learner_note","body":"表达“犯谋杀罪”搭配动词 commit：commit murder，不说 do murder 或 make murder。口语习语 get away with murder 是夸张说法，指“干了坏事却没人管、逍遥法外”，并非真指杀人。","sense_id":"unlawful-killing"}
+{"lemma":"gift","kind":"collocation","body":"birthday gift — 生日礼物"}
+{"lemma":"gift","kind":"collocation","body":"gift shop — 礼品店"}
+{"lemma":"gift","kind":"collocation","body":"gift card — 礼品卡；购物卡"}
+{"lemma":"gift","kind":"collocation","body":"a gift for — 在……方面的天赋"}
+{"lemma":"gift","kind":"collocation","body":"wrap a gift — 包装礼物"}
+{"lemma":"gift","kind":"collocation","body":"receive a gift — 收到礼物"}
+{"lemma":"gift","kind":"confusable","body":"gift vs present：指礼物时两词常可互换，present 偏日常口语，gift 稍显书面且可指礼品卡 gift card；表“天赋”时只能用 gift。"}
+{"lemma":"gift","kind":"learner_note","body":"表示“在某方面有天赋”时，gift 后接介词 for：She has a gift for storytelling，不用 in 或 at。在国外送朋友咖啡店或超市充值卡通常叫 gift card（礼品卡）。","sense_id":"natural-talent"}
+{"lemma":"religion","kind":"collocation","body":"world religions — 世界各大宗教"}
+{"lemma":"religion","kind":"collocation","body":"freedom of religion — 宗教信仰自由"}
+{"lemma":"religion","kind":"collocation","body":"practice a religion — 信奉宗教；践行宗教信仰"}
+{"lemma":"religion","kind":"collocation","body":"major religion — 主要宗教"}
+{"lemma":"religion","kind":"collocation","body":"organized religion — 有组织的宗教"}
+{"lemma":"religion","kind":"confusable","body":"religion vs faith：religion 侧重有教义、仪式和组织的“宗教体系”；faith 既可指宗教信仰，也可泛指对人或事的深切信任。"}
+{"lemma":"religion","kind":"learner_note","body":"表达“信奉某种宗教”常用动词 practice 或 follow（practice a religion），不要按中文直译成 believe a religion。泛指“宗教”这一概念时不可数（freedom of religion），指具体不同宗教时可数（world religions）。","sense_id":"faith-system"}
+{"lemma":"editor","kind":"collocation","body":"chief editor — 主编"}
+{"lemma":"editor","kind":"collocation","body":"video editor — 视频剪辑师；视频剪辑软件"}
+{"lemma":"editor","kind":"collocation","body":"text editor — 文本编辑器"}
+{"lemma":"editor","kind":"collocation","body":"magazine editor — 杂志编辑"}
+{"lemma":"editor","kind":"collocation","body":"newspaper editor — 报社编辑"}
+{"lemma":"editor","kind":"collocation","body":"letter to the editor — 读者来信"}
+{"lemma":"editor","kind":"confusable","body":"editor vs edition：editor 是“编辑人员”或“编辑软件”；edition 是书报的“版本、版次”（the third edition）。"}
+{"lemma":"editor","kind":"learner_note","body":"editor 既指报刊、视频的“编辑/剪辑师”，也常指电脑或手机里的“编辑软件”（text editor 文本编辑器、photo editor 修图软件）。注意拼写结尾是 -or，不是 -er。","sense_id":"publication-chief"}
+{"lemma":"prefer","kind":"collocation","body":"prefer A to B — 比起乙更喜欢甲"}
+{"lemma":"prefer","kind":"collocation","body":"prefer doing A to doing B — 宁愿做甲而不愿做乙"}
+{"lemma":"prefer","kind":"collocation","body":"prefer to do — 更愿意做某事"}
+{"lemma":"prefer","kind":"collocation","body":"much prefer — 更偏爱得多"}
+{"lemma":"prefer","kind":"collocation","body":"prefer not to — 宁愿不……"}
+{"lemma":"prefer","kind":"collocation","body":"personally prefer — 个人更喜欢"}
+{"lemma":"prefer","kind":"confusable","body":"prefer vs like：like 只表示喜欢；prefer 本身就包含“更喜欢”的比较含义，因此不要说 more prefer。"}
+{"lemma":"prefer","kind":"learner_note","body":"prefer 本身就带有“更”的含义，不要说 more prefer 或 prefer A than B；比较两个名词或动名词时用介词 to：I prefer tea to coffee / I prefer walking to driving。过去式和现在分词要双写 r：preferred、preferring。","sense_id":"like-better"}
+{"lemma":"engage","kind":"collocation","body":"engage in something — 参与某项活动；从事某事"}
+{"lemma":"engage","kind":"collocation","body":"engage with someone — 与某人互动交流"}
+{"lemma":"engage","kind":"collocation","body":"engage the audience — 吸引听众注意力"}
+{"lemma":"engage","kind":"collocation","body":"actively engage — 积极参与"}
+{"lemma":"engage","kind":"collocation","body":"engage in conversation — 展开交谈"}
+{"lemma":"engage","kind":"collocation","body":"get engaged — 订婚"}
+{"lemma":"engage","kind":"confusable","body":"engage vs participate：两词都可接 in 表示参与活动；engage 含义更广，还可及物表示“吸引听众注意”或以 get engaged 表示“订婚”。"}
+{"lemma":"engage","kind":"learner_note","body":"engage 作“参与”讲时常作不及物动词，搭配介词 in（engage in debate 参与辩论）或 with（engage with the text 深入研读文本）。另外，get engaged 意为“订婚”，注意区分语境。","sense_id":"take-part-in"}
+{"lemma":"ordinary","kind":"collocation","body":"ordinary people — 普通人"}
+{"lemma":"ordinary","kind":"collocation","body":"ordinary life — 日常生活"}
+{"lemma":"ordinary","kind":"collocation","body":"out of the ordinary — 不寻常的；特别的"}
+{"lemma":"ordinary","kind":"collocation","body":"in the ordinary way — 按常规；通常情况下"}
+{"lemma":"ordinary","kind":"collocation","body":"ordinary day — 平常的一天"}
+{"lemma":"ordinary","kind":"collocation","body":"ordinary circumstances — 普通情况"}
+{"lemma":"ordinary","kind":"confusable","body":"ordinary vs common：ordinary 强调“平平无奇、毫不特殊”（反义 extraordinary）；common 强调“到处可见、发生频率高或共同拥有”。"}
+{"lemma":"ordinary","kind":"learner_note","body":"美式常读 /ˈɔːrdneri/，英式常读 /ˈɔːdnri/，注意不要把每个音节都念得同样重。短语 out of the ordinary 表示“反常的、不寻常的”，常用于否定句或疑问句（anything out of the ordinary）。","sense_id":"normal-usual"}
+{"lemma":"coffee","kind":"collocation","body":"a cup of coffee — 一杯咖啡"}
+{"lemma":"coffee","kind":"collocation","body":"black coffee — 黑咖啡"}
+{"lemma":"coffee","kind":"collocation","body":"iced coffee — 冰咖啡"}
+{"lemma":"coffee","kind":"collocation","body":"coffee shop — 咖啡馆"}
+{"lemma":"coffee","kind":"collocation","body":"instant coffee — 速溶咖啡"}
+{"lemma":"coffee","kind":"collocation","body":"make coffee — 煮咖啡；冲咖啡"}
+{"lemma":"coffee","kind":"confusable","body":"coffee vs cafe：coffee 指“咖啡”饮品或咖啡豆；cafe 指喝咖啡、吃简餐的“咖啡馆”。"}
+{"lemma":"coffee","kind":"learner_note","body":"coffee 泛指饮品时是不可数名词（I drink too much coffee），但在咖啡店点单时可以直接用复数表示“几杯咖啡”：Two iced coffees, please。不加奶糖的黑咖啡常说 black coffee。","sense_id":"drink"}
+{"lemma":"extremely","kind":"collocation","body":"extremely important — 极其重要"}
+{"lemma":"extremely","kind":"collocation","body":"extremely difficult — 极其困难"}
+{"lemma":"extremely","kind":"collocation","body":"extremely useful — 非常有用"}
+{"lemma":"extremely","kind":"collocation","body":"extremely grateful — 无比感激"}
+{"lemma":"extremely","kind":"collocation","body":"extremely rare — 极其罕见"}
+{"lemma":"extremely","kind":"collocation","body":"extremely cold — 极冷"}
+{"lemma":"extremely","kind":"confusable","body":"extremely vs very：very 是最基础的程度副词；extremely 语气强得多，意为“极其、非常”，学术和正式语境里常用来替代口语的 super。"}
+{"lemma":"extremely","kind":"learner_note","body":"extremely 适合修饰可分级的形容词或副词（extremely helpful），但通常不修饰本身已达极限的词（如 impossible、freezing、perfect），以免语义重复；修饰极限词更常用 absolutely。","sense_id":"very-high-degree"}
+{"lemma":"cheap","kind":"collocation","body":"cheap flights — 廉价机票"}
+{"lemma":"cheap","kind":"collocation","body":"cheap rent — 便宜的房租"}
+{"lemma":"cheap","kind":"collocation","body":"relatively cheap — 相对便宜"}
+{"lemma":"cheap","kind":"collocation","body":"cheap eats — 平价美食"}
+{"lemma":"cheap","kind":"collocation","body":"dirt cheap — 便宜得像白菜价"}
+{"lemma":"cheap","kind":"confusable","body":"cheap vs inexpensive：cheap 既可指价格低，有时也暗示质量差或人小气；inexpensive 和 affordable 更中性礼貌，表示“实惠、负担得起”。"}
+{"lemma":"cheap","kind":"learner_note","body":"cheap 有时暗含“廉价劣质”或“抠门”的贬义，夸东西性价比高时用 affordable 或 reasonable 更妥当。另外，主语是 price 时通常说 The price is low，不说 The price is cheap。","sense_id":"low-price"}
+{"lemma":"threaten","kind":"collocation","body":"threaten to do — 威胁要做某事"}
+{"lemma":"threaten","kind":"collocation","body":"threaten someone with — 用……威胁某人"}
+{"lemma":"threaten","kind":"collocation","body":"threaten safety — 危及安全"}
+{"lemma":"threaten","kind":"collocation","body":"feel threatened — 感到受到威胁"}
+{"lemma":"threaten","kind":"collocation","body":"threaten the survival of — 威胁……的生存"}
+{"lemma":"threaten","kind":"collocation","body":"be threatened by — 受到……的威胁"}
+{"lemma":"threaten","kind":"confusable","body":"threaten vs warn：warn 是善意或中性地提醒别人避开危险；threaten 是用伤害或惩罚恐吓别人，或指灾害、危机对事物构成威胁。"}
+{"lemma":"threaten","kind":"learner_note","body":"表示“威胁要做某事”时后接不定式 to do：The landlord threatened to raise the rent；表示“用某手段威胁某人”用 threaten someone with something（threaten him with a fine）。注意区分名词 threat 和动词 threaten。","sense_id":"warn-of-harm-or-danger"}
+{"lemma":"relief","kind":"collocation","body":"sigh of relief — 松了一口气"}
+{"lemma":"relief","kind":"collocation","body":"what a relief — 真是松了口气"}
+{"lemma":"relief","kind":"collocation","body":"in relief — 如释重负地"}
+{"lemma":"relief","kind":"collocation","body":"pain relief — 止痛；缓解疼痛"}
+{"lemma":"relief","kind":"collocation","body":"disaster relief — 救灾；灾害救援"}
+{"lemma":"relief","kind":"collocation","body":"bring relief — 带来宽慰；缓解痛苦"}
+{"lemma":"relief","kind":"confusable","body":"relief vs relieve：relief 以 f 结尾，是名词“宽慰、缓解”；relieve 以 ve 结尾，是动词“缓解、使放心”，类似 belief / believe。"}
+{"lemma":"relief","kind":"learner_note","body":"表达“松了一口气”常说 breathe a sigh of relief 或感叹 What a relief!。虽然 relief 多数情况下不可数，但在 a huge relief 和 It's a relief to know that... 中常带不定冠词 a。","sense_id":"easing-worry-pain"}
+{"lemma":"commit","kind":"collocation","body":"commit to something — 致力于某事；承诺某事"}
+{"lemma":"commit","kind":"collocation","body":"commit a crime — 犯罪"}
+{"lemma":"commit","kind":"collocation","body":"commit a mistake — 犯错误"}
+{"lemma":"commit","kind":"collocation","body":"commit time to — 投入时间于……"}
+{"lemma":"commit","kind":"collocation","body":"push a commit — 推送代码提交"}
+{"lemma":"commit","kind":"collocation","body":"commit message — 提交说明"}
+{"lemma":"commit","kind":"confusable","body":"commit vs promise：promise 偏日常口头答应；commit 强调郑重投入或绑定责任，且常用于固定搭配 commit a crime 及版本控制中的代码提交。"}
+{"lemma":"commit","kind":"learner_note","body":"表示“致力于或承诺做某事”时，commit to 中的 to 是介词，后面接名词或动名词 -ing：commit to finishing the draft，不要接动词原形。过去式和现在分词要双写 t：committed、committing。","sense_id":"pledge"}
+{"lemma":"technical","kind":"collocation","body":"technical support — 技术支持"}
+{"lemma":"technical","kind":"collocation","body":"technical problem — 技术故障"}
+{"lemma":"technical","kind":"collocation","body":"technical skills — 专业技术能力"}
+{"lemma":"technical","kind":"collocation","body":"technical term — 专业术语"}
+{"lemma":"technical","kind":"collocation","body":"technical difficulty — 技术困难"}
+{"lemma":"technical","kind":"collocation","body":"technical drawing — 工程制图"}
+{"lemma":"technical","kind":"confusable","body":"technical vs technological：technical 侧重具体技术、设备或专业术语（technical support）；technological 侧重宏观科技发展与革新。"}
+{"lemma":"technical","kind":"learner_note","body":"在海外联系校园网管或客服常说 technical support（技术支持）或 technical issue（技术故障）。写议论文谈“科技进步”时通常用 technological progress，不要误写成 technical progress。","sense_id":"skills-machinery"}
+{"lemma":"grant","kind":"collocation","body":"research grant — 科研经费；研究资助"}
+{"lemma":"grant","kind":"collocation","body":"student grant — 学生助学金"}
+{"lemma":"grant","kind":"collocation","body":"apply for a grant — 申请资助金"}
+{"lemma":"grant","kind":"collocation","body":"grant permission — 批准；授予许可"}
+{"lemma":"grant","kind":"collocation","body":"grant a visa — 签发签证"}
+{"lemma":"grant","kind":"collocation","body":"take for granted — 认为理所当然"}
+{"lemma":"grant","kind":"confusable","body":"grant vs loan：grant 是无需偿还的政府或机构补助金、研究经费；loan 是将来必须偿还的贷款。"}
+{"lemma":"grant","kind":"learner_note","body":"留学申请经费时，grant（助学金/研究资助）和 scholarship（奖学金）都不用偿还，而 student loan（学生贷款）需要归还。高频词组 take something for granted（认为理所当然）里的 granted 正是它的过去分词。","sense_id":"official-funding-award"}
+{"lemma":"actual","kind":"collocation","body":"actual cost — 实际费用"}
+{"lemma":"actual","kind":"collocation","body":"actual size — 实际尺寸"}
+{"lemma":"actual","kind":"collocation","body":"actual number — 实际人数；确切数字"}
+{"lemma":"actual","kind":"collocation","body":"in actual fact — 事实上；实际上"}
+{"lemma":"actual","kind":"collocation","body":"actual experience — 亲身经历"}
+{"lemma":"actual","kind":"collocation","body":"actual time — 实际用时"}
+{"lemma":"actual","kind":"confusable","body":"actual vs real：actual 强调与预估、名义相比“实际上的、确切的”，几乎只放名词前；real 可作定语也可作表语，强调“真实存在而非虚构”。"}
+{"lemma":"actual","kind":"confusable","body":"actual vs current：actual 指“实际的、真实的”，不是“当前的”；表达“目前的”要用 current。"}
+{"lemma":"actual","kind":"learner_note","body":"actual 通常只放在名词前面作定语（the actual price），一般不放在系动词后说 The price is actual。另外，别把 actual 误当成“当前的”，表示“当前、目前”要用 current。","sense_id":"real-existing"}
+{"lemma":"female","kind":"collocation","body":"female student — 女生；女学生"}
+{"lemma":"female","kind":"collocation","body":"female leader — 女性领导者"}
+{"lemma":"female","kind":"collocation","body":"female voice — 女声"}
+{"lemma":"female","kind":"collocation","body":"adult female — 成年雌性；成年女性"}
+{"lemma":"female","kind":"collocation","body":"male and female — 男性和女性；雄性与雌性"}
+{"lemma":"female","kind":"collocation","body":"female athletes — 女运动员"}
+{"lemma":"female","kind":"confusable","body":"female vs woman：woman 是日常称呼成年女性最自然的名词；female 作名词偏生物、医学或统计语境，日常直接称呼某人 a female 往往显得生硬。"}
+{"lemma":"female","kind":"learner_note","body":"作形容词时 female 很自然（a female professor、female students），但日常口语单独指代某位女性时，名词通常用 a woman 而不用 a female；名词 female 多见于医学报告、人口统计或生物学。","sense_id":"woman-or-she-animal"}
+{"lemma":"strange","kind":"collocation","body":"strange noise — 奇怪的声响"}
+{"lemma":"strange","kind":"collocation","body":"strange feeling — 奇怪的感觉"}
+{"lemma":"strange","kind":"collocation","body":"sound strange — 听起来很奇怪"}
+{"lemma":"strange","kind":"collocation","body":"find it strange — 觉得奇怪"}
+{"lemma":"strange","kind":"collocation","body":"a strange place — 陌生的地方"}
+{"lemma":"strange","kind":"collocation","body":"strange coincidence — 奇妙的巧合"}
+{"lemma":"strange","kind":"confusable","body":"strange vs foreign：strange 强调“怪异、反常”或个人“不熟悉、陌生”；foreign 特指“外国的、外来的”。"}
+{"lemma":"strange","kind":"learner_note","body":"strange 既有“奇怪的、反常的”（a strange smell），也有“陌生的”（in a strange town），并由此派生出名词 stranger（陌生人）。形容外国口音应用 foreign accent，用 strange 可能显得失礼。","sense_id":"unfamiliar-place"}
+{"lemma":"youth","kind":"collocation","body":"youth hostel — 青年旅舍"}
+{"lemma":"youth","kind":"collocation","body":"in one's youth — 在某人年轻时"}
+{"lemma":"youth","kind":"collocation","body":"youth culture — 青年文化"}
+{"lemma":"youth","kind":"collocation","body":"youth group — 青年团体"}
+{"lemma":"youth","kind":"collocation","body":"local youth — 当地青少年"}
+{"lemma":"youth","kind":"collocation","body":"youth program — 青少年项目"}
+{"lemma":"youth","kind":"confusable","body":"youth vs young：young 是形容词“年轻的”，用 the young 统称年轻人；youth 是名词，可指“青春时期”或集合指“青年群体”。"}
+{"lemma":"youth","kind":"learner_note","body":"出国旅行常住的“青年旅舍”叫 youth hostel。youth 指“青春岁月”时不可数（in my youth），统称“青少年群体”时常配复数动词（Today's youth care about climate）；新闻里指单个年轻男子的 a youth 有时略带负面色彩。","sense_id":"young-people"}
+{"lemma":"repeat","kind":"collocation","body":"repeat a question — 重复一个问题"}
+{"lemma":"repeat","kind":"collocation","body":"repeat after me — 跟我读"}
+{"lemma":"repeat","kind":"collocation","body":"repeat a mistake — 重蹈覆辙；再犯同样的错"}
+{"lemma":"repeat","kind":"collocation","body":"repeat oneself — 重复自己说过的话"}
+{"lemma":"repeat","kind":"collocation","body":"on repeat — 单曲循环；反复播放"}
+{"lemma":"repeat","kind":"collocation","body":"repeat a course — 重修一门课"}
+{"lemma":"repeat","kind":"confusable","body":"repeat vs review：repeat 指把同一句话或同一个动作再说一遍、再做一遍；review 指考前系统复习知识或撰写评论。"}
+{"lemma":"repeat","kind":"learner_note","body":"repeat 本身就包含“再一次”的意思，因此不要说 repeat again（语义重复），直接说 Could you repeat that, please?。口语里“把一首歌单曲循环”常说 put this song on repeat。","sense_id":"say-or-do-again"}
+{"lemma":"wave","kind":"collocation","body":"ocean waves — 海浪"}
+{"lemma":"wave","kind":"collocation","body":"wave goodbye — 挥手告别"}
+{"lemma":"wave","kind":"collocation","body":"sound wave — 声波"}
+{"lemma":"wave","kind":"collocation","body":"heat wave — 热浪；持续高温"}
+{"lemma":"wave","kind":"collocation","body":"a wave of — 一阵……；一波……"}
+{"lemma":"wave","kind":"collocation","body":"wave at someone — 向某人挥手"}
+{"lemma":"wave","kind":"confusable","body":"wave vs tide：wave 指水面上起伏拍岸的“浪花、波浪”；tide 指受引力影响的定时“潮汐、涨退潮”。"}
+{"lemma":"wave","kind":"learner_note","body":"表示“朝某人挥手”用介词 at 或 to：She waved at me across the quad，不说 wave someone；表示“挥手告别”可直接说 wave goodbye (to someone)。阅读听力中 heat wave（热浪）和 sound wave（声波）也非常高频。","sense_id":"hand-gesture"}
+{"lemma":"bus","kind":"collocation","body":"take the bus — 乘公交车"}
+{"lemma":"bus","kind":"collocation","body":"catch the bus — 赶公交车"}
+{"lemma":"bus","kind":"collocation","body":"miss the bus — 错过公交车"}
+{"lemma":"bus","kind":"collocation","body":"bus stop — 公交车站"}
+{"lemma":"bus","kind":"collocation","body":"by bus — 乘公交车"}
+{"lemma":"bus","kind":"collocation","body":"on the bus — 在公交车上"}
+{"lemma":"bus","kind":"confusable","body":"bus vs coach：在英式英语中，bus 多指市内短途公交车，coach 多指城际长途大巴；美式英语则两者常统称 bus。"}
+{"lemma":"bus","kind":"learner_note","body":"表示“乘公交车”用 by bus 时中间不加冠词 the 或 a（go to campus by bus）；但用介词 on 时必须加限定词：on the bus，一般不说 in the bus。复数通常拼作 buses。","sense_id":"public-coach"}
+{"lemma":"afraid","kind":"collocation","body":"be afraid of — 害怕……；担心……"}
+{"lemma":"afraid","kind":"collocation","body":"be afraid to do — 不敢做某事"}
+{"lemma":"afraid","kind":"collocation","body":"be afraid that — 恐怕……；担心……"}
+{"lemma":"afraid","kind":"collocation","body":"I am afraid — 恐怕；抱歉"}
+{"lemma":"afraid","kind":"collocation","body":"not at all afraid — 一点也不怕"}
+{"lemma":"afraid","kind":"collocation","body":"afraid of heights — 恐高"}
+{"lemma":"afraid","kind":"confusable","body":"afraid vs scared：两词都表害怕，scared 更口语且可放名词前（a scared child）；afraid 通常只作表语，且 I'm afraid 常用于委婉拒绝。"}
+{"lemma":"afraid","kind":"learner_note","body":"afraid 通常只放在系动词后作表语（She is afraid），一般不直接放名词前说 an afraid child（应用 a scared / frightened child）。口语里 I'm afraid 常用来礼貌委婉地报坏消息：I'm afraid all study rooms are full。","sense_id":"feeling-fear"}
+{"lemma":"regulation","kind":"collocation","body":"safety regulations — 安全条例"}
+{"lemma":"regulation","kind":"collocation","body":"strict regulations — 严格的法规"}
+{"lemma":"regulation","kind":"collocation","body":"follow regulations — 遵守规定"}
+{"lemma":"regulation","kind":"collocation","body":"government regulation — 政府监管"}
+{"lemma":"regulation","kind":"collocation","body":"break a regulation — 违反规定"}
+{"lemma":"regulation","kind":"collocation","body":"environmental regulations — 环保法规"}
+{"lemma":"regulation","kind":"confusable","body":"regulation vs rule：rule 泛指各类规则，小到游戏或宿舍守则；regulation 偏正式，通常指政府、海关、航空或高校颁布的正式条例与规章。"}
+{"lemma":"regulation","kind":"learner_note","body":"表达“具体的规章制度”时常用复数 regulations（customs regulations 海关规定、dorm safety regulations 宿舍安全条例）；表示抽象的“监管”则用不可数名词（financial regulation）。","sense_id":"official-rule"}
+{"lemma":"native","kind":"collocation","body":"native speaker — 母语者"}
+{"lemma":"native","kind":"collocation","body":"native language — 母语"}
+{"lemma":"native","kind":"collocation","body":"native country — 祖国；出生国"}
+{"lemma":"native","kind":"collocation","body":"native to — 原产于……"}
+{"lemma":"native","kind":"collocation","body":"native plants — 本土植物"}
+{"lemma":"native","kind":"collocation","body":"a local native — 土生土长的本地人"}
+{"lemma":"native","kind":"confusable","body":"native vs local：local 指目前住在当地的居民或当地事物，未必土生土长；native 强调“天生属于该地、土生土长或与生俱来的”。"}
+{"lemma":"native","kind":"learner_note","body":"表示某种动植物“原产于某地”时用介词 to：Koalas are native to Australia，不用 in 或 from。表达“母语者”说 native speaker，“母语”说 native language 或 first language。","sense_id":"born-in-place"}
+{"lemma":"broad","kind":"collocation","body":"broad shoulders — 宽阔的肩膀"}
+{"lemma":"broad","kind":"collocation","body":"broad range — 广泛的范围"}
+{"lemma":"broad","kind":"collocation","body":"in broad daylight — 在光天化日之下"}
+{"lemma":"broad","kind":"collocation","body":"broad smile — 灿烂的笑容"}
+{"lemma":"broad","kind":"collocation","body":"broad agreement — 广泛共识"}
+{"lemma":"broad","kind":"collocation","body":"broad overview — 总体概述"}
+{"lemma":"broad","kind":"confusable","body":"broad vs wide：wide 常指具体尺寸和开口宽度（two meters wide）；broad 常指肩膀、笑容及抽象范围（a broad range of）。"}
+{"lemma":"broad","kind":"learner_note","body":"broad 的发音是 /brɔːd/，不要读成 road /roʊd/，也不要和 board（木板、登机）拼混！留学写作高频搭配 broaden one's horizons（开阔眼界）正是它的派生词。","sense_id":"wide-physically"}
+{"lemma":"wage","kind":"collocation","body":"minimum wage — 最低工资标准"}
+{"lemma":"wage","kind":"collocation","body":"hourly wage — 时薪"}
+{"lemma":"wage","kind":"collocation","body":"living wage — 基本生活工资"}
+{"lemma":"wage","kind":"collocation","body":"earn a wage — 挣工资"}
+{"lemma":"wage","kind":"collocation","body":"wage gap — 薪酬差距"}
+{"lemma":"wage","kind":"collocation","body":"wage a campaign — 发起一场运动"}
+{"lemma":"wage","kind":"confusable","body":"wage vs salary：wage 通常指按小时、按天或按周结算的计时工资（hourly wage）；salary 通常指按月或按年发放的固定薪水。"}
+{"lemma":"wage","kind":"learner_note","body":"留学生做校园兼职常谈的“最低时薪”是 minimum wage；作名词泛指“工资收入”时常用复数 wages（higher wages）。注意动词 wage 几乎只和 war、campaign、battle 等搭配，表示“发动或持续开展”。","sense_id":"regular-pay"}
+{"lemma":"wonderful","kind":"collocation","body":"wonderful time — 美好的时光"}
+{"lemma":"wonderful","kind":"collocation","body":"wonderful idea — 绝妙的主意"}
+{"lemma":"wonderful","kind":"collocation","body":"wonderful news — 好消息"}
+{"lemma":"wonderful","kind":"collocation","body":"feel wonderful — 感觉棒极了"}
+{"lemma":"wonderful","kind":"collocation","body":"look wonderful — 看起来棒极了"}
+{"lemma":"wonderful","kind":"collocation","body":"a wonderful opportunity — 绝佳的机会"}
+{"lemma":"wonderful","kind":"confusable","body":"wonderful vs wandering：wonder 意为“奇迹、想知道”，派生 wonderful（极好的）；wander 意为“漫步、走神”，拼写只差字母 o 和 a。"}
+{"lemma":"wonderful","kind":"learner_note","body":"夸奖主人招待周到或旅行开心时，常说 We had a wonderful time（注意要加不定冠词 a）。拼写来自 wonder（惊奇、奇迹），不要受 wander（漫游）干扰写成 wanderful。","sense_id":"extremely-good"}
+{"lemma":"row","kind":"collocation","body":"in a row — 连续地；排成一排"}
+{"lemma":"row","kind":"collocation","body":"front row — 前排"}
+{"lemma":"row","kind":"collocation","body":"back row — 后排"}
+{"lemma":"row","kind":"collocation","body":"a row of — 一排……"}
+{"lemma":"row","kind":"collocation","body":"row a boat — 划船"}
+{"lemma":"row","kind":"collocation","body":"row across the lake — 划船横渡湖面"}
+{"lemma":"row","kind":"confusable","body":"row vs line：row 通常指横着并排的一排座位或物体（front row）；line 多指前后站成一列队伍（wait in line）。"}
+{"lemma":"row","kind":"learner_note","body":"row 作“一排”和“划船”讲时都读 /roʊ/（与 go 押韵）；在英式英语里它还表示“争吵”（have a row），此时读 /raʊ/（与 now 押韵）。另外，高频表达 three days in a row 意思是“连续三天”。","sense_id":"neat-line"}
+{"lemma":"acquire","kind":"collocation","body":"acquire a skill — 掌握一项技能"}
+{"lemma":"acquire","kind":"collocation","body":"acquire knowledge — 获取知识"}
+{"lemma":"acquire","kind":"collocation","body":"acquire a language — 习得一门语言"}
+{"lemma":"acquire","kind":"collocation","body":"acquire a taste for — 渐渐喜欢上……"}
+{"lemma":"acquire","kind":"collocation","body":"acquire a company — 收购一家公司"}
+{"lemma":"acquire","kind":"collocation","body":"newly acquired — 新获得的"}
+{"lemma":"acquire","kind":"confusable","body":"acquire vs require：acquire 是“获得、学到、收购”；require 是“需要、要求”，两词前缀不同、意思完全不同，极易看混。"}
+{"lemma":"acquire","kind":"learner_note","body":"acquire 偏正式，常用于“通过长期接触或学习慢慢习得语言、技能、习惯”（acquire fluency）或商业“收购资产”。阅读和写作中切忌和 require（要求、需要）或 inquire（询问）混淆。","sense_id":"gain-skill"}
+{"lemma":"twice","kind":"collocation","body":"twice a week — 每周两次"}
+{"lemma":"twice","kind":"collocation","body":"twice as much — 两倍之多"}
+{"lemma":"twice","kind":"collocation","body":"twice as big — 两倍大"}
+{"lemma":"twice","kind":"collocation","body":"think twice — 三思而后行"}
+{"lemma":"twice","kind":"collocation","body":"check twice — 检查两遍"}
+{"lemma":"twice","kind":"collocation","body":"once or twice — 一两次；偶尔"}
+{"lemma":"twice","kind":"confusable","body":"twice vs two times：日常表达“两次”或“两倍”时，twice 比 two times 更地道简洁，尤其是 twice a day、twice as large。"}
+{"lemma":"twice","kind":"learner_note","body":"表达“A 是 B 的两倍大或两倍贵”时，twice 要放在 as ... as 结构的最前面：This room is twice as big as my old dorm，不说 as twice big as。表示频率“每周两次”直接用 twice a week，不加介词 in。","sense_id":"double-amount"}

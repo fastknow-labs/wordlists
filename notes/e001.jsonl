@@ -1,0 +1,860 @@
+{"lemma":"the","kind":"collocation","body":"the rich / the young — 富人／年轻人（泛指一类人）"}
+{"lemma":"the","kind":"collocation","body":"the best / the most interesting — 最好的／最有趣的（最高级）"}
+{"lemma":"the","kind":"collocation","body":"play the piano — 弹钢琴"}
+{"lemma":"the","kind":"collocation","body":"the more ..., the better ... — 越……就越好"}
+{"lemma":"the","kind":"collocation","body":"in the morning — 在早上"}
+{"lemma":"the","kind":"collocation","body":"the same as ... — 和……一样"}
+{"lemma":"the","kind":"confusable","body":"the vs a：a 指第一次提到、任意一个；the 指双方都知道的那一个：I saw a dog. The dog was huge."}
+{"lemma":"the","kind":"confusable","body":"the vs no article：泛指一类事物用复数或不可数名词，不加 the：Cats are cute；特指才加：The cats next door are noisy。"}
+{"lemma":"the","kind":"learner_note","body":"中文没有冠词，最常见的错误是漏掉 the 或乱加 the。三餐、球类、学科前不加：have lunch, play football, study history；乐器前要加：play the violin。go to school / go to bed 表示去做该做的事，也不加 the。","sense_id":"specific-noun"}
+{"lemma":"the","kind":"learner_note","body":"独一无二的事物前加 the：the sun, the moon, the internet。但 space（太空）、nature（大自然）前不加：explore space，不说 explore the space。","sense_id":"unique-thing"}
+{"lemma":"the","kind":"learner_note","body":"the 的读音看后面词的发音：元音音素前读 /ði/（the apple, the hour），辅音音素前读 /ðə/（the university, the one-way ticket），不看首字母。"}
+{"lemma":"be","kind":"collocation","body":"be good at something — 擅长某事"}
+{"lemma":"be","kind":"collocation","body":"be interested in something — 对某事感兴趣"}
+{"lemma":"be","kind":"collocation","body":"be about to do something — 正要做某事"}
+{"lemma":"be","kind":"collocation","body":"be supposed to do something — 应该做某事；按规定要做某事"}
+{"lemma":"be","kind":"collocation","body":"there is / there are — 有（表示存在）"}
+{"lemma":"be","kind":"collocation","body":"be used to doing something — 习惯于做某事"}
+{"lemma":"be","kind":"confusable","body":"be used to doing vs used to do：be used to doing 是「习惯于做」；used to do 是「过去常常做，现在不做了」。"}
+{"lemma":"be","kind":"confusable","body":"there is vs have：某处存在某物用 there is：There is a park near here；不说 Here has a park。"}
+{"lemma":"be","kind":"learner_note","body":"中文形容词能直接作谓语（我很累），英语必须加 be：I am tired，不说 I tired。反过来，已经有实义动词就别再加 be：I like it，不说 I am like it。","sense_id":"link-state"}
+{"lemma":"be","kind":"learner_note","body":"「某地有某物」中文说「这里有……」，英语要用 there be 句型：There is a printer on the second floor，不说 Here has a printer。be 的单复数跟后面第一个名词走：There is a pen and two books。","sense_id":"exist-occur"}
+{"lemma":"be","kind":"learner_note","body":"被动语态是 be + 过去分词：The room was cleaned，常见错误是漏掉 be（The room cleaned）。know、like、want 等状态动词一般不用进行时：I know him，不说 I am knowing him。","sense_id":"progressive-passive"}
+{"lemma":"and","kind":"collocation","body":"both A and B — 既……又……；……和……都"}
+{"lemma":"and","kind":"collocation","body":"and so on — 等等"}
+{"lemma":"and","kind":"collocation","body":"more and more — 越来越多"}
+{"lemma":"and","kind":"collocation","body":"go and get something — 去拿某物"}
+{"lemma":"and","kind":"collocation","body":"and then — 然后"}
+{"lemma":"and","kind":"collocation","body":"try and do something — 尽量做某事（口语）"}
+{"lemma":"and","kind":"confusable","body":"and vs or：否定句里并列一般用 or：I don't drink tea or coffee；用 and 容易被理解成「不会两样都喝」。"}
+{"lemma":"and","kind":"learner_note","body":"三项以上并列时，and 只放在最后一项前：apples, bananas and pears，不要每项之间都加 and。中文「和」也常被硬译成 and：「我和你一起去」说 I'll go with you 更自然。","sense_id":"join-items"}
+{"lemma":"and","kind":"learner_note","body":"祈使句 + and 可以表示「这样做，就会……」：Start early and you'll finish on time。这里换成 or 意思就变成「否则」：Start early or you'll be late。","sense_id":"sequence-action"}
+{"lemma":"of","kind":"collocation","body":"a lot of — 许多；大量"}
+{"lemma":"of","kind":"collocation","body":"a cup of tea — 一杯茶"}
+{"lemma":"of","kind":"collocation","body":"one of the best — 最好的之一"}
+{"lemma":"of","kind":"collocation","body":"be afraid of something — 害怕某事物"}
+{"lemma":"of","kind":"collocation","body":"think of something — 想到；想起某事"}
+{"lemma":"of","kind":"collocation","body":"because of something — 因为某事"}
+{"lemma":"of","kind":"confusable","body":"made of vs made from：made of 看得出原材料（a desk made of wood）；made from 原料已变样（paper is made from wood）。"}
+{"lemma":"of","kind":"confusable","body":"of vs 's：人和动物的所属多用 's：my sister's room；物的组成部分多用 of：the end of the film。"}
+{"lemma":"of","kind":"learner_note","body":"中文「的」放在前面，英语 of 结构词序相反：「中国的首都」是 the capital of China，不说 China of capital。指人的所属优先用 's：Tom's laptop，比 the laptop of Tom 自然得多。","sense_id":"belonging-part"}
+{"lemma":"of","kind":"learner_note","body":"one of 后面接复数名词，谓语却跟 one 用单数：One of my classmates is from Peru，不说 One of my classmate are。","sense_id":"amount-material"}
+{"lemma":"a","kind":"collocation","body":"a few / a little — 几个；一点儿"}
+{"lemma":"a","kind":"collocation","body":"have a look — 看一看"}
+{"lemma":"a","kind":"collocation","body":"once a week — 每周一次"}
+{"lemma":"a","kind":"collocation","body":"such a + noun — 这么一个……"}
+{"lemma":"a","kind":"collocation","body":"What a ...! — 多么……啊！"}
+{"lemma":"a","kind":"collocation","body":"half an hour — 半小时"}
+{"lemma":"a","kind":"confusable","body":"a vs an：看发音不看字母：元音音素前用 an（an hour, an MBA），辅音音素前用 a（a university）。"}
+{"lemma":"a","kind":"confusable","body":"a few vs few：a few 表示「有几个」，偏肯定；few 表示「几乎没有」，偏否定：I have few friends here。"}
+{"lemma":"a","kind":"learner_note","body":"单数可数名词不能单独出现，前面要有 a、the 或 my 等：I have a car，不说 I have car。不可数名词前不加 a：advice、information、homework 要说 some advice 或 a piece of advice。","sense_id":"single-unspecified"}
+{"lemma":"a","kind":"learner_note","body":"「每周两次」直接说 twice a week，不要再加 every 或 per；价格也一样：ten pounds an hour。","sense_id":"per-unit"}
+{"lemma":"in","kind":"collocation","body":"in the morning — 在早上"}
+{"lemma":"in","kind":"collocation","body":"in English — 用英语"}
+{"lemma":"in","kind":"collocation","body":"in time — 及时"}
+{"lemma":"in","kind":"collocation","body":"in a hurry — 匆忙地"}
+{"lemma":"in","kind":"collocation","body":"in two weeks — 两周后"}
+{"lemma":"in","kind":"collocation","body":"believe in something — 相信；信任某事物"}
+{"lemma":"in","kind":"confusable","body":"in vs on vs at (time)：in 用于月、年、季节和上午下午；on 用于具体某天；at 用于钟点：at 9, on Monday, in May。"}
+{"lemma":"in","kind":"confusable","body":"in vs into：in 表示所在位置（in the room）；into 表示进入的动作：She ran into the room。"}
+{"lemma":"in","kind":"learner_note","body":"「在车上」要分交通工具：小汽车、出租车用 in（in a taxi），公交、火车、飞机用 on（on the bus）。「在街上」英式常说 in the street，美式常说 on the street。","sense_id":"inside-space"}
+{"lemma":"in","kind":"learner_note","body":"in + 一段时间用于将来，表示「……之后」：I'll be back in ten minutes，不说 after ten minutes。要强调「在……之内完成」，用 within 更清楚。","sense_id":"during-period"}
+{"lemma":"to","kind":"collocation","body":"want to do something — 想做某事"}
+{"lemma":"to","kind":"collocation","body":"listen to someone — 听某人说"}
+{"lemma":"to","kind":"collocation","body":"look forward to doing something — 期待做某事"}
+{"lemma":"to","kind":"collocation","body":"from ... to ... — 从……到……"}
+{"lemma":"to","kind":"collocation","body":"be kind to someone — 对某人友善"}
+{"lemma":"to","kind":"collocation","body":"talk to someone — 和某人说话"}
+{"lemma":"to","kind":"confusable","body":"to vs for：give、send、show something to someone 强调传给谁；buy、make、cook something for someone 强调为谁。"}
+{"lemma":"to","kind":"confusable","body":"to vs too vs two：三个词同音：to 是介词或不定式标记，too 是「太；也」，two 是数字二。"}
+{"lemma":"to","kind":"learner_note","body":"home、here、there、abroad、downtown 前不加 to：go home, go abroad，不说 go to home。","sense_id":"toward-place"}
+{"lemma":"to","kind":"learner_note","body":"explain、describe、introduce 不能直接接人再接事：explain the rule to me，不说 explain me the rule；introduce my friend to you。","sense_id":"recipient-target"}
+{"lemma":"to","kind":"learner_note","body":"look forward to、be used to、object to 里的 to 是介词，后面接 -ing：I look forward to meeting you，不说 to meet you。","sense_id":"infinitive-marker"}
+{"lemma":"have","kind":"collocation","body":"have breakfast — 吃早饭"}
+{"lemma":"have","kind":"collocation","body":"have a good time — 玩得开心"}
+{"lemma":"have","kind":"collocation","body":"have to do something — 不得不做某事"}
+{"lemma":"have","kind":"collocation","body":"have a shower — 洗澡"}
+{"lemma":"have","kind":"collocation","body":"have something done — 请人做某事；让某事被做"}
+{"lemma":"have","kind":"collocation","body":"have a question — 有个问题"}
+{"lemma":"have","kind":"confusable","body":"have vs there is：表示某处存在用 there is：There is a lab here；have 表示拥有：The lab has three printers。"}
+{"lemma":"have","kind":"confusable","body":"have to vs must：must 多表示说话人自己认为必须；have to 多表示外部规定或客观需要。"}
+{"lemma":"have","kind":"learner_note","body":"年龄不能用 have：I am twenty，不说 I have twenty years。第三人称单数用 has：She has a car，不说 She have a car。","sense_id":"own-possess"}
+{"lemma":"have","kind":"learner_note","body":"have 表示「吃、进行」时是动作，可以用进行时：We're having dinner；表示「拥有」时一般不用进行时：I have a laptop，不说 I'm having a laptop。","sense_id":"eat-experience"}
+{"lemma":"have","kind":"learner_note","body":"现在完成时不能和 yesterday、last week、two days ago 这类明确的过去时间连用：I finished it yesterday，不说 I have finished it yesterday。","sense_id":"perfect-auxiliary"}
+{"lemma":"it","kind":"collocation","body":"It is + adjective + to do something — 做某事是……的"}
+{"lemma":"it","kind":"collocation","body":"It takes someone + time + to do something — 某人花多长时间做某事"}
+{"lemma":"it","kind":"collocation","body":"It seems that ... — 似乎……；看起来……"}
+{"lemma":"it","kind":"collocation","body":"make it — 成功做到；及时赶到"}
+{"lemma":"it","kind":"collocation","body":"find it hard to do something — 觉得做某事很难"}
+{"lemma":"it","kind":"confusable","body":"its vs it's：its 是「它的」（its color）；it's 是 it is 或 it has 的缩写，写作时最容易混。"}
+{"lemma":"it","kind":"confusable","body":"it vs there：表示「有」用 there is：There is a problem；It is a problem 是「这是个问题」。"}
+{"lemma":"it","kind":"learner_note","body":"名词作主语后不要再用 it 重复一遍：My phone, it broke 是中式说法，直接说 My phone broke。","sense_id":"refer-object"}
+{"lemma":"it","kind":"learner_note","body":"中文「下雨了」「离这儿很远」没有主语，英语必须补上 it：It's raining. It's far from here。不说 Is raining 或 Raining now。","sense_id":"dummy-subject"}
+{"lemma":"he","kind":"collocation","body":"he and I — 他和我"}
+{"lemma":"he","kind":"collocation","body":"he says that ... — 他说……"}
+{"lemma":"he","kind":"collocation","body":"he himself — 他本人；他自己"}
+{"lemma":"he","kind":"confusable","body":"he vs she：中文「他」「她」读音相同，口语里常把女生说成 he；说到女性必须用 she。"}
+{"lemma":"he","kind":"confusable","body":"he vs him vs his：he 作主语；him 作宾语（I met him）；his 表示「他的」（his bike）。"}
+{"lemma":"he","kind":"learner_note","body":"中文「他／她」同音，语速一快就容易把女性说成 he，也会连带把 her 说成 his。说话前先想清楚对方性别，写完再检查 he/she、his/her 是否一致。性别不明的人，现代英语多用 they 而不是 he。","sense_id":"male-subject"}
+{"lemma":"i","kind":"collocation","body":"I think ... — 我认为……"}
+{"lemma":"i","kind":"collocation","body":"I mean ... — 我的意思是……"}
+{"lemma":"i","kind":"collocation","body":"I'm sorry — 对不起；抱歉"}
+{"lemma":"i","kind":"collocation","body":"I'd like to ... — 我想要……（礼貌）"}
+{"lemma":"i","kind":"collocation","body":"my friend and I — 我和我的朋友"}
+{"lemma":"i","kind":"confusable","body":"I vs me：I 作主语（I saw her）；me 作宾语或放在介词后（She saw me / between you and me）。"}
+{"lemma":"i","kind":"confusable","body":"I vs my：I 是代词「我」；my 是限定词「我的」，后面必须跟名词：my book。"}
+{"lemma":"i","kind":"learner_note","body":"I 在句中任何位置都要大写，哪怕在句中间：Yesterday I left early。和别人并列时，英语习惯把自己放在后面：说 my friend and I，不说 I and my friend。","sense_id":"speaker-subject"}
+{"lemma":"for","kind":"collocation","body":"wait for someone — 等某人"}
+{"lemma":"for","kind":"collocation","body":"look for something — 寻找某物"}
+{"lemma":"for","kind":"collocation","body":"for example — 例如"}
+{"lemma":"for","kind":"collocation","body":"thank someone for something — 因某事感谢某人"}
+{"lemma":"for","kind":"collocation","body":"be good for someone — 对某人有好处"}
+{"lemma":"for","kind":"collocation","body":"for a while — 一会儿；一段时间"}
+{"lemma":"for","kind":"confusable","body":"for vs since：for 接一段时间（for three years）；since 接起点（since 2022），两者都常和完成时连用。"}
+{"lemma":"for","kind":"confusable","body":"for vs during：for 说持续多久（for two hours）；during 说在哪段时间里发生（during the break）。"}
+{"lemma":"for","kind":"learner_note","body":"表示「为了做某事」要用 to do，不用 for doing：I came here to study，不说 I came here for studying。for 后面接名词才行：I came here for a meeting。","sense_id":"intended-recipient"}
+{"lemma":"for","kind":"learner_note","body":"for 后面接时间段，since 后面接时间点：I have lived here for two years，不说 since two years。","sense_id":"time-length"}
+{"lemma":"for","kind":"learner_note","body":"「花多少钱买」说 buy it for ten pounds 或 pay ten pounds for it，不说 buy it with ten pounds。","sense_id":"price-exchange"}
+{"lemma":"that","kind":"collocation","body":"so ... that ... — 如此……以至于……"}
+{"lemma":"that","kind":"collocation","body":"the fact that ... — ……这一事实"}
+{"lemma":"that","kind":"collocation","body":"that is (to say) — 也就是说"}
+{"lemma":"that","kind":"collocation","body":"like that — 像那样"}
+{"lemma":"that","kind":"collocation","body":"That's why ... — 那就是……的原因"}
+{"lemma":"that","kind":"collocation","body":"make sure that ... — 确保……"}
+{"lemma":"that","kind":"confusable","body":"that vs which：限制性定语从句两者都可指物；非限制性（有逗号）只能用 which：My laptop, which is old, still works。"}
+{"lemma":"that","kind":"confusable","body":"that vs this：this 指近处或接下来要说的事；that 指远处或刚说过的事：That's a good idea（回应对方）。"}
+{"lemma":"that","kind":"learner_note","body":"that 后面接单数名词，复数要换成 those：those books，不说 that books。","sense_id":"distant-determiner"}
+{"lemma":"that","kind":"learner_note","body":"回应对方刚说的话用 that，不用 this：A: I failed my driving test. B: That's too bad。","sense_id":"distant-pronoun"}
+{"lemma":"that","kind":"learner_note","body":"宾语从句的 that 口语里常省：I think (that) she's right。中文「我觉得他不会来」英语更习惯把否定放前面：I don't think he will come。","sense_id":"clause-conjunction"}
+{"lemma":"not","kind":"collocation","body":"not ... at all — 一点也不"}
+{"lemma":"not","kind":"collocation","body":"not only ... but also ... — 不但……而且……"}
+{"lemma":"not","kind":"collocation","body":"not yet — 还没有"}
+{"lemma":"not","kind":"collocation","body":"not as ... as ... — 不如……那样……"}
+{"lemma":"not","kind":"collocation","body":"I hope not — 但愿不会"}
+{"lemma":"not","kind":"collocation","body":"whether or not — 是否；不管是不是"}
+{"lemma":"not","kind":"confusable","body":"not vs no：not 否定动词、形容词（I'm not ready）；no 用在名词前（I have no money），也可单独回答。"}
+{"lemma":"not","kind":"learner_note","body":"回答否定疑问句要按事实答：Aren't you hungry? 不饿说 No, I'm not，饿了说 Yes, I am。中国学生常照中文「对，我不饿」答成 Yes。","sense_id":"negate-statement"}
+{"lemma":"not","kind":"learner_note","body":"All the students are not here 容易被理解成「并非所有人都在」。要表达「一个都不在」，说 None of the students are here。"}
+{"lemma":"you","kind":"collocation","body":"you know — 你知道（口语填充）"}
+{"lemma":"you","kind":"collocation","body":"you guys — 你们（口语）"}
+{"lemma":"you","kind":"collocation","body":"thank you — 谢谢你"}
+{"lemma":"you","kind":"collocation","body":"see you — 回头见"}
+{"lemma":"you","kind":"collocation","body":"you'd better do something — 你最好做某事"}
+{"lemma":"you","kind":"confusable","body":"your vs you're：your 是「你的」；you're 是 you are 的缩写：You're late。两者同音，写作时容易混。"}
+{"lemma":"you","kind":"learner_note","body":"you 单复数同形，要强调「你们」时口语可说 you guys 或 you all。无论指几个人，谓语都用 are/were：You were late，不说 You was late。","sense_id":"direct-listener"}
+{"lemma":"you","kind":"learner_note","body":"泛指「人们」时口语用 you 很自然：You can't park here after six。写学术论文时少用这种 you，可改成 people 或被动语态。","sense_id":"people-general"}
+{"lemma":"with","kind":"collocation","body":"agree with someone — 同意某人的看法"}
+{"lemma":"with","kind":"collocation","body":"be angry with someone — 生某人的气"}
+{"lemma":"with","kind":"collocation","body":"deal with something — 处理某事"}
+{"lemma":"with","kind":"collocation","body":"help someone with something — 帮某人做某事"}
+{"lemma":"with","kind":"collocation","body":"with the help of someone — 在某人的帮助下"}
+{"lemma":"with","kind":"collocation","body":"be satisfied with something — 对某事满意"}
+{"lemma":"with","kind":"confusable","body":"with vs by：with 后接具体工具（cut it with a knife）；by 接方式或交通（by email, by bus），一般不加冠词。"}
+{"lemma":"with","kind":"learner_note","body":"中文「和某人……」容易让人多加 with：marry someone、contact someone、meet someone 都直接接人，不说 marry with someone。","sense_id":"accompanied-by"}
+{"lemma":"with","kind":"learner_note","body":"「长头发的女孩」英语把特征放在后面：a girl with long hair，不说 a long hair girl。","sense_id":"having-feature"}
+{"lemma":"on","kind":"collocation","body":"on Monday — 在星期一"}
+{"lemma":"on","kind":"collocation","body":"on the bus — 在公交车上"}
+{"lemma":"on","kind":"collocation","body":"on time — 准时"}
+{"lemma":"on","kind":"collocation","body":"turn on something — 打开（电器）"}
+{"lemma":"on","kind":"collocation","body":"on the phone — 在打电话"}
+{"lemma":"on","kind":"collocation","body":"depend on something — 取决于某事"}
+{"lemma":"on","kind":"confusable","body":"on time vs in time：on time 是「准时，按时刻表」；in time 是「及时，没有太晚」：We got there just in time。"}
+{"lemma":"on","kind":"confusable","body":"on vs in (vehicles)：公交、火车、飞机、轮船用 on（on the train）；小汽车、出租车用 in（in a taxi）。"}
+{"lemma":"on","kind":"learner_note","body":"「墙上的画」是 on the wall；「树上的苹果」长在表面用 on the tree，「树上的鸟」藏在枝叶里常说 in the tree。","sense_id":"touching-surface"}
+{"lemma":"on","kind":"learner_note","body":"具体某天的上午下午用 on：on Friday morning，不说 in Friday morning。前面有 this、next、last、every 时不加介词：next Monday，不说 on next Monday。","sense_id":"specific-day"}
+{"lemma":"do","kind":"collocation","body":"do homework — 做作业"}
+{"lemma":"do","kind":"collocation","body":"do the dishes — 洗碗"}
+{"lemma":"do","kind":"collocation","body":"do someone a favor — 帮某人一个忙"}
+{"lemma":"do","kind":"collocation","body":"do your best — 尽力"}
+{"lemma":"do","kind":"collocation","body":"do research — 做研究"}
+{"lemma":"do","kind":"collocation","body":"do the shopping — 采购；买东西"}
+{"lemma":"do","kind":"confusable","body":"do vs make：do 多指做事、完成任务（do homework）；make 多指制作或产生结果（make a cake, make a mistake）。"}
+{"lemma":"do","kind":"learner_note","body":"中文都说「做」，但 make a decision、make a mistake、make friends 不能用 do。家务多用 do the + 名词：do the laundry, do the cleaning。","sense_id":"perform-task"}
+{"lemma":"do","kind":"learner_note","body":"用了 does 或 did，后面的动词要还原：Does she live here?，不说 Does she lives here；Did you see it?，不说 Did you saw it。","sense_id":"question-negative"}
+{"lemma":"they","kind":"collocation","body":"they say that ... — 据说；人们都说"}
+{"lemma":"they","kind":"collocation","body":"they all ... — 他们都……"}
+{"lemma":"they","kind":"collocation","body":"they both ... — 他们俩都……"}
+{"lemma":"they","kind":"confusable","body":"they're vs their vs there：三者同音：they're 是 they are；their 是「他们的」；there 是「那里」或用于 there is。"}
+{"lemma":"they","kind":"confusable","body":"they vs them：they 作主语（They called me）；them 作宾语或在介词后（I called them）。"}
+{"lemma":"they","kind":"learner_note","body":"they 作主语，作宾语要换成 them：I called them，不说 I called they。所有格是 their：their flat。","sense_id":"plural-subject"}
+{"lemma":"they","kind":"learner_note","body":"指一个不知道性别的人，现代英语常用 they，动词仍用复数：Someone left their phone; they are probably looking for it。不必每次都写 he or she。","sense_id":"unspecified-person"}
+{"lemma":"say","kind":"collocation","body":"say hello to someone — 向某人问好"}
+{"lemma":"say","kind":"collocation","body":"say sorry — 道歉"}
+{"lemma":"say","kind":"collocation","body":"say goodbye — 道别"}
+{"lemma":"say","kind":"collocation","body":"say something to someone — 对某人说某事"}
+{"lemma":"say","kind":"collocation","body":"It is said that ... — 据说……"}
+{"lemma":"say","kind":"confusable","body":"say vs tell：say 接说的内容（say something to someone）；tell 后直接接人（tell someone something）：tell me，不说 say me。"}
+{"lemma":"say","kind":"confusable","body":"say vs speak vs talk：speak 接语言或强调发声（speak English）；talk 强调交谈（talk to someone）；say 接具体的话。"}
+{"lemma":"say","kind":"learner_note","body":"say 后面不能直接接人：He said to me that...，不说 He said me that...。转述时时态常后移：She said she was tired。","sense_id":"speak-words"}
+{"lemma":"say","kind":"learner_note","body":"「上面写着」直接用 say：The sign says No parking，不说 The sign writes。","sense_id":"show-text"}
+{"lemma":"by","kind":"collocation","body":"by bus — 乘公交"}
+{"lemma":"by","kind":"collocation","body":"by email — 通过电子邮件"}
+{"lemma":"by","kind":"collocation","body":"by hand — 手工；亲手"}
+{"lemma":"by","kind":"collocation","body":"by mistake — 不小心；弄错"}
+{"lemma":"by","kind":"collocation","body":"written by someone — 由某人写的"}
+{"lemma":"by","kind":"confusable","body":"by vs until：by 表示「最迟在……之前完成」（finish by Friday）；until 表示「一直持续到」（stay until Friday）。"}
+{"lemma":"by","kind":"learner_note","body":"by + 交通工具时中间不加冠词或物主代词：by bus, by car；一旦加了就换介词：on the bus, in my car。步行规范说法是 on foot。","sense_id":"method-means"}
+{"lemma":"by","kind":"learner_note","body":"by Monday 是「最迟周一」，周一前任何时候交都行，不是「到周一才交」。by the time 引导的从句用一般时，主句常用完成时：By the time I arrived, the class had started。","sense_id":"before-deadline"}
+{"lemma":"this","kind":"collocation","body":"this morning — 今天早上"}
+{"lemma":"this","kind":"collocation","body":"this week — 本周"}
+{"lemma":"this","kind":"collocation","body":"like this — 像这样"}
+{"lemma":"this","kind":"collocation","body":"This is ... speaking. — 我是……（打电话）"}
+{"lemma":"this","kind":"collocation","body":"this time — 这次"}
+{"lemma":"this","kind":"collocation","body":"this one — 这个"}
+{"lemma":"this","kind":"confusable","body":"this vs it：this 有指示作用，强调眼前这一个；it 只是代替前面提过的东西：This is my bike. It's new。"}
+{"lemma":"this","kind":"learner_note","body":"this morning、this week、this year 前面不加介词：I saw him this morning，不说 in this morning。复数要用 these：these shoes。","sense_id":"nearby-determiner"}
+{"lemma":"this","kind":"learner_note","body":"介绍别人和打电话时用 this，不用 he/she 或 I：This is my roommate, Leo；电话里说 Hi, this is Wang，不说 I am Wang。","sense_id":"nearby-pronoun"}
+{"lemma":"she","kind":"collocation","body":"she and her friends — 她和她的朋友们"}
+{"lemma":"she","kind":"collocation","body":"she says that ... — 她说……"}
+{"lemma":"she","kind":"collocation","body":"she herself — 她本人；她自己"}
+{"lemma":"she","kind":"confusable","body":"she vs her：she 作主语（She called）；her 作宾语或表示「她的」（I called her / her phone）。"}
+{"lemma":"she","kind":"confusable","body":"she vs he：中文「她」「他」读音相同，口语里常顺嘴把女生说成 he；说到女性必须用 she。"}
+{"lemma":"she","kind":"learner_note","body":"用了 she 之后，所有格要跟着用 her，不要说成 his：She lost her keys。中文「他／她」同音，语速快时最容易错。船、国家在旧式文体里可用 she 指代，现在一般用 it。","sense_id":"female-subject"}
+{"lemma":"at","kind":"collocation","body":"at home — 在家"}
+{"lemma":"at","kind":"collocation","body":"at night — 在夜里"}
+{"lemma":"at","kind":"collocation","body":"be good at something — 擅长某事"}
+{"lemma":"at","kind":"collocation","body":"look at something — 看某物"}
+{"lemma":"at","kind":"collocation","body":"at least — 至少"}
+{"lemma":"at","kind":"collocation","body":"at the weekend — 在周末（英式）"}
+{"lemma":"at","kind":"confusable","body":"at vs in (place)：at 把地点看成一个点（at the station, at the door）；in 强调在内部或大范围里（in London）。"}
+{"lemma":"at","kind":"confusable","body":"at night vs in the evening：night 前用 at（at night），但 morning、afternoon、evening 前用 in：in the evening。"}
+{"lemma":"at","kind":"learner_note","body":"arrive 后面不能接 to：大城市和国家用 arrive in（arrive in Beijing），建筑物或具体地点用 arrive at（arrive at the airport）。","sense_id":"exact-place"}
+{"lemma":"at","kind":"learner_note","body":"at 用于钟点和节日时刻：at noon, at midnight, at Christmas；但具体日期用 on（on 5 May）。「周末」英式说 at the weekend，美式说 on the weekend。","sense_id":"exact-time"}
+{"lemma":"but","kind":"collocation","body":"not ... but ... — 不是……而是……"}
+{"lemma":"but","kind":"collocation","body":"not only ... but also ... — 不但……而且……"}
+{"lemma":"but","kind":"collocation","body":"nothing but ... — 只有；仅仅"}
+{"lemma":"but","kind":"collocation","body":"anything but ... — 根本不；绝不"}
+{"lemma":"but","kind":"collocation","body":"all but ... — 几乎"}
+{"lemma":"but","kind":"confusable","body":"but vs however：but 是连词，直接连接两个分句；however 是副词，常放句首加逗号：However, it was too late。"}
+{"lemma":"but","kind":"confusable","body":"but vs except：but 表示「除了」多用在 all、every、nobody 等词后；except 用法更广，还能放句首。"}
+{"lemma":"but","kind":"learner_note","body":"中文「虽然……但是」成对出现，英语 although 和 but 只能用一个：Although it rained, we went out，不说 Although it rained, but we went out。","sense_id":"show-contrast"}
+{"lemma":"but","kind":"learner_note","body":"but 表示「除了」时后面代词用宾格：everyone but me。也能接动词原形：I had no choice but to wait。","sense_id":"except-for"}
+{"lemma":"we","kind":"collocation","body":"we all — 我们大家"}
+{"lemma":"we","kind":"collocation","body":"we both — 我们俩"}
+{"lemma":"we","kind":"collocation","body":"Shall we ...? — 我们……好吗？"}
+{"lemma":"we","kind":"collocation","body":"we'd better ... — 我们最好……"}
+{"lemma":"we","kind":"collocation","body":"we international students — 我们这些留学生"}
+{"lemma":"we","kind":"confusable","body":"we vs us：we 作主语（We won）；us 作宾语或放在介词后（Join us / for us）。"}
+{"lemma":"we","kind":"learner_note","body":"中文「我们」主宾同形，学生常写 The teacher asked we to stay，宾语位置要用 us：asked us to stay。Let's 里已经含有 us，不要写成 Let we go。","sense_id":"speaker-group"}
+{"lemma":"his","kind":"collocation","body":"his own — 他自己的"}
+{"lemma":"his","kind":"collocation","body":"on his own — 他独自；他自己"}
+{"lemma":"his","kind":"collocation","body":"a friend of his — 他的一个朋友"}
+{"lemma":"his","kind":"collocation","body":"his and hers — 他和她各自的（成对物品）"}
+{"lemma":"his","kind":"confusable","body":"his vs he's：his 是「他的」；he's 是 he is 或 he has 的缩写：He's late for his class。"}
+{"lemma":"his","kind":"confusable","body":"his vs her：按物主的性别选，和后面名词无关：Tom's mother 是 his mother，不是 her mother。"}
+{"lemma":"his","kind":"learner_note","body":"中文口语里「他」「她」同音，学生说英语时常把 he/she、his/her 混用，明明在说女同学却用 his phone。开口前先确认指的是男是女，再选 his 或 her。","sense_id":"male-determiner"}
+{"lemma":"his","kind":"learner_note","body":"表示「他的一个朋友」要用 a friend of his，不说 a friend of him，也不能把 his 和冠词连用写成 a his friend。his 单独使用时后面不再加名词：The black cable is his。","sense_id":"male-pronoun"}
+{"lemma":"from","kind":"collocation","body":"from ... to ... — 从……到……"}
+{"lemma":"from","kind":"collocation","body":"be from somewhere — 来自某地"}
+{"lemma":"from","kind":"collocation","body":"hear from someone — 收到某人的消息"}
+{"lemma":"from","kind":"collocation","body":"be made from something — 由……制成（原料已变样）"}
+{"lemma":"from","kind":"collocation","body":"be different from — 与……不同"}
+{"lemma":"from","kind":"collocation","body":"stop someone from doing something — 阻止某人做某事"}
+{"lemma":"from","kind":"confusable","body":"made from vs made of：made of 看得出原材料（a desk made of wood）；made from 原料已经变样（Paper is made from wood）。"}
+{"lemma":"from","kind":"confusable","body":"from vs since：from 只标起点，常配 to/until；since 配完成时，表示从那时一直到现在：I have lived here since May。"}
+{"lemma":"from","kind":"learner_note","body":"学生常写 I have studied here from 2023。和现在完成时连用表示「从那时到现在」要用 since：since 2023。from 通常成对出现：from Monday to Friday。","sense_id":"starting-point"}
+{"lemma":"from","kind":"learner_note","body":"「我来自上海」说 I'm from Shanghai 或 I come from Shanghai，不要写 I am come from，也别用 I came from Shanghai，过去时听起来像「我刚从上海过来」。","sense_id":"origin-source"}
+{"lemma":"which","kind":"collocation","body":"which one — 哪一个"}
+{"lemma":"which","kind":"collocation","body":"which of you — 你们当中哪一位"}
+{"lemma":"which","kind":"collocation","body":"which way — 哪条路；哪个方向"}
+{"lemma":"which","kind":"collocation","body":"..., which is why ... — ……，这就是为什么……"}
+{"lemma":"which","kind":"collocation","body":"in which — 在其中（介词加关系代词）"}
+{"lemma":"which","kind":"confusable","body":"which vs what：which 在有限的几个里挑（Which bus, 7 or 12?）；what 范围开放（What do you study?）。"}
+{"lemma":"which","kind":"confusable","body":"which vs that：逗号后的非限制性从句只能用 which，不能用 that；限制性从句两者都行，美式英语更常用 that。"}
+{"lemma":"which","kind":"learner_note","body":"which 在疑问句里作主语时，不用助动词 do：Which bus goes to the airport?，不说 Which bus does go to the airport?。问宾语时才需要 do：Which bus do you take?","sense_id":"ask-selection"}
+{"lemma":"which","kind":"learner_note","body":"学生常写 the book which I bought it。which 在从句里已经代替了宾语，后面不能再加 it：the book which I bought。另外 which 只指物，指人要用 who。","sense_id":"relative-thing"}
+{"lemma":"or","kind":"collocation","body":"either ... or ... — 要么……要么……"}
+{"lemma":"or","kind":"collocation","body":"or so — 左右；大约"}
+{"lemma":"or","kind":"collocation","body":"or else — 否则；要不然"}
+{"lemma":"or","kind":"collocation","body":"whether or not — 无论是否"}
+{"lemma":"or","kind":"collocation","body":"sooner or later — 迟早"}
+{"lemma":"or","kind":"collocation","body":"more or less — 差不多；大体上"}
+{"lemma":"or","kind":"confusable","body":"or vs and：否定句里列举要用 or：I don't drink tea or coffee。用 and 可能被理解成「不是两样都喝」。"}
+{"lemma":"or","kind":"learner_note","body":"中文「还是」「或者」都对应 or。选择疑问句要在 or 前升调、最后一项降调：Tea（升）or coffee（降）？如果全句一路升调，对方会以为你在问要不要喝点东西，只回答 yes 或 no。","sense_id":"give-alternative"}
+{"lemma":"or","kind":"learner_note","body":"祈使句加 or 表示「否则」，后半句通常用将来时：Hurry up, or you'll be late，不写 or you are late。意思等于 If you don't hurry, you'll be late。","sense_id":"warn-result"}
+{"lemma":"will","kind":"collocation","body":"will be able to do something — 将能够做某事"}
+{"lemma":"will","kind":"collocation","body":"will have done — 到时将已完成"}
+{"lemma":"will","kind":"collocation","body":"Will you ...? — 你能……吗？（请求）"}
+{"lemma":"will","kind":"collocation","body":"against someone's will — 违背某人的意愿"}
+{"lemma":"will","kind":"collocation","body":"the will to win — 求胜的意志"}
+{"lemma":"will","kind":"collocation","body":"make a will — 立遗嘱"}
+{"lemma":"will","kind":"confusable","body":"will vs be going to：已有计划或迹象用 be going to（It's going to rain）；说话时临时决定用 will（I'll get it）。"}
+{"lemma":"will","kind":"confusable","body":"will vs would：will 说现实中的将来；would 用于假设、委婉请求或过去看将来：He said he would come。"}
+{"lemma":"will","kind":"learner_note","body":"时间和条件状语从句里不用 will，用一般现在时表将来：If it rains tomorrow, we'll stay in，不说 If it will rain。中文有「明天」提示将来，学生容易在 if/when 后面也加 will。","sense_id":"future-action"}
+{"lemma":"will","kind":"learner_note","body":"Will you...? 语气比较直接，对熟人可以用；向老师、店员或陌生人提请求，用 Would you...? 或 Could you...? 更礼貌。","sense_id":"willingness-request"}
+{"lemma":"will","kind":"learner_note","body":"名词 will 表「意志」时常带形容词：a strong will、free will；表「遗嘱」时可数：make a will。不要和形容词 willing（愿意的）混用：I'm willing to help，不说 I'm will to help。","sense_id":"firm-determination"}
+{"lemma":"as","kind":"collocation","body":"as ... as — 和……一样"}
+{"lemma":"as","kind":"collocation","body":"as soon as — 一……就……"}
+{"lemma":"as","kind":"collocation","body":"as well as — 以及；还有"}
+{"lemma":"as","kind":"collocation","body":"such as — 例如"}
+{"lemma":"as","kind":"collocation","body":"as long as — 只要"}
+{"lemma":"as","kind":"collocation","body":"work as a tutor — 做家教；担任辅导老师"}
+{"lemma":"as","kind":"confusable","body":"as vs like：as 表示真实身份（work as a nurse，就是护士）；like 表示「像」（work like a horse，并不是马）。"}
+{"lemma":"as","kind":"confusable","body":"as vs when：as 强调两件事同时展开或逐渐变化（As it got dark, ...）；when 侧重某个时间点（When I arrived, ...）。"}
+{"lemma":"as","kind":"learner_note","body":"学生常写 As a student, the library is very useful。as 短语的逻辑主语必须就是主句主语，否则成了「图书馆作为学生」。改为 As a student, I find the library very useful。","sense_id":"in-role-of"}
+{"lemma":"as","kind":"learner_note","body":"as 表原因语气较弱，多用于对方已知的原因，常放句首。写作中要突出原因时用 because，因为 as 还有「当……时」的意思，容易让读者误解。","sense_id":"because-reason"}
+{"lemma":"what","kind":"collocation","body":"What about ...? — ……怎么样？"}
+{"lemma":"what","kind":"collocation","body":"what kind of — 什么样的；哪种"}
+{"lemma":"what","kind":"collocation","body":"What time ...? — 几点……？"}
+{"lemma":"what","kind":"collocation","body":"what to do — 该做什么"}
+{"lemma":"what","kind":"collocation","body":"What's wrong? — 怎么了？"}
+{"lemma":"what","kind":"collocation","body":"what's more — 而且；更重要的是"}
+{"lemma":"what","kind":"confusable","body":"what vs that：what 在从句里自己充当成分，相当于 the thing that：What he said is true；that 不作成分：I know that he's right。"}
+{"lemma":"what","kind":"learner_note","body":"中文语序「你叫什么名字」容易直译成 You are called what?。英语疑问词要放句首并倒装：What is your name?。但放进间接问句后不倒装：Tell me what your name is。","sense_id":"ask-information"}
+{"lemma":"what","kind":"learner_note","body":"what 本身就是「所……的东西」，不要写 the thing what，要么用 the thing that，要么只用 what。它已作从句宾语，后面不能再加 it：what he said，不说 what he said it。","sense_id":"thing-that"}
+{"lemma":"would","kind":"collocation","body":"would like to do something — 想要做某事"}
+{"lemma":"would","kind":"collocation","body":"Would you like ...? — 你想要……吗？"}
+{"lemma":"would","kind":"collocation","body":"would rather do something — 宁愿做某事"}
+{"lemma":"would","kind":"collocation","body":"Would you mind doing ...? — 你介意……吗？"}
+{"lemma":"would","kind":"collocation","body":"If I were you, I would ... — 如果我是你，我会……"}
+{"lemma":"would","kind":"collocation","body":"would have done — 本来会做（但没做）"}
+{"lemma":"would","kind":"confusable","body":"would rather vs had better：would rather 是「宁愿」，表个人偏好；had better 是「最好」，带劝告或警告。两者后面都接动词原形。"}
+{"lemma":"would","kind":"learner_note","body":"Would you mind...? 后面接动名词：Would you mind opening the window?。字面问的是「你介意吗」，同意帮忙要回答 No, not at all 或 Of course not；学生常答 Yes，反而表示「介意」。","sense_id":"polite-request"}
+{"lemma":"would","kind":"learner_note","body":"虚拟条件句里 would 放在主句，不放进 if 从句：If I had a car, I would drive，不说 If I would have a car。从句里的 be 动词在正式写作中用 were：If I were you。","sense_id":"imagined-outcome"}
+{"lemma":"can","kind":"collocation","body":"can't wait to do something — 迫不及待要做某事"}
+{"lemma":"can","kind":"collocation","body":"can't help doing something — 忍不住做某事"}
+{"lemma":"can","kind":"collocation","body":"can afford something — 买得起某物"}
+{"lemma":"can","kind":"collocation","body":"as soon as you can — 尽快"}
+{"lemma":"can","kind":"collocation","body":"a can of cola — 一罐可乐"}
+{"lemma":"can","kind":"collocation","body":"can opener — 开罐器"}
+{"lemma":"can","kind":"confusable","body":"can vs could：could 是 can 的过去式，也用于更委婉的请求：Could you help me?；过去某一次成功做成某事常用 was able to。"}
+{"lemma":"can","kind":"confusable","body":"can vs may：两者都能表示允许。口语问许可多用 can；对老师或在正式场合用 may 或 could 更得体。"}
+{"lemma":"can","kind":"learner_note","body":"can 后接动词原形，没有 to，也不加第三人称 -s：He can cook，不说 He can to cook 或 He cans cook。将来的能力要说 will be able to，不能写 will can。","sense_id":"ability-skill"}
+{"lemma":"can","kind":"learner_note","body":"饮料「易拉罐」英美都说 can：a can of cola。装食品的罐头，美式说 can，英式常说 tin：a tin of beans。在英国超市找罐头，看 tinned 标签。","sense_id":"metal-container"}
+{"lemma":"go","kind":"collocation","body":"go to school — 上学"}
+{"lemma":"go","kind":"collocation","body":"go home — 回家"}
+{"lemma":"go","kind":"collocation","body":"go shopping — 去购物"}
+{"lemma":"go","kind":"collocation","body":"go for a walk — 去散步"}
+{"lemma":"go","kind":"collocation","body":"go on holiday — 去度假"}
+{"lemma":"go","kind":"collocation","body":"go wrong — 出问题；出差错"}
+{"lemma":"go","kind":"confusable","body":"go vs come：go 是离开说话人去别处；come 是朝说话人或听话人方向来。有人敲门，回应 I'm coming，不说 I'm going。"}
+{"lemma":"go","kind":"confusable","body":"have been to vs have gone to：have been to 是「去过」（人已回来）；have gone to 是「去了」（人现在不在这里）：She has gone to Paris。"}
+{"lemma":"go","kind":"learner_note","body":"home、there、abroad、downtown 是副词，前面不加 to：go home，不说 go to home。去做某项活动用 go + doing：go swimming、go shopping，不说 go to shopping。","sense_id":"move"}
+{"lemma":"their","kind":"collocation","body":"their own — 他们自己的"}
+{"lemma":"their","kind":"collocation","body":"on their own — 他们独自"}
+{"lemma":"their","kind":"collocation","body":"in their twenties — 他们二十多岁时"}
+{"lemma":"their","kind":"collocation","body":"everyone has their own ... — 每个人都有自己的……"}
+{"lemma":"their","kind":"confusable","body":"their vs there vs they're：三者同音：their 他们的；there 那里、有；they're = they are：They're leaving their bags there。"}
+{"lemma":"their","kind":"learner_note","body":"现代英语常用 their 指一个性别不明的人：Each student should bring their ID。考试作文这样写完全可以，不必每次都写 his or her。","sense_id":"plural-possessive"}
+{"lemma":"there","kind":"collocation","body":"there is / there are — 有（某处存在）"}
+{"lemma":"there","kind":"collocation","body":"over there — 在那边"}
+{"lemma":"there","kind":"collocation","body":"get there — 到那里"}
+{"lemma":"there","kind":"collocation","body":"there seems to be — 似乎有"}
+{"lemma":"there","kind":"collocation","body":"There you go. — 给你；你看吧"}
+{"lemma":"there","kind":"collocation","body":"out there — 在外面；外面的世界"}
+{"lemma":"there","kind":"confusable","body":"there is vs have：表示某处存在用 there is（There is a bank near here）；have 表示拥有（I have a bank card）。"}
+{"lemma":"there","kind":"learner_note","body":"there 是副词，前面不加 to 或 at：go there、live there，不说 go to there。","sense_id":"at-that-place"}
+{"lemma":"there","kind":"learner_note","body":"「这里有一家超市」常被直译成 Here has a supermarket，应说 There is a supermarket here。be 动词的单复数看紧跟其后的第一个名词：There is a pen and two books on the desk。","sense_id":"introduce-existence"}
+{"lemma":"who","kind":"collocation","body":"Who knows? — 谁知道呢"}
+{"lemma":"who","kind":"collocation","body":"who else — 还有谁"}
+{"lemma":"who","kind":"collocation","body":"those who — 那些……的人"}
+{"lemma":"who","kind":"collocation","body":"someone who — 一个……的人"}
+{"lemma":"who","kind":"collocation","body":"Who is it? — 是谁呀？（回应敲门）"}
+{"lemma":"who","kind":"confusable","body":"who vs whom：whom 是宾格，多见于正式书面语或介词后（to whom）；日常口语作宾语时也常直接用 who。"}
+{"lemma":"who","kind":"confusable","body":"who's vs whose：who's = who is 或 who has；whose 是「谁的」：Whose bag is this? Who's coming?"}
+{"lemma":"who","kind":"learner_note","body":"who 作主语提问时不用 do：Who called you?，不说 Who did call you?。问的是宾语时才用 do：Who did you call?。","sense_id":"ask-person"}
+{"lemma":"who","kind":"learner_note","body":"关系从句要紧跟它修饰的名词。学生常写 The classmate lives next door who lent me a charger，应改为 The classmate who lent me a charger lives next door。","sense_id":"relative-person"}
+{"lemma":"all","kind":"collocation","body":"all day — 一整天"}
+{"lemma":"all","kind":"collocation","body":"all of us — 我们所有人"}
+{"lemma":"all","kind":"collocation","body":"all the time — 一直；总是"}
+{"lemma":"all","kind":"collocation","body":"not at all — 一点也不；不客气"}
+{"lemma":"all","kind":"collocation","body":"after all — 毕竟；终究"}
+{"lemma":"all","kind":"collocation","body":"all over the world — 全世界"}
+{"lemma":"all","kind":"confusable","body":"all vs every：every 接单数名词和单数动词（Every student has...）；all 接复数或不可数名词（All students have...）。"}
+{"lemma":"all","kind":"confusable","body":"all vs whole：all 放在 the 前面（all the money）；whole 放在 the 后面（the whole day），一般不接不可数名词。"}
+{"lemma":"all","kind":"learner_note","body":"「所有学生都没来」直译成 All the students didn't come，英语里容易理解成「并非都来了」。表示全部否定要说 None of the students came 或 No students came。","sense_id":"whole-group"}
+{"lemma":"all","kind":"learner_note","body":"all 指人时用复数动词：All are welcome。指「一切、唯一的东西」时用单数：All is well；All I want is some sleep，这里用 is，不用 are。","sense_id":"every-one"}
+{"lemma":"get","kind":"collocation","body":"get up — 起床"}
+{"lemma":"get","kind":"collocation","body":"get home — 到家"}
+{"lemma":"get","kind":"collocation","body":"get a job — 找到工作"}
+{"lemma":"get","kind":"collocation","body":"get better — 好转；变好"}
+{"lemma":"get","kind":"collocation","body":"get on the bus — 上公交车"}
+{"lemma":"get","kind":"collocation","body":"get something done — 把某事办好；请人做某事"}
+{"lemma":"get","kind":"confusable","body":"get to vs arrive vs reach：都指到达。get to 最口语；arrive 后接 at 或 in；reach 直接跟地点，不加介词：reach the station。"}
+{"lemma":"get","kind":"confusable","body":"get vs become：口语里 get 更常用（get tired）；become 偏正式，还能接名词：become a doctor，get 一般不这样用。"}
+{"lemma":"get","kind":"learner_note","body":"表示「越来越……」用 get 加比较级，并常用进行时：It's getting colder and colder。学生常写成 It gets cold and cold，比较级和进行时都漏了。","sense_id":"become-change"}
+{"lemma":"get","kind":"learner_note","body":"get home、get here、get there 前面不加 to：I got home late，不说 I got to home。其他地点要加 to：get to the station。","sense_id":"arrive-reach"}
+{"lemma":"if","kind":"collocation","body":"if necessary — 如有必要"}
+{"lemma":"if","kind":"collocation","body":"if possible — 如果可能的话"}
+{"lemma":"if","kind":"collocation","body":"even if — 即使"}
+{"lemma":"if","kind":"collocation","body":"if only — 要是……就好了"}
+{"lemma":"if","kind":"collocation","body":"if so — 如果是这样"}
+{"lemma":"if","kind":"collocation","body":"if not — 如果不是这样；否则"}
+{"lemma":"if","kind":"confusable","body":"if vs whether：都能表示「是否」，但在介词后、句首作主语、紧跟 or not 时只能用 whether：It depends on whether...。"}
+{"lemma":"if","kind":"confusable","body":"if vs when：when 用于肯定会发生的事（When I get home, I'll call you）；if 用于不确定会不会发生的事。"}
+{"lemma":"if","kind":"learner_note","body":"条件从句用一般现在时表示将来：If it rains tomorrow, we'll stay in，不说 If it will rain。中文「如果……就……」常被写成 If..., so...，英语主句前不加 so。","sense_id":"on-condition"}
+{"lemma":"if","kind":"learner_note","body":"if 引导间接疑问句时用陈述语序：Ask him if he is free，不说 Ask him if is he free。","sense_id":"whether-choice"}
+{"lemma":"her","kind":"collocation","body":"her own — 她自己的"}
+{"lemma":"her","kind":"collocation","body":"with her — 和她一起"}
+{"lemma":"her","kind":"collocation","body":"tell her — 告诉她"}
+{"lemma":"her","kind":"collocation","body":"a friend of hers — 她的一个朋友"}
+{"lemma":"her","kind":"confusable","body":"her vs hers：her 后面要跟名词（her bag）；hers 单独使用（The bag is hers），不写 her's。"}
+{"lemma":"her","kind":"confusable","body":"her vs she：she 作主语，her 作宾语：She called me / I called her。"}
+{"lemma":"her","kind":"learner_note","body":"两人并列作主语时，学生常说 Her and me went shopping，主语位置要用主格：She and I went shopping。介词后面才用宾格：between you and her，不说 between you and she。","sense_id":"female-object"}
+{"lemma":"make","kind":"collocation","body":"make a decision — 做决定"}
+{"lemma":"make","kind":"collocation","body":"make a mistake — 犯错"}
+{"lemma":"make","kind":"collocation","body":"make friends — 交朋友"}
+{"lemma":"make","kind":"collocation","body":"make money — 赚钱"}
+{"lemma":"make","kind":"collocation","body":"make someone do something — 让某人做某事"}
+{"lemma":"make","kind":"collocation","body":"make progress — 取得进步"}
+{"lemma":"make","kind":"confusable","body":"make vs do：make 侧重制作或产生结果（make a cake, make a mistake）；do 侧重完成活动或任务（do homework, do the dishes）。"}
+{"lemma":"make","kind":"confusable","body":"make vs let：make 是「迫使」（My boss made me stay late）；let 是「允许」（She let me leave early）。"}
+{"lemma":"make","kind":"learner_note","body":"make 后接宾语加动词原形，不加 to：make me laugh，不说 make me to laugh。改成被动语态时要把 to 补回来：I was made to wait for an hour。","sense_id":"cause-become"}
+{"lemma":"make","kind":"learner_note","body":"「做作业」是 do homework，不是 make homework；「做饭」可以说 make dinner 或 cook dinner。判断标准：有新东西被做出来用 make，只是完成任务用 do。","sense_id":"create-produce"}
+{"lemma":"my","kind":"collocation","body":"my own — 我自己的"}
+{"lemma":"my","kind":"collocation","body":"on my own — 我独自"}
+{"lemma":"my","kind":"collocation","body":"in my opinion — 在我看来"}
+{"lemma":"my","kind":"collocation","body":"my name is ... — 我叫……"}
+{"lemma":"my","kind":"confusable","body":"my vs mine：my 后面要接名词（my phone）；mine 单独使用（The phone is mine）。"}
+{"lemma":"my","kind":"learner_note","body":"中文常省略「我的」，英语里身体部位和随身物品前通常要加物主限定词：I washed my hands，不说 I washed hands。my 也不和冠词连用：不说 a my friend，要说 a friend of mine。","sense_id":"speaker-possessive"}
+{"lemma":"about","kind":"collocation","body":"talk about something — 谈论某事"}
+{"lemma":"about","kind":"collocation","body":"worry about something — 担心某事"}
+{"lemma":"about","kind":"collocation","body":"think about something — 考虑某事"}
+{"lemma":"about","kind":"collocation","body":"be excited about something — 对某事感到兴奋"}
+{"lemma":"about","kind":"collocation","body":"How about ...? — ……怎么样？"}
+{"lemma":"about","kind":"collocation","body":"know about something — 了解某事"}
+{"lemma":"about","kind":"confusable","body":"about vs on：都可译「关于」。on 更正式，偏学术主题（a lecture on climate）；about 更日常（a chat about weekend plans）。"}
+{"lemma":"about","kind":"learner_note","body":"学生常写 discuss about the plan。discuss 是及物动词，直接接宾语：discuss the plan。名词形式才加 about：a discussion about the plan。","sense_id":"on-subject"}
+{"lemma":"about","kind":"learner_note","body":"中文「大约……左右」两个词都译出来就重复了：说 about twenty minutes 或 twenty minutes or so，不说 about twenty minutes or so。","sense_id":"roughly-around"}
+{"lemma":"one","kind":"collocation","body":"one of the + plural noun — ……之一"}
+{"lemma":"one","kind":"collocation","body":"one day — 有一天；总有一天"}
+{"lemma":"one","kind":"collocation","body":"the one — 那一个"}
+{"lemma":"one","kind":"collocation","body":"one by one — 一个接一个"}
+{"lemma":"one","kind":"collocation","body":"one another — 互相"}
+{"lemma":"one","kind":"collocation","body":"no one — 没有人"}
+{"lemma":"one","kind":"confusable","body":"one vs it：one 指同类中的任意一个（I lost my pen, I need a new one）；it 指就是那一个（I lost my pen, I can't find it）。"}
+{"lemma":"one","kind":"confusable","body":"one vs a：强调数量「一个，不是两个」用 one；只是泛指某个东西用 a 或 an。"}
+{"lemma":"one","kind":"learner_note","body":"one of 后面接复数名词，但谓语跟着 one 用单数：One of my roommates is from Brazil，不说 One of my roommate are from Brazil。","sense_id":"single-number"}
+{"lemma":"one","kind":"learner_note","body":"one 只能代替可数名词。不可数名词不能用 one：I prefer hot water to cold，不说 to cold one。复数时用 ones：the red ones。","sense_id":"substitute-noun"}
+{"lemma":"know","kind":"collocation","body":"know about something — 了解某事"}
+{"lemma":"know","kind":"collocation","body":"know how to do something — 知道怎么做某事"}
+{"lemma":"know","kind":"collocation","body":"let someone know — 告诉某人；通知某人"}
+{"lemma":"know","kind":"collocation","body":"as far as I know — 据我所知"}
+{"lemma":"know","kind":"collocation","body":"get to know someone — 逐渐认识某人"}
+{"lemma":"know","kind":"collocation","body":"you know — 你知道的（口语停顿语）"}
+{"lemma":"know","kind":"confusable","body":"know vs meet：初次见面认识用 meet：Nice to meet you；know 表示已经认识的状态，不说 Nice to know you。"}
+{"lemma":"know","kind":"confusable","body":"know vs learn：know 是「知道」的状态；得知新消息要用 learn 或 find out：I learned the news yesterday。"}
+{"lemma":"know","kind":"learner_note","body":"know 不直接接不定式表示会做某事，要说 know how to drive，不说 know to drive。名词 knowledge 不可数，不说 knowledges。","sense_id":"have-information"}
+{"lemma":"know","kind":"learner_note","body":"know 是状态动词，不用进行时。「认识她三年了」要用现在完成时：I have known her for three years，不说 I am knowing her 或 I know her for three years。","sense_id":"be-acquainted"}
+{"lemma":"see","kind":"collocation","body":"see a doctor — 看医生"}
+{"lemma":"see","kind":"collocation","body":"see a film — 看电影"}
+{"lemma":"see","kind":"collocation","body":"See you later. — 回头见"}
+{"lemma":"see","kind":"collocation","body":"see someone do something — 看见某人做了某事"}
+{"lemma":"see","kind":"collocation","body":"Let me see. — 让我想想"}
+{"lemma":"see","kind":"collocation","body":"wait and see — 等着瞧；观望"}
+{"lemma":"see","kind":"confusable","body":"see vs look vs watch：look 是主动去看（look at the board）；see 是看到的结果；watch 是盯着看变化的东西（watch a match）。"}
+{"lemma":"see","kind":"confusable","body":"see vs meet：和朋友见面两者都行；初次见面用 meet；看医生说 see a doctor，不说 meet a doctor。"}
+{"lemma":"see","kind":"learner_note","body":"see 表示「看见」时一般不用进行时：I can see the mountains，不说 I am seeing the mountains（那常表示「在约会」）。see someone do 指看到全过程，see someone doing 指看到正在进行的一幕。","sense_id":"perceive"}
+{"lemma":"see","kind":"learner_note","body":"中文「我看看」不能说 I see，I see 是「我明白了」。想表示「让我想一下」要说 Let me see 或 Let me think。","sense_id":"understand"}
+{"lemma":"so","kind":"collocation","body":"so ... that ... — 如此……以至于……"}
+{"lemma":"so","kind":"collocation","body":"so far — 到目前为止"}
+{"lemma":"so","kind":"collocation","body":"and so on — 等等"}
+{"lemma":"so","kind":"collocation","body":"I think so. — 我想是的"}
+{"lemma":"so","kind":"collocation","body":"so that — 以便；为了"}
+{"lemma":"so","kind":"collocation","body":"So do I. — 我也是"}
+{"lemma":"so","kind":"confusable","body":"so vs such：so 修饰形容词或副词（so cold）；such 修饰名词短语（such a cold day）。"}
+{"lemma":"so","kind":"confusable","body":"so vs very：very 后面不能接 that 结果从句，so 可以：I was so tired that I fell asleep in class。"}
+{"lemma":"so","kind":"learner_note","body":"中文「因为……所以……」成对出现，英语 because 和 so 只能用一个：Because it rained, we stayed home，或 It rained, so we stayed home，不能两个都用。","sense_id":"therefore-result"}
+{"lemma":"so","kind":"learner_note","body":"表示「我也是」用倒装：So do I / So am I / So can I，助动词要和前一句保持一致。否定句的「我也不」要说 Neither do I，不说 So don't I。"}
+{"lemma":"time","kind":"collocation","body":"on time — 准时"}
+{"lemma":"time","kind":"collocation","body":"spend time doing something — 花时间做某事"}
+{"lemma":"time","kind":"collocation","body":"have a good time — 玩得开心；过得愉快"}
+{"lemma":"time","kind":"collocation","body":"it's time to do something — 该做某事了"}
+{"lemma":"time","kind":"collocation","body":"three times a week — 一周三次"}
+{"lemma":"time","kind":"collocation","body":"for the first time — 第一次；首次"}
+{"lemma":"time","kind":"confusable","body":"on time vs in time：on time 是按规定时间准点，不早不晚；in time 是及时、来得及，常接 for something 或 to do。"}
+{"lemma":"time","kind":"learner_note","body":"time 表「时间」时不可数：说 I don't have much time，不说 many times 或 a time。问几点要说 What time is it? 或 Do you have the time?（有 the）；Do you have time? 是在问「你有空吗」。","sense_id":"measured-period"}
+{"lemma":"time","kind":"learner_note","body":"「一次」「两次」通常说 once、twice，三次以上才用 three times。「第一次做某事」常说 This is the first time I have visited London，后面接从句并多用现在完成时，不要写成 the first time to visit。","sense_id":"single-occasion"}
+{"lemma":"up","kind":"collocation","body":"get up — 起床"}
+{"lemma":"up","kind":"collocation","body":"wake up — 醒来"}
+{"lemma":"up","kind":"collocation","body":"stand up — 站起来"}
+{"lemma":"up","kind":"collocation","body":"turn up the music — 把音乐调大声"}
+{"lemma":"up","kind":"collocation","body":"walk up the hill — 走上山坡"}
+{"lemma":"up","kind":"collocation","body":"What's up? — 怎么了？最近怎么样？"}
+{"lemma":"up","kind":"confusable","body":"up vs above：up 多表示向上的方向或动作（go up）；above 表示静止地在某物上方（the shelf above the desk）。"}
+{"lemma":"up","kind":"confusable","body":"wake up vs get up：wake up 是醒过来，get up 是起床下地；可以早就醒了却迟迟没起。"}
+{"lemma":"up","kind":"learner_note","body":"up 常和动词组成短语动词。宾语是代词时必须放中间：pick it up，不能说 pick up it；宾语是名词时两种都行：pick up the box 或 pick the box up。","sense_id":"higher-direction"}
+{"lemma":"up","kind":"learner_note","body":"up 作介词时直接带宾语：walk up the hill，不说 walk up to the hill（那是「走到山跟前」）。up the street 只表示「沿街往前」，不一定是往高处走。","sense_id":"along-slope"}
+{"lemma":"take","kind":"collocation","body":"take a photo — 拍照"}
+{"lemma":"take","kind":"collocation","body":"take a shower — 洗澡；冲澡"}
+{"lemma":"take","kind":"collocation","body":"take medicine — 吃药"}
+{"lemma":"take","kind":"collocation","body":"take notes — 记笔记"}
+{"lemma":"take","kind":"collocation","body":"take the bus — 乘公交车"}
+{"lemma":"take","kind":"collocation","body":"it takes someone time to do something — 某人做某事需要多长时间"}
+{"lemma":"take","kind":"confusable","body":"take vs bring：take 是把东西从这里带走到别处；bring 是把东西带到说话人所在的地方。"}
+{"lemma":"take","kind":"confusable","body":"take vs spend：花时间：物或 it 作主语用 take（It took me an hour）；人作主语用 spend（I spent an hour on it）。"}
+{"lemma":"take","kind":"learner_note","body":"表示「花多长时间」最常用 It took me two hours to finish the essay，it 是形式主语。人作主语时改用 spend：I spent two hours on the essay 或 spent two hours writing it，spend 后不接 to do。","sense_id":"need-duration"}
+{"lemma":"take","kind":"learner_note","body":"「参加考试」说 take an exam，不说 join an exam；「通过考试」才是 pass。「选课」是 take a course，不用 choose a class 表示已经在上。","sense_id":"use-transport-course"}
+{"lemma":"take","kind":"learner_note","body":"「吃药」英语用 take medicine，不说 eat medicine；「洗澡」「散步」等很多日常动作也用 take：take a shower、take a walk。"}
+{"lemma":"some","kind":"collocation","body":"some of the students — 学生中的一些"}
+{"lemma":"some","kind":"collocation","body":"Would you like some ...? — 你要来点……吗？"}
+{"lemma":"some","kind":"collocation","body":"some other time — 改天"}
+{"lemma":"some","kind":"collocation","body":"for some time — 有一段时间"}
+{"lemma":"some","kind":"collocation","body":"some day — 总有一天；将来某天"}
+{"lemma":"some","kind":"confusable","body":"some vs any：some 用于肯定句，也用于请求或建议的问句（Would you like some tea?）；any 多用于否定句和一般疑问句。"}
+{"lemma":"some","kind":"confusable","body":"some time vs sometime vs sometimes：some time 是「一段时间」，sometime 是「某个时候」，sometimes 是「有时」，三者别写混。"}
+{"lemma":"some","kind":"learner_note","body":"some 接可数名词要用复数：some apples；接不可数名词用原形：some water，不说 some waters。想请人吃东西或提建议时，问句里也用 some：Would you like some cake?，用 any 反而显得不太诚心。","sense_id":"unspecified-amount"}
+{"lemma":"some","kind":"learner_note","body":"「其中一些」说 some of the students 或 some of them，of 后面要有 the、my、these 等限定词，不说 some of students，也不说 some students of them。","sense_id":"part-of-group"}
+{"lemma":"when","kind":"collocation","body":"when I was young — 我小时候"}
+{"lemma":"when","kind":"collocation","body":"know when to do something — 知道什么时候该做某事"}
+{"lemma":"when","kind":"collocation","body":"Since when? — 从什么时候开始的？（常表惊讶）"}
+{"lemma":"when","kind":"collocation","body":"just when — 正当……的时候"}
+{"lemma":"when","kind":"collocation","body":"when it comes to something — 一说到……；在……方面"}
+{"lemma":"when","kind":"confusable","body":"when vs while：while 强调两个持续的动作同时进行，常接进行时；when 可以接一个短暂的动作。"}
+{"lemma":"when","kind":"confusable","body":"when vs if：when 指肯定会发生的时刻（Call me when you land）；if 指不一定发生的条件（if you get lost）。"}
+{"lemma":"when","kind":"learner_note","body":"when 问的是具体时间点，不能和现在完成时连用：不说 When have you arrived?，要说 When did you arrive?。","sense_id":"ask-time"}
+{"lemma":"when","kind":"learner_note","body":"when 引导时间从句表示将来时，从句用一般现在时：Call me when you arrive，不说 when you will arrive。中文「当……的时候，就……」译成英语时，后半句不加 then。","sense_id":"at-the-time"}
+{"lemma":"year","kind":"collocation","body":"last year — 去年"}
+{"lemma":"year","kind":"collocation","body":"a year ago — 一年前"}
+{"lemma":"year","kind":"collocation","body":"a five-year-old girl — 一个五岁的女孩"}
+{"lemma":"year","kind":"collocation","body":"first-year student — 一年级学生；新生"}
+{"lemma":"year","kind":"collocation","body":"year after year — 年复一年"}
+{"lemma":"year","kind":"confusable","body":"years old vs year-old：作表语用复数：She is five years old；用连字符放在名词前作定语时用单数：a five-year-old girl。"}
+{"lemma":"year","kind":"learner_note","body":"last year、next year、this year 前面不加 in 或 the：不说 in last year。the last year 意思是「过去这一年」。具体年份才用 in：in 2025。","sense_id":"twelve-months"}
+{"lemma":"year","kind":"learner_note","body":"「我上大二」说 I'm in my second year，不说 I'm in second grade（那是小学二年级）。美国大学也常说 freshman、sophomore；英国中小学则说 Year 9 这样的年级。","sense_id":"academic-grade"}
+{"lemma":"could","kind":"collocation","body":"Could you ...? — 你能……吗？（礼貌）"}
+{"lemma":"could","kind":"collocation","body":"Could I ...? — 我可以……吗？（礼貌）"}
+{"lemma":"could","kind":"collocation","body":"could have done something — 本来可以做某事"}
+{"lemma":"could","kind":"collocation","body":"could be — 可能是"}
+{"lemma":"could","kind":"collocation","body":"could hardly do something — 几乎无法做某事"}
+{"lemma":"could","kind":"confusable","body":"could vs was able to：过去某一次成功做成具体的事用 was able to 或 managed to；could 多指过去的一般能力。"}
+{"lemma":"could","kind":"confusable","body":"could vs can：提请求时 could 比 can 更礼貌；但回答时用 can：Yes, of course you can。"}
+{"lemma":"could","kind":"learner_note","body":"回答 Could you...? 或 Could I...? 时用 can 或直接说 Sure：Yes, you can，不要答 Yes, I could，那听起来像「我本来可以，但不打算做」。","sense_id":"polite-request"}
+{"lemma":"could","kind":"learner_note","body":"could 后接动词原形。要表达「本来可以」「当时可能已经」，用 could have + 过去分词：You could have told me earlier，不说 could told 或 could have tell。","sense_id":"past-ability-possibility"}
+{"lemma":"think","kind":"collocation","body":"think about something — 考虑某事；想某事"}
+{"lemma":"think","kind":"collocation","body":"think of something — 想到；想出"}
+{"lemma":"think","kind":"collocation","body":"What do you think of ...? — 你觉得……怎么样？"}
+{"lemma":"think","kind":"collocation","body":"I think so. — 我想是的。"}
+{"lemma":"think","kind":"collocation","body":"I don't think so. — 我觉得不是。"}
+{"lemma":"think","kind":"collocation","body":"think highly of someone — 很看重某人"}
+{"lemma":"think","kind":"confusable","body":"think about vs think of：think about 指花时间考虑、琢磨；think of 多指想到、想出主意，或问看法：What do you think of it?"}
+{"lemma":"think","kind":"learner_note","body":"问看法说 What do you think?，不说 How do you think?（这是「你怎么想」的直译）。表达否定看法时英语习惯把 not 放在 think 前：I don't think it will rain，比 I think it won't rain 自然。","sense_id":"hold-opinion"}
+{"lemma":"think","kind":"learner_note","body":"这个意思的 think 是不及物的，后接宾语要加 about 或 of：think about the plan，不说 think the plan。正在考虑可用进行时：I'm thinking about changing my major。","sense_id":"use-mind"}
+{"lemma":"into","kind":"collocation","body":"go into the room — 走进房间"}
+{"lemma":"into","kind":"collocation","body":"turn into something — 变成某物"}
+{"lemma":"into","kind":"collocation","body":"translate something into Chinese — 把……译成中文"}
+{"lemma":"into","kind":"collocation","body":"divide something into groups — 把……分成几组"}
+{"lemma":"into","kind":"collocation","body":"get into trouble — 陷入麻烦"}
+{"lemma":"into","kind":"confusable","body":"in vs into：in 表示静止的位置（in the room）；into 表示从外到里的动作方向（walk into the room）。"}
+{"lemma":"into","kind":"learner_note","body":"enter 本身就是「进入」，后面直接接宾语：enter the room，不说 enter into the room（enter into 指开始谈判、订立协议）。","sense_id":"move-inside"}
+{"lemma":"into","kind":"learner_note","body":"「变成」用 turn into 或 change into：The rain turned into snow。become 后面直接接名词或形容词，不说 become into。","sense_id":"change-state"}
+{"lemma":"its","kind":"collocation","body":"its own — 它自己的"}
+{"lemma":"its","kind":"collocation","body":"on its way — 在途中"}
+{"lemma":"its","kind":"collocation","body":"at its best — 处于最佳状态"}
+{"lemma":"its","kind":"confusable","body":"its vs it's：its 是「它的」，没有撇号；it's 是 it is 或 it has 的缩写。"}
+{"lemma":"its","kind":"learner_note","body":"its 没有撇号，写成 it's 就成了 it is。公司、学校、国家、动物通常用 its 指代，不要照中文习惯用 his 或 her：The university updated its website。","sense_id":"thing-possessive"}
+{"lemma":"them","kind":"collocation","body":"all of them — 他们全部"}
+{"lemma":"them","kind":"collocation","body":"both of them — 他们两个都"}
+{"lemma":"them","kind":"collocation","body":"some of them — 他们中的一些"}
+{"lemma":"them","kind":"collocation","body":"help them do something — 帮他们做某事"}
+{"lemma":"them","kind":"confusable","body":"they vs them：they 作主语（They live next door）；them 作动词或介词的宾语（I met them）。"}
+{"lemma":"them","kind":"learner_note","body":"短语动词的宾语是 them 时要放中间：turn them off，不说 turn off them。现代英语也用 them 指一个性别不明的人：If a student calls, tell them I'm out。","sense_id":"plural-object"}
+{"lemma":"then","kind":"collocation","body":"and then — 然后"}
+{"lemma":"then","kind":"collocation","body":"by then — 到那时"}
+{"lemma":"then","kind":"collocation","body":"since then — 从那以后"}
+{"lemma":"then","kind":"collocation","body":"until then — 在那之前"}
+{"lemma":"then","kind":"collocation","body":"back then — 那时候"}
+{"lemma":"then","kind":"collocation","body":"just then — 就在那时"}
+{"lemma":"then","kind":"confusable","body":"then vs than：then 表示「然后、那时」；than 用于比较：taller than me。两词只差一个字母，写作时常拼错。"}
+{"lemma":"then","kind":"learner_note","body":"then 是副词，不是连词。正式写作中不要只用逗号加 then 连接两个完整句子，应写成 I finished the essay, and then I went to bed，或用分号、句号断开。","sense_id":"next-in-order"}
+{"lemma":"then","kind":"learner_note","body":"「从那以后」since then 通常配现在完成时：I have lived here since then。「到那时」by then 说将来时，主句用 will 或将来完成时：By then I will have graduated。","sense_id":"at-that-time"}
+{"lemma":"two","kind":"collocation","body":"the two of us — 我们俩"}
+{"lemma":"two","kind":"collocation","body":"cut something in two — 把某物切成两半"}
+{"lemma":"two","kind":"collocation","body":"one or two — 一两个；少数几个"}
+{"lemma":"two","kind":"collocation","body":"a two-hour exam — 两小时的考试"}
+{"lemma":"two","kind":"collocation","body":"every two days — 每两天"}
+{"lemma":"two","kind":"confusable","body":"two vs too vs to：三词发音相同：two 是数字二，too 是「也、太」，to 是介词或不定式符号。"}
+{"lemma":"two","kind":"confusable","body":"two vs both：two 只说数目；表示「两个都」要用 both：Both rooms are free。"}
+{"lemma":"two","kind":"learner_note","body":"数字加名词放在另一个名词前作定语时用连字符，名词用单数：a two-week holiday，不说 a two-weeks holiday。单独作表语时才用复数：The holiday is two weeks long。","sense_id":"number-two"}
+{"lemma":"me","kind":"collocation","body":"Excuse me. — 劳驾；打扰一下"}
+{"lemma":"me","kind":"collocation","body":"let me do something — 让我来做某事"}
+{"lemma":"me","kind":"collocation","body":"Me too. — 我也是。"}
+{"lemma":"me","kind":"collocation","body":"for me — 对我来说"}
+{"lemma":"me","kind":"collocation","body":"between you and me — 你我之间说说；别外传"}
+{"lemma":"me","kind":"confusable","body":"me vs I：I 作主语（I saw her）；me 作动词或介词的宾语（She saw me / with me）。"}
+{"lemma":"me","kind":"confusable","body":"me vs myself：主语和宾语是同一个人才用 myself（I hurt myself）；别为了显得正式说 Please contact myself。"}
+{"lemma":"me","kind":"learner_note","body":"介词和动词后面都用 me，并列时也不例外：between you and me、He invited Tom and me，不说 between you and I。口语里 Me too. 和 It's me. 很自然，不必改成 I。","sense_id":"speaker-object"}
+{"lemma":"out","kind":"collocation","body":"go out with friends — 和朋友出去玩"}
+{"lemma":"out","kind":"collocation","body":"eat out — 在外面吃饭；下馆子"}
+{"lemma":"out","kind":"collocation","body":"run out of something — 用完；耗尽"}
+{"lemma":"out","kind":"collocation","body":"out of the window — 从窗户往外"}
+{"lemma":"out","kind":"collocation","body":"be out — 不在家；外出"}
+{"lemma":"out","kind":"confusable","body":"out vs out of：表示「从……里出来」要用 out of 加名词：She ran out of the room；out 是副词，一般不直接接地点名词。"}
+{"lemma":"out","kind":"learner_note","body":"短语动词的宾语是代词时放在 out 前面：take it out，不说 take out it；宾语是名词时两种都行：take out the rubbish 或 take the rubbish out。","sense_id":"away-from-inside"}
+{"lemma":"out","kind":"learner_note","body":"「用完了」有两种说法：物作主语用 run out：The milk has run out；人作主语用 run out of：We have run out of milk。不要说 The milk has run out of。","sense_id":"not-at-home"}
+{"lemma":"people","kind":"collocation","body":"young people — 年轻人"}
+{"lemma":"people","kind":"collocation","body":"most people — 大多数人"}
+{"lemma":"people","kind":"collocation","body":"local people — 当地人"}
+{"lemma":"people","kind":"collocation","body":"a lot of people — 很多人"}
+{"lemma":"people","kind":"collocation","body":"people say that ... — 人们说……；据说……"}
+{"lemma":"people","kind":"confusable","body":"person vs people：person 是单数「一个人」；people 通常作 person 的复数：one person, two people。"}
+{"lemma":"people","kind":"confusable","body":"people vs peoples：表示「人们」时 people 本身就是复数，不加 s；peoples 只指多个「民族」。"}
+{"lemma":"people","kind":"learner_note","body":"people 是复数名词，动词要用复数：People are friendly here，不说 People is。「很多人」说 many people，不说 many peoples。泛指一般人时前面不加 the。","sense_id":"human-group"}
+{"lemma":"come","kind":"collocation","body":"come back — 回来"}
+{"lemma":"come","kind":"collocation","body":"come home — 回家"}
+{"lemma":"come","kind":"collocation","body":"come from somewhere — 来自某地"}
+{"lemma":"come","kind":"collocation","body":"come in — 进来"}
+{"lemma":"come","kind":"collocation","body":"come and see — 来看看"}
+{"lemma":"come","kind":"confusable","body":"come vs go：come 是朝说话人或听话人这边来；go 是离开这里去别处。对方叫你时应答 I'm coming，不说 I'm going。"}
+{"lemma":"come","kind":"learner_note","body":"home 在这里是副词，「回家」说 come home 或 go home，不加 to。「我来自中国」说 I come from China 或 I'm from China，不要混成 I am come from China。","sense_id":"move-toward"}
+{"lemma":"just","kind":"collocation","body":"just now — 刚才"}
+{"lemma":"just","kind":"collocation","body":"just a moment — 稍等一下"}
+{"lemma":"just","kind":"collocation","body":"just like — 正像；就像"}
+{"lemma":"just","kind":"collocation","body":"just about — 差不多；几乎"}
+{"lemma":"just","kind":"collocation","body":"have just done something — 刚刚做完某事"}
+{"lemma":"just","kind":"confusable","body":"just vs just now：just 表「刚刚」，常配现在完成时（I've just eaten）；just now 表「刚才」，用一般过去时（I saw him just now）。"}
+{"lemma":"just","kind":"learner_note","body":"just 放在助动词后、实义动词前：I have just finished，不说 I just have finished。英式英语多配现在完成时，美式口语也常用过去时：I just finished。","sense_id":"moments-ago"}
+{"lemma":"just","kind":"learner_note","body":"在祈使句和请求里，just 常用来缓和语气，不是「仅仅」的意思：Just ask me if you need help（有需要尽管找我）。","sense_id":"only-simply"}
+{"lemma":"your","kind":"collocation","body":"in your opinion — 在你看来"}
+{"lemma":"your","kind":"collocation","body":"on your own — 独自；靠自己"}
+{"lemma":"your","kind":"collocation","body":"your turn — 轮到你了"}
+{"lemma":"your","kind":"collocation","body":"at your own pace — 按你自己的节奏"}
+{"lemma":"your","kind":"confusable","body":"your vs you're：your 是「你的」；you're 是 you are 的缩写：You're late for your class。"}
+{"lemma":"your","kind":"confusable","body":"your vs yours：your 后面必须接名词（your bag）；yours 单独使用：This bag is yours。"}
+{"lemma":"your","kind":"learner_note","body":"yours 没有撇号，不写 your's。英语泛指一般人时也常用 your，不一定指对面的人：Wash your hands before cooking。","sense_id":"listener-possessive"}
+{"lemma":"now","kind":"collocation","body":"right now — 现在；马上"}
+{"lemma":"now","kind":"collocation","body":"for now — 暂时；目前"}
+{"lemma":"now","kind":"collocation","body":"from now on — 从现在起"}
+{"lemma":"now","kind":"collocation","body":"by now — 到现在为止（应该已经）"}
+{"lemma":"now","kind":"collocation","body":"until now — 直到现在"}
+{"lemma":"now","kind":"confusable","body":"now vs nowadays：now 指此刻或目前；nowadays 指与过去相比的「如今」一般情况，不用来说此刻正在做的事。"}
+{"lemma":"now","kind":"learner_note","body":"now 说此刻的动作时配现在进行时：She is studying now，不说 She studies now。「现在的」作定语不用 now：不说 the now situation，要说 the current situation。","sense_id":"present-moment"}
+{"lemma":"him","kind":"collocation","body":"ask him to do something — 请他做某事"}
+{"lemma":"him","kind":"collocation","body":"let him do something — 让他做某事"}
+{"lemma":"him","kind":"collocation","body":"with him — 和他一起"}
+{"lemma":"him","kind":"collocation","body":"about him — 关于他"}
+{"lemma":"him","kind":"confusable","body":"him vs his：him 是宾格「他」（I called him）；his 是「他的」（his phone）。"}
+{"lemma":"him","kind":"confusable","body":"he vs him：he 作主语（He is late）；him 作动词或介词的宾语（Wait for him）。"}
+{"lemma":"him","kind":"learner_note","body":"中文口语里「他」「她」读音相同，学生说英语时常把女性也说成 him 或 he。指女性要用 her；不知道性别时，现代英语常用 them。","sense_id":"male-object"}
+{"lemma":"no","kind":"collocation","body":"no one — 没有人"}
+{"lemma":"no","kind":"collocation","body":"no problem — 没问题"}
+{"lemma":"no","kind":"collocation","body":"There is no ... — 没有……"}
+{"lemma":"no","kind":"collocation","body":"no matter what — 无论什么；不管怎样"}
+{"lemma":"no","kind":"collocation","body":"have no idea — 完全不知道"}
+{"lemma":"no","kind":"confusable","body":"no vs not：no 修饰名词（no money）；not 否定动词、形容词等（not rich, do not know）。"}
+{"lemma":"no","kind":"confusable","body":"no one vs none：no one 只指人，后面不接 of；none 可指人或物，常接 of：none of us。"}
+{"lemma":"no","kind":"learner_note","body":"no 后面不再加 a 或 any：There is no bus，不说 no a bus。no 本身已经表示否定，句中不要再用 not：不说 I don't have no time，要说 I have no time 或 I don't have any time。","sense_id":"not-any"}
+{"lemma":"no","kind":"learner_note","body":"回答否定问句按事实选 yes 或 no：Don't you like coffee? 不喜欢就答 No, I don't，不说 Yes, I don't（这是「是的，不喜欢」的直译）。","sense_id":"refusal-disagreement"}
+{"lemma":"other","kind":"collocation","body":"each other — 互相"}
+{"lemma":"other","kind":"collocation","body":"other people — 别人；其他人"}
+{"lemma":"other","kind":"collocation","body":"on the other hand — 另一方面"}
+{"lemma":"other","kind":"collocation","body":"every other day — 每隔一天"}
+{"lemma":"other","kind":"collocation","body":"one ... the other — （两者中）一个……另一个"}
+{"lemma":"other","kind":"confusable","body":"other vs another：another 后接单数可数名词（another cup）；other 后接复数或不可数名词（other cups）。"}
+{"lemma":"other","kind":"confusable","body":"the other vs others vs the others：the other 指两者中的另一个；others 指别的一些；the others 指剩下的全部。"}
+{"lemma":"other","kind":"learner_note","body":"other 作限定词时后面要接名词：other students；单独使用指「别人」时要变成 others：Be kind to others。不说 some others students。","sense_id":"different-remaining"}
+{"lemma":"other","kind":"learner_note","body":"each other 是代词，只能作宾语，不能作主语：说 We helped each other，不说 Each other helped。两者之中用 one ... the other，三者以上剩下的全部用 the others。","sense_id":"remaining-person-item"}
+{"lemma":"only","kind":"collocation","body":"the only one — 唯一的一个"}
+{"lemma":"only","kind":"collocation","body":"an only child — 独生子女"}
+{"lemma":"only","kind":"collocation","body":"not only ... but also ... — 不但……而且……"}
+{"lemma":"only","kind":"collocation","body":"only just — 刚刚；勉强"}
+{"lemma":"only","kind":"collocation","body":"only after — 只有在……之后"}
+{"lemma":"only","kind":"confusable","body":"only vs lonely：only 指数量上「唯一的」；lonely 指情感上「孤独的」：an only child 不一定 lonely。"}
+{"lemma":"only","kind":"confusable","body":"only vs alone：only 作形容词只放在名词前（the only student）；alone 表示「独自」，不放在名词前（She lives alone）。"}
+{"lemma":"only","kind":"learner_note","body":"only 应尽量紧挨它限定的部分，位置不同意思不同：I have only ten dollars（只有十块）。only 引导的状语放句首时要倒装：Only then did I understand，不说 Only then I understood。","sense_id":"no-more-than"}
+{"lemma":"only","kind":"learner_note","body":"表示「唯一的」时前面几乎总用 the 或物主代词：the only way、my only friend，不说 an only way。an only child「独生子女」是固定说法。","sense_id":"sole-single"}
+{"lemma":"give","kind":"collocation","body":"give someone something — 给某人某物"}
+{"lemma":"give","kind":"collocation","body":"give something to someone — 把某物给某人"}
+{"lemma":"give","kind":"collocation","body":"give someone a call — 给某人打电话"}
+{"lemma":"give","kind":"collocation","body":"give someone advice — 给某人建议"}
+{"lemma":"give","kind":"collocation","body":"give a presentation — 做展示；做报告"}
+{"lemma":"give","kind":"learner_note","body":"give 可接双宾语：give her the book 或 give the book to her。直接宾语是 it 时要说 give it to her，不说 give to her it。advice 不可数：give me some advice，不说 give me an advice。","sense_id":"hand-over"}
+{"lemma":"good","kind":"collocation","body":"be good at something — 擅长……"}
+{"lemma":"good","kind":"collocation","body":"be good for someone — 对……有好处"}
+{"lemma":"good","kind":"collocation","body":"a good idea — 好主意"}
+{"lemma":"good","kind":"collocation","body":"have a good time — 玩得开心；过得愉快"}
+{"lemma":"good","kind":"collocation","body":"good luck with something — 祝……顺利"}
+{"lemma":"good","kind":"confusable","body":"good vs well：good 是形容词，修饰名词或放在 be、look 后；well 是副词，修饰动词：She cooks well，不说 cooks good。"}
+{"lemma":"good","kind":"learner_note","body":"「擅长」用 be good at，后面接名词或 -ing：good at swimming，不说 good at swim。注意介词：good at 擅长，good for 对……有益，good to 对人好。比较级只能用 better、best，不能说 more good 或 gooder。","sense_id":"high-quality"}
+{"lemma":"than","kind":"collocation","body":"more than something — 超过……；不只是……"}
+{"lemma":"than","kind":"collocation","body":"less than something — 少于……；不到……"}
+{"lemma":"than","kind":"collocation","body":"rather than something — 而不是……"}
+{"lemma":"than","kind":"collocation","body":"other than something — 除了……之外"}
+{"lemma":"than","kind":"collocation","body":"better than nothing — 聊胜于无"}
+{"lemma":"than","kind":"confusable","body":"than vs then：than 用于比较（taller than me）；then 表示「然后、那时」（We ate, then left）。两词拼写只差一个字母，写作时极易混。"}
+{"lemma":"than","kind":"learner_note","body":"than 前面已经有比较级，不要再加 more：说 cheaper than，不说 more cheaper than。比较对象要对等：The rent here is higher than in London，或 higher than that in London，不要拿「房租」和「伦敦」直接比。口语里 taller than me 很自然，正式写作可用 taller than I am。","sense_id":"compare-two"}
+{"lemma":"like","kind":"collocation","body":"like doing something — 喜欢做……（习惯、爱好）"}
+{"lemma":"like","kind":"collocation","body":"would like to do something — 想要做……（礼貌）"}
+{"lemma":"like","kind":"collocation","body":"look like something — 看起来像……"}
+{"lemma":"like","kind":"collocation","body":"feel like doing something — 想要做……；有心情做……"}
+{"lemma":"like","kind":"collocation","body":"just like something — 就像……一样"}
+{"lemma":"like","kind":"confusable","body":"like vs as：like 表示「像」，后接名词：work like a robot；as 表示「作为、以……身份」：work as a waiter。"}
+{"lemma":"like","kind":"confusable","body":"like vs would like：I like coffee 是「我平时爱喝咖啡」；I'd like a coffee 是「我现在想要一杯」，点单时用后者。"}
+{"lemma":"like","kind":"learner_note","body":"受「我很喜欢」影响，常说成 I very like it，这是错的。very 不能直接修饰动词，应说 I like it very much 或 I really like it。另外 like 后面要有宾语：回答「你喜欢吗」说 Yes, I like it，不说 Yes, I like。","sense_id":"enjoy-fond"}
+{"lemma":"like","kind":"learner_note","body":"问外貌用 What does he look like?，问性格或整体印象用 What is he like?。不要把两句混成 How does he look like?，有了 like 就用 what。","sense_id":"similar-to"}
+{"lemma":"more","kind":"collocation","body":"more and more — 越来越多；越来越"}
+{"lemma":"more","kind":"collocation","body":"more than something — 超过……；多于……"}
+{"lemma":"more","kind":"collocation","body":"once more — 再一次"}
+{"lemma":"more","kind":"collocation","body":"no more something — 不再有……"}
+{"lemma":"more","kind":"collocation","body":"the more ..., the more ... — 越……就越……"}
+{"lemma":"more","kind":"learner_note","body":"「再两天」「再来一杯」的语序是数字在前、more 在后：two more days、one more coffee，不说 more two days。这是中文「再」直接套英语最常见的错。","sense_id":"greater-amount"}
+{"lemma":"more","kind":"learner_note","body":"单音节形容词一般加 -er：bigger、cheaper，不说 more big；已经是比较级就不要再加 more：说 easier，不说 more easier。两个音节以上的词才多用 more：more expensive。","sense_id":"greater-degree"}
+{"lemma":"how","kind":"collocation","body":"how about something — ……怎么样（提建议）"}
+{"lemma":"how","kind":"collocation","body":"how to do something — 怎样做……"}
+{"lemma":"how","kind":"collocation","body":"how long — 多久；多长"}
+{"lemma":"how","kind":"collocation","body":"how many — 多少（可数）"}
+{"lemma":"how","kind":"collocation","body":"how much — 多少（不可数）；多少钱"}
+{"lemma":"how","kind":"collocation","body":"how often — 多久一次"}
+{"lemma":"how","kind":"confusable","body":"how vs what：「你怎么看」是 What do you think?，不是 How do you think?；think 的内容用 what 问。"}
+{"lemma":"how","kind":"confusable","body":"how many vs how much：how many 接可数名词复数：how many books；how much 接不可数名词或问价钱：how much water、How much is it?"}
+{"lemma":"how","kind":"learner_note","body":"How to say it in English? 不是完整问句，how to do 只能作宾语：I don't know how to say it。直接提问要说 How do you say this in English?","sense_id":"what-manner"}
+{"lemma":"how","kind":"learner_note","body":"感叹句用陈述语序：How beautiful the campus is!，不说 How beautiful is the campus!。如果后面有名词，改用 what：What a beautiful campus!","sense_id":"what-degree"}
+{"lemma":"these","kind":"collocation","body":"these days — 如今；最近"}
+{"lemma":"these","kind":"collocation","body":"all these something — 所有这些……"}
+{"lemma":"these","kind":"collocation","body":"these two — 这两个"}
+{"lemma":"these","kind":"collocation","body":"these kinds of something — 这些种类的……；这类……"}
+{"lemma":"these","kind":"confusable","body":"these vs those：these 指离说话人近的复数事物；those 指离得远的或之前提过的：these shoes here, those shoes over there。"}
+{"lemma":"these","kind":"confusable","body":"these vs this：this 接单数名词，these 接复数名词，动词也随之变化：this book is, these books are。"}
+{"lemma":"these","kind":"learner_note","body":"these 后面的名词和动词都要用复数：These shoes are new，不说 These shoe is new。常见错误 these kind of things，应改成 these kinds of things 或 this kind of thing。","sense_id":"nearby-plural-det"}
+{"lemma":"these","kind":"learner_note","body":"发音别和 this 混：these 是长元音 /iː/，结尾是浊音 /z/；this 是短元音 /ɪ/，结尾是清音 /s/。读成 this 会让人以为你说的是单数。","sense_id":"nearby-plural-pron"}
+{"lemma":"also","kind":"collocation","body":"not only ... but also ... — 不仅……而且……"}
+{"lemma":"also","kind":"collocation","body":"also known as something — 又名……；也叫……"}
+{"lemma":"also","kind":"collocation","body":"can also do something — 也可以做……"}
+{"lemma":"also","kind":"confusable","body":"also vs too vs either：also 放在实义动词前；too 多放句末；否定句说「也不」用 either：I don't drive either。"}
+{"lemma":"also","kind":"learner_note","body":"受「也」影响，常把 also 放在句首：Also I went to the party。正常位置是实义动词前、be 动词和助动词后：I also went、I am also a student、I can also help。否定句里不要说 I also don't，更自然的是 I don't ... either。","sense_id":"in-addition"}
+{"lemma":"any","kind":"collocation","body":"any time — 随时"}
+{"lemma":"any","kind":"collocation","body":"any other something — 其他任何……"}
+{"lemma":"any","kind":"collocation","body":"not ... any more — 不再……"}
+{"lemma":"any","kind":"collocation","body":"if any — 即使有也很少；如果有的话"}
+{"lemma":"any","kind":"confusable","body":"any vs some：肯定句多用 some，疑问句和否定句用 any；但请对方吃喝时用 some：Would you like some tea?"}
+{"lemma":"any","kind":"learner_note","body":"问句里 any 后接可数名词时一般用复数：Do you have any questions?，不说 any question。不可数名词直接用：any milk。","sense_id":"some-in-questions"}
+{"lemma":"any","kind":"learner_note","body":"any 开头的主语不能接否定，「任何人都不能」不说 Anybody can't come in，要说 Nobody can come in；同理 Any student can't 应改成 No student can。","sense_id":"no-matter-which"}
+{"lemma":"first","kind":"collocation","body":"for the first time — 第一次"}
+{"lemma":"first","kind":"collocation","body":"at first — 起初；一开始"}
+{"lemma":"first","kind":"collocation","body":"first of all — 首先"}
+{"lemma":"first","kind":"collocation","body":"the first to do something — 第一个做……的人"}
+{"lemma":"first","kind":"collocation","body":"come first — 得第一；最重要"}
+{"lemma":"first","kind":"confusable","body":"at first vs first：at first 表示「起初」，暗示后来情况变了；first 表示「先、首先」，排先后顺序：First, fill in the form。"}
+{"lemma":"first","kind":"learner_note","body":"「这是我第一次来」不说 This is my first time to come here，自然说法是 This is my first time here 或 It's the first time I have been here，注意后句用现在完成时。英式英语的 first floor 是二楼，美式才是一楼。","sense_id":"before-all-others"}
+{"lemma":"first","kind":"learner_note","body":"排列步骤时用 first 或 firstly，不用 at first：First, book a room; then pay the deposit。at first 只用来对比前后变化：At first I hated the food, but now I love it。","sense_id":"before-anything-else"}
+{"lemma":"our","kind":"collocation","body":"our own something — 我们自己的……"}
+{"lemma":"our","kind":"collocation","body":"one of our something — 我们的……之一"}
+{"lemma":"our","kind":"collocation","body":"all our something — 我们所有的……"}
+{"lemma":"our","kind":"confusable","body":"our vs ours：our 后面必须跟名词：our room；单独使用要用 ours：This room is ours。"}
+{"lemma":"our","kind":"confusable","body":"our vs are：our 读音接近 hour，是「我们的」；are 是 be 动词。听写或快速打字时容易写混。"}
+{"lemma":"our","kind":"learner_note","body":"「我们的一个朋友」说 a friend of ours，不说 a friend of our 或 an our friend。our 和 a、the、this 不能连用：说 our new teacher，不说 the our teacher。","sense_id":"group-possessive"}
+{"lemma":"very","kind":"collocation","body":"very much — 非常；很"}
+{"lemma":"very","kind":"collocation","body":"very well — 很好"}
+{"lemma":"very","kind":"collocation","body":"not very — 不太……"}
+{"lemma":"very","kind":"collocation","body":"very few — 极少的（可数）"}
+{"lemma":"very","kind":"collocation","body":"very little — 极少的（不可数）"}
+{"lemma":"very","kind":"confusable","body":"very vs very much：very 修饰形容词和副词：very kind；修饰动词用 very much 并放在宾语后：I like it very much。"}
+{"lemma":"very","kind":"confusable","body":"very vs too：very hot 只是「很热」；too hot 是「太热了」，带有超出限度、不合适的意思：too hot to drink。"}
+{"lemma":"very","kind":"learner_note","body":"very 不能修饰比较级：「好多了」说 much better，不说 very better。表达极端意义的形容词一般不用 very：说 absolutely freezing、really amazing，少说 very freezing。very 也不能直接修饰动词：I very like 是错的。","sense_id":"high-degree"}
+{"lemma":"new","kind":"collocation","body":"brand new — 全新的"}
+{"lemma":"new","kind":"collocation","body":"new to something — 对……不熟悉；刚接触……"}
+{"lemma":"new","kind":"collocation","body":"something new — 新东西"}
+{"lemma":"new","kind":"collocation","body":"Happy New Year — 新年快乐"}
+{"lemma":"new","kind":"collocation","body":"a new student — 新生"}
+{"lemma":"new","kind":"confusable","body":"new vs news：new 是形容词「新的」；news 是不可数名词「消息、新闻」：a piece of news，不说 a news。"}
+{"lemma":"new","kind":"confusable","body":"new vs knew：两词同音；knew 是 know 的过去式：I knew it。"}
+{"lemma":"new","kind":"learner_note","body":"something、anything 这类词的形容词要放后面：something new、nothing new，不说 new something。","sense_id":"recently-made"}
+{"lemma":"new","kind":"learner_note","body":"「我刚来这儿」说 I'm new here；「刚接触某事」用 new to：I'm new to cooking。不要说 I'm new in cooking。","sense_id":"recently-joined"}
+{"lemma":"look","kind":"collocation","body":"look at something — 看……"}
+{"lemma":"look","kind":"collocation","body":"look for something — 寻找……"}
+{"lemma":"look","kind":"collocation","body":"look forward to doing something — 期待做……"}
+{"lemma":"look","kind":"collocation","body":"look after someone — 照顾……"}
+{"lemma":"look","kind":"collocation","body":"look like something — 看起来像……"}
+{"lemma":"look","kind":"collocation","body":"have a look at something — 看一看……"}
+{"lemma":"look","kind":"confusable","body":"look vs see vs watch：look 是主动去看，接宾语要加 at；see 是「看见」，不一定有意；watch 是盯着看会动的东西，如比赛、电视。"}
+{"lemma":"look","kind":"confusable","body":"look for vs find：look for 是「找」的过程；find 是「找到」的结果：I looked for my key but couldn't find it。"}
+{"lemma":"look","kind":"learner_note","body":"look 接宾语时必须带 at：look at the board，不说 look the board。look forward to 里的 to 是介词，后接名词或 -ing：look forward to seeing you，不说 to see you。","sense_id":"direct-eyes"}
+{"lemma":"look","kind":"learner_note","body":"这里 look 是系动词，后面接形容词而不是副词：You look tired、The food looks delicious，不说 look tiredly。","sense_id":"seem-appear"}
+{"lemma":"may","kind":"collocation","body":"may well do something — 很可能做……"}
+{"lemma":"may","kind":"collocation","body":"may have done something — 可能已经做了……"}
+{"lemma":"may","kind":"collocation","body":"May I ...? — 我可以……吗？（礼貌）"}
+{"lemma":"may","kind":"collocation","body":"in May — 在五月"}
+{"lemma":"may","kind":"confusable","body":"maybe vs may be：maybe 是副词，常放句首：Maybe he is busy；may be 是情态动词加 be：He may be busy。"}
+{"lemma":"may","kind":"confusable","body":"may vs might：两者都表示「可能」，might 语气更不确定、更委婉；问许可时 might 比 may 更客气。"}
+{"lemma":"may","kind":"learner_note","body":"may 后接动词原形，不加 to，也不随主语加 -s：She may come，不说 She may comes 或 may to come。说过去的可能用 may have done：He may have missed the bus。","sense_id":"possibility"}
+{"lemma":"may","kind":"learner_note","body":"May I ...? 比 Can I ...? 更正式，适合对老师或办公室职员说。日常同学之间用 Can I 更自然，用 may 反而显得生硬。","sense_id":"formal-permission"}
+{"lemma":"may","kind":"learner_note","body":"月份首字母必须大写：May，不写 may。只说月份用 in：in May；具体到某一天用 on：on 5 May。","sense_id":"fifth-month"}
+{"lemma":"want","kind":"collocation","body":"want to do something — 想要做……"}
+{"lemma":"want","kind":"collocation","body":"want someone to do something — 想要某人做……"}
+{"lemma":"want","kind":"collocation","body":"want something done — 想让某事被做好"}
+{"lemma":"want","kind":"collocation","body":"if you want — 如果你愿意的话"}
+{"lemma":"want","kind":"collocation","body":"all I want is something — 我只想要……"}
+{"lemma":"want","kind":"confusable","body":"want vs would like：I want ... 直接表达愿望，对店员或老师说可能显得生硬；礼貌请求用 I'd like ...。"}
+{"lemma":"want","kind":"confusable","body":"want vs need：want 是「想要」，强调愿望；need 是「需要」，强调必须：I want a new phone, but I don't need one。"}
+{"lemma":"want","kind":"learner_note","body":"「我想让你帮我」要说 I want you to help me，不能漏掉 to，也不能用 that 从句：不说 I want that you help me。want 是状态动词，一般不用进行时：说 I want，少说 I am wanting。口语 wanna 只在聊天里用，写作要写 want to。","sense_id":"wish-desire"}
+{"lemma":"way","kind":"collocation","body":"on the way to somewhere — 在去……的路上"}
+{"lemma":"way","kind":"collocation","body":"the way to do something — 做……的方法"}
+{"lemma":"way","kind":"collocation","body":"in a way — 在某种程度上"}
+{"lemma":"way","kind":"collocation","body":"find a way to do something — 想办法做……"}
+{"lemma":"way","kind":"collocation","body":"ask the way — 问路"}
+{"lemma":"way","kind":"collocation","body":"no way — 不可能；没门儿"}
+{"lemma":"way","kind":"confusable","body":"on the way vs in the way：on the way 是「在路上、即将到来」；in the way 是「挡道、碍事」：Your bike is in the way。"}
+{"lemma":"way","kind":"learner_note","body":"「他说话的方式」说 the way he talks 或 the way that he talks，不说 the way how he talks，way 和 how 不能同时用。「做某事的方法」可说 the way to do 或 the way of doing。","sense_id":"method-style"}
+{"lemma":"way","kind":"learner_note","body":"「去车站的路」用 to：the way to the station，不说 the way of the station。问路可以说 Could you tell me the way to ...?","sense_id":"route-direction"}
+{"lemma":"well","kind":"collocation","body":"as well as something — 以及……；除……之外还"}
+{"lemma":"well","kind":"collocation","body":"do well in something — 在……方面表现好"}
+{"lemma":"well","kind":"collocation","body":"well done — 干得好"}
+{"lemma":"well","kind":"collocation","body":"well known — 著名的；众所周知的"}
+{"lemma":"well","kind":"collocation","body":"get well soon — 早日康复"}
+{"lemma":"well","kind":"confusable","body":"good vs well：good 修饰名词：a good speaker；well 修饰动词：She speaks well。说身体好常用 I'm well，I'm good 偏口语。"}
+{"lemma":"well","kind":"confusable","body":"as well vs as well as：as well 放句末表示「也」：I'll come as well；as well as 连接两项，表示「以及」：tea as well as coffee。"}
+{"lemma":"well","kind":"learner_note","body":"well 要放在宾语后面：She speaks English well，不说 She speaks well English 或 speaks English good。比较级是 better：He did better this term。","sense_id":"in-good-manner"}
+{"lemma":"well","kind":"learner_note","body":"这个意思的 well 一般只放在系动词后：I don't feel well、Get well soon，不放在名词前修饰人。","sense_id":"good-health"}
+{"lemma":"should","kind":"collocation","body":"should have done something — 本应该做……（但没做）"}
+{"lemma":"should","kind":"collocation","body":"should not do something — 不应该做……"}
+{"lemma":"should","kind":"collocation","body":"you should try something — 你应该试试……"}
+{"lemma":"should","kind":"collocation","body":"I should think so — 我想是吧；当然"}
+{"lemma":"should","kind":"confusable","body":"should vs must：should 是建议或应该，语气较软；must 是必须，带有强制：You must show your ID at the exam。"}
+{"lemma":"should","kind":"learner_note","body":"should 后接动词原形，不加 to：You should go，不说 should to go。表示后悔「当初应该」用 should have done：I should have booked the flight earlier，不说 I should book it earlier。","sense_id":"advice-duty"}
+{"lemma":"should","kind":"learner_note","body":"这个 should 表示按常理推测，不是建议：The parcel should arrive Thursday 意思是「照理周四能到」。别误解成「包裹应当到」这种命令口气。","sense_id":"expected-result"}
+{"lemma":"use","kind":"collocation","body":"use something to do something — 用……来做……"}
+{"lemma":"use","kind":"collocation","body":"make use of something — 利用……"}
+{"lemma":"use","kind":"collocation","body":"be of use — 有用"}
+{"lemma":"use","kind":"collocation","body":"in use — 在使用中"}
+{"lemma":"use","kind":"collocation","body":"used to do something — 过去常常做……"}
+{"lemma":"use","kind":"confusable","body":"used to do vs be used to doing：used to do 是「过去常常」：I used to cook；be used to doing 是「习惯于」：I'm used to cooking。"}
+{"lemma":"use","kind":"learner_note","body":"「用英语说」不说 use English to say，自然说法是 say it in English。use 是及物动词，直接接宾语：use the printer，不说 use of the printer。","sense_id":"apply-operate"}
+{"lemma":"use","kind":"learner_note","body":"名词 use 读 /juːs/，结尾清音；动词 use 读 /juːz/，结尾浊音，读错会让人分不清词性。「做……没用」说 It's no use doing，后面接 -ing。","sense_id":"purpose-benefit"}
+{"lemma":"because","kind":"collocation","body":"because of something — 因为……（接名词）"}
+{"lemma":"because","kind":"collocation","body":"just because — 仅仅因为"}
+{"lemma":"because","kind":"collocation","body":"mainly because — 主要是因为"}
+{"lemma":"because","kind":"collocation","body":"partly because — 部分是因为"}
+{"lemma":"because","kind":"confusable","body":"because vs because of：because 后接完整句子：because it rained；because of 后接名词或代词：because of the rain。"}
+{"lemma":"because","kind":"confusable","body":"because vs so：两者不能在同一句里同时用：要么 Because it rained, we stayed in，要么 It rained, so we stayed in。"}
+{"lemma":"because","kind":"learner_note","body":"中文习惯「因为……所以……」，英语只能二选一，不说 Because I was ill, so I missed the class。写作中 Because I was tired. 单独成句是残缺句，要和主句连在一起。回答 Why 时口语可以只说 Because ...。","sense_id":"for-reason"}
+{"lemma":"day","kind":"collocation","body":"every day — 每天"}
+{"lemma":"day","kind":"collocation","body":"all day — 一整天"}
+{"lemma":"day","kind":"collocation","body":"one day — 有一天；总有一天"}
+{"lemma":"day","kind":"collocation","body":"day after day — 日复一日"}
+{"lemma":"day","kind":"collocation","body":"the day before yesterday — 前天"}
+{"lemma":"day","kind":"collocation","body":"on the day of something — 在……当天"}
+{"lemma":"day","kind":"confusable","body":"every day vs everyday：every day 分开写，作状语「每天」：I cook every day；everyday 连写是形容词「日常的」：everyday life。"}
+{"lemma":"day","kind":"learner_note","body":"every day、all day、one day 前面都不加介词：不说 in every day 或 at all day。「前几天」说 the other day，不说 before some days；「两天后」说 in two days 或 two days later。","sense_id":"twenty-four-hours"}
+{"lemma":"day","kind":"learner_note","body":"具体某一天前用 on：on the day of the exam、on my first day，不用 in 或 at。","sense_id":"scheduled-date"}
+{"lemma":"man","kind":"collocation","body":"a young man — 年轻男子"}
+{"lemma":"man","kind":"collocation","body":"an old man — 老人；老先生"}
+{"lemma":"man","kind":"collocation","body":"best man — 伴郎"}
+{"lemma":"man","kind":"collocation","body":"the men's room — 男洗手间"}
+{"lemma":"man","kind":"confusable","body":"man vs men：单数 man 元音像 cat 里的 /æ/，复数 men 元音像 bed 里的 /e/，口语要读清楚，否则单复数听不出来。"}
+{"lemma":"man","kind":"confusable","body":"man vs human：泛指「人类」时现代英语多用 humans 或 people；用 man 指全人类显得过时。"}
+{"lemma":"man","kind":"learner_note","body":"复数是不规则的 men，不说 mans。所有格写 men's：men's clothing，不写 mens'。称呼陌生男士用 sir 或 excuse me，不用 Hey, man，后者只在朋友之间随便说。","sense_id":"adult-male"}
+{"lemma":"find","kind":"collocation","body":"find it hard to do something — 觉得做……很难"}
+{"lemma":"find","kind":"collocation","body":"find something interesting — 觉得……有趣"}
+{"lemma":"find","kind":"collocation","body":"find someone something — 为某人找到……"}
+{"lemma":"find","kind":"collocation","body":"find your way — 找到路"}
+{"lemma":"find","kind":"collocation","body":"find time to do something — 抽时间做……"}
+{"lemma":"find","kind":"confusable","body":"find vs find out：find 多指找到具体的东西；find out 指查明信息、弄清真相：find out when the shop opens。"}
+{"lemma":"find","kind":"confusable","body":"found vs founded：found 是 find 的过去式「找到」；另有动词 found「建立」，过去式是 founded：founded in 1850。"}
+{"lemma":"find","kind":"learner_note","body":"表达「觉得做某事很难」时，find 后面要有形式宾语 it：I find it hard to sleep here，不说 I find hard to sleep。find 强调结果，「正在找」要用 look for：I'm looking for my key，不说 I'm finding my key。","sense_id":"discover-item"}
+{"lemma":"after","kind":"collocation","body":"after class — 下课后"}
+{"lemma":"after","kind":"collocation","body":"soon after something — ……之后不久"}
+{"lemma":"after","kind":"collocation","body":"after doing something — 做完……之后"}
+{"lemma":"after","kind":"collocation","body":"after a while — 过了一会儿"}
+{"lemma":"after","kind":"collocation","body":"the day after tomorrow — 后天"}
+{"lemma":"after","kind":"confusable","body":"after vs in：从现在算起的「……之后」用 in：I'll be back in two days；after 多用于过去或某个时间点之后：after two days, he left。"}
+{"lemma":"after","kind":"confusable","body":"after vs later：after 是介词，后接时间或事件：after lunch；later 放在时间段后：two days later。"}
+{"lemma":"after","kind":"learner_note","body":"「三天后我回来」受中文影响常说成 after three days，地道说法是 in three days。after 后接动作要用 -ing：after finishing the exam，不说 after finish。","sense_id":"later-than-prep"}
+{"lemma":"after","kind":"learner_note","body":"after 引导的时间从句即使讲将来，也用一般现在时：I'll call you after I finish，不说 after I will finish。","sense_id":"following-time-conj"}
+{"lemma":"here","kind":"collocation","body":"come here — 过来"}
+{"lemma":"here","kind":"collocation","body":"over here — 在这边"}
+{"lemma":"here","kind":"collocation","body":"near here — 在这附近"}
+{"lemma":"here","kind":"collocation","body":"from here — 从这里"}
+{"lemma":"here","kind":"collocation","body":"here and there — 到处；四处"}
+{"lemma":"here","kind":"confusable","body":"here vs hear：两词同音：here 是「这里」；hear 是「听见」：I can't hear you。拼写时容易写混。"}
+{"lemma":"here","kind":"learner_note","body":"here 本身是副词，前面不加 to 或 in：说 come here、live here，不说 come to here 或 in here 表示「在这里」（in here 只表示「在这屋里面」）。","sense_id":"this-place"}
+{"lemma":"here","kind":"learner_note","body":"Here 开头的倒装：后面是名词时动词在前：Here is your key；是代词时代词在前：Here it is，不说 Here is it。递东西时说 Here you are 或 Here you go。","sense_id":"offering-point"}
